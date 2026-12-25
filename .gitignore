@@ -1,0 +1,5 @@
+__pycache__/
+*.blend1
+dist/
+# original game files stay out of the repo
+ITMELEE*.TGA

@@ -1,0 +1,341 @@
+# The swords in the pack. To add one, copy a block and change it.
+#
+# name          English name. It also gives the file name: "Red Leaf" becomes ItMw_NB_RedLeaf.
+#               Do not change it after a release, because other mods rely on the file names.
+# german_name   name in the German item scripts
+# tier          scrap, common, fine or master
+# kind          short sword, one-hander, long sword or two-hander
+# blade, guard, grip, pommel
+#               names from kit/newblades/parts, see also docs/parts.jpg
+# blade_length  optional: makes the blade longer or shorter (cm)
+# grip_length   one-hand, hand-and-a-half or two-hand
+# gothic1, gothic2
+#               suggested stats for each game; "strength" is the strength needed
+
+[[sword]]
+name = "Sellsword"
+german_name = "Mietklinge"
+tier = "common"
+kind = "one-hander"
+blade = "Stepped blade"
+guard = "Riveted steel cross"
+grip = "Brown leather"
+grip_length = "one-hand"
+pommel = "Bronze disc"
+gothic1 = { damage = 37, strength = 15, value = 260, range = 110 }
+gothic2 = { damage = 45, strength = 35, value = 400, range = 80 }
+
+[[sword]]
+name = "Snapped Blade"
+german_name = "Abgebrochene Klinge"
+tier = "scrap"
+kind = "short sword"
+blade = "Snapped stub"
+guard = "Bent iron bar"
+grip = "Red rag"
+grip_length = "one-hand"
+pommel = "Rusted ring"
+gothic1 = { damage = 9, strength = 5, value = 10, range = 70 }
+gothic2 = { damage = 10, strength = 5, value = 5, range = 40 }
+
+[[sword]]
+name = "Rust Tongue"
+german_name = "Rostzunge"
+tier = "scrap"
+kind = "long sword"
+blade = "Rusted wave"
+guard = "Rusted cross"
+grip = "Ribbed cord"
+grip_length = "hand-and-a-half"
+pommel = "Iron nut"
+gothic1 = { damage = 30, strength = 14, value = 90, range = 120 }
+gothic2 = { damage = 35, strength = 35, value = 30, range = 90 }
+
+[[sword]]
+name = "Gate Iron"
+german_name = "Toreisen"
+tier = "scrap"
+kind = "two-hander"
+blade = "Hammered gate bar"
+guard = "Bent iron bar"
+grip = "Tool handle"
+grip_length = "two-hand"
+pommel = "Hammered cap"
+gothic1 = { damage = 48, strength = 28, value = 200, range = 140 }
+gothic2 = { damage = 45, strength = 50, value = 40, range = 100 }
+
+[[sword]]
+name = "Skinner's Blade"
+german_name = "Abdeckerklinge"
+tier = "common"
+kind = "short sword"
+blade = "Clipped knife"
+guard = "Dark disc"
+grip = "Studded leather"
+grip_length = "one-hand"
+pommel = "Bronze disc"
+gothic1 = { damage = 17, strength = 8, value = 60, range = 70 }
+gothic2 = { damage = 30, strength = 15, value = 300, range = 50 }
+
+[[sword]]
+name = "Digger's Falchion"
+german_name = "Buddlerhauer"
+tier = "common"
+kind = "one-hander"
+blade = "Falchion"
+guard = "Drooping copper"
+grip = "Dark wool"
+grip_length = "one-hand"
+pommel = "Fishtail"
+gothic1 = { damage = 28, strength = 12, value = 100, range = 100 }
+gothic2 = { damage = 45, strength = 40, value = 350, range = 70 }
+
+[[sword]]
+name = "Marsh Longsword"
+german_name = "Sumpfklinge"
+tier = "common"
+kind = "long sword"
+blade = "Broad pale blade"
+guard = "Riveted steel cross"
+grip = "Ochre hide"
+grip_length = "hand-and-a-half"
+pommel = "Silver disc"
+gothic1 = { damage = 43, strength = 18, value = 700, range = 120 }
+gothic2 = { damage = 65, strength = 65, value = 600, range = 90 }
+
+[[sword]]
+name = "Leafblade"
+german_name = "Blattklinge"
+tier = "fine"
+kind = "short sword"
+blade = "Hollow leaf"
+guard = "Copper S-curve"
+grip = "Bronze filigree"
+grip_length = "one-hand"
+pommel = "Bronze disc"
+gothic1 = { damage = 24, strength = 10, value = 220, range = 70 }
+gothic2 = { damage = 55, strength = 28, value = 800, range = 50 }
+
+[[sword]]
+name = "Baron's Sabre"
+german_name = "Baronsäbel"
+tier = "fine"
+kind = "one-hander"
+blade = "Sabre"
+guard = "Beast bar"
+grip = "Golden braid"
+grip_length = "one-hand"
+pommel = "Gilded knob"
+gothic1 = { damage = 38, strength = 16, value = 420, range = 100 }
+gothic2 = { damage = 75, strength = 65, value = 900, range = 75 }
+
+[[sword]]
+name = "Eagle's Oath"
+german_name = "Adlerschwur"
+tier = "fine"
+kind = "long sword"
+blade = "Waisted knotwork"
+guard = "Eagle wings"
+grip = "Diamond bands"
+grip_length = "hand-and-a-half"
+pommel = "Winged cap"
+gothic1 = { damage = 52, strength = 23, value = 1100, range = 120 }
+gothic2 = { damage = 95, strength = 85, value = 1200, range = 95 }
+
+[[sword]]
+name = "Rune Flame"
+german_name = "Runenflamme"
+tier = "fine"
+kind = "two-hander"
+blade = "Rune flame"
+guard = "Long parrying cross"
+grip = "Blue-wrapped wood"
+grip_length = "two-hand"
+pommel = "Silver disc"
+gothic1 = { damage = 78, strength = 52, value = 2400, range = 150 }
+gothic2 = { damage = 110, strength = 105, value = 1400, range = 120 }
+
+[[sword]]
+name = "Blackthorn"
+german_name = "Schwarzdorn"
+tier = "master"
+kind = "long sword"
+blade = "Thorned gothic"
+guard = "Dark crescent"
+grip = "Red lattice"
+grip_length = "hand-and-a-half"
+pommel = "Skull-breaker spike"
+gothic1 = { damage = 72, strength = 34, value = 2200, range = 130 }
+gothic2 = { damage = 130, strength = 115, value = 2200, range = 100 }
+
+[[sword]]
+name = "Red Leaf"
+german_name = "Rotlaub"
+tier = "fine"
+kind = "two-hander"
+blade = "Hollow leaf"
+blade_length = 106
+guard = "Heavy iron cross"
+grip = "Red lattice"
+grip_length = "two-hand"
+pommel = "Silver disc"
+gothic1 = { damage = 80, strength = 54, value = 2500, range = 150 }
+gothic2 = { damage = 115, strength = 110, value = 1450, range = 115 }
+
+[[sword]]
+name = "Notched Veteran"
+german_name = "Alte Scharte"
+tier = "scrap"
+kind = "one-hander"
+blade = "Notched old blade"
+guard = "Broken cross"
+grip = "Wool over cord"
+grip_length = "one-hand"
+pommel = "Iron ball"
+gothic1 = { damage = 18, strength = 10, value = 30, range = 100 }
+gothic2 = { damage = 28, strength = 25, value = 20, range = 70 }
+
+[[sword]]
+name = "Grave Find"
+german_name = "Grabfund"
+tier = "scrap"
+kind = "two-hander"
+blade = "Notched old blade"
+blade_length = 108
+guard = "Rusted cross"
+grip = "Dark wool"
+grip_length = "two-hand"
+pommel = "Iron nut"
+gothic1 = { damage = 50, strength = 30, value = 220, range = 150 }
+gothic2 = { damage = 50, strength = 55, value = 50, range = 110 }
+
+[[sword]]
+name = "Road Warden"
+german_name = "Wegehüter"
+tier = "common"
+kind = "two-hander"
+blade = "Plain greatblade"
+guard = "Back-curled steel"
+grip = "Studs over leather"
+grip_length = "two-hand"
+pommel = "Long dark knob"
+gothic1 = { damage = 68, strength = 38, value = 1800, range = 150 }
+gothic2 = { damage = 80, strength = 80, value = 800, range = 115 }
+
+[[sword]]
+name = "Stonecleft"
+german_name = "Steinspalter"
+tier = "common"
+kind = "one-hander"
+blade = "Broad round-tipped blade"
+guard = "Short iron bar"
+grip = "Studded leather"
+grip_length = "one-hand"
+pommel = "Lobed iron"
+gothic1 = { damage = 30, strength = 13, value = 110, range = 100 }
+gothic2 = { damage = 50, strength = 45, value = 400, range = 70 }
+
+[[sword]]
+name = "Poacher's Bend"
+german_name = "Wildererklinge"
+tier = "common"
+kind = "short sword"
+blade = "Forward-bent blade"
+guard = "Dark collar"
+grip = "Hide over wool"
+grip_length = "one-hand"
+pommel = "Beaked steel"
+gothic1 = { damage = 19, strength = 9, value = 70, range = 70 }
+gothic2 = { damage = 35, strength = 20, value = 320, range = 50 }
+
+[[sword]]
+name = "Lakeside Longsword"
+german_name = "Uferklinge"
+tier = "common"
+kind = "long sword"
+blade = "Broad round-tipped blade"
+blade_length = 92
+guard = "Iron V"
+grip = "Wool over cord"
+grip_length = "hand-and-a-half"
+pommel = "Steel almond"
+gothic1 = { damage = 41, strength = 17, value = 650, range = 120 }
+gothic2 = { damage = 60, strength = 60, value = 550, range = 90 }
+
+[[sword]]
+name = "Tollman's Sabre"
+german_name = "Zöllnersäbel"
+tier = "fine"
+kind = "one-hander"
+blade = "Knotwork sabre"
+guard = "Knuckle bow"
+grip = "Red lattice over wire"
+grip_length = "one-hand"
+pommel = "Beaked steel"
+gothic1 = { damage = 40, strength = 17, value = 450, range = 100 }
+gothic2 = { damage = 80, strength = 70, value = 950, range = 75 }
+
+[[sword]]
+name = "Night Watch"
+german_name = "Nachtwache"
+tier = "fine"
+kind = "short sword"
+blade = "Ornamented short blade"
+guard = "Copper plate"
+grip = "Diamonds over studs"
+grip_length = "one-hand"
+pommel = "Copper drum"
+gothic1 = { damage = 26, strength = 11, value = 240, range = 70 }
+gothic2 = { damage = 60, strength = 32, value = 850, range = 50 }
+
+[[sword]]
+name = "Harvest Due"
+german_name = "Erntezins"
+tier = "fine"
+kind = "two-hander"
+blade = "Great war knife"
+guard = "Carved copper cross"
+grip = "Red lattice over wire"
+grip_length = "two-hand"
+pommel = "Steel almond"
+gothic1 = { damage = 82, strength = 56, value = 2600, range = 150 }
+gothic2 = { damage = 120, strength = 115, value = 1500, range = 115 }
+
+[[sword]]
+name = "Old Blood"
+german_name = "Altes Blut"
+tier = "master"
+kind = "one-hander"
+blade = "Blood-dark blade"
+guard = "Iron V"
+grip = "Studded leather"
+grip_length = "one-hand"
+pommel = "Black wheel"
+gothic1 = { damage = 58, strength = 24, value = 1600, range = 100 }
+gothic2 = { damage = 115, strength = 95, value = 2000, range = 80 }
+
+[[sword]]
+name = "Black Briar"
+german_name = "Dornenranke"
+tier = "master"
+kind = "two-hander"
+blade = "Gothic greatblade"
+guard = "Dark crescent"
+grip = "Diamonds over studs"
+grip_length = "two-hand"
+pommel = "Skull-breaker spike"
+gothic1 = { damage = 94, strength = 70, value = 3700, range = 160 }
+gothic2 = { damage = 150, strength = 135, value = 2600, range = 130 }
+
+[[sword]]
+name = "Whisper"
+german_name = "Flüstern"
+tier = "master"
+kind = "short sword"
+blade = "Rune short blade"
+guard = "Carved copper cross"
+grip = "Silver-green wire"
+grip_length = "one-hand"
+pommel = "Bone claw"
+gothic1 = { damage = 36, strength = 15, value = 750, range = 70 }
+gothic2 = { damage = 85, strength = 50, value = 1700, range = 50 }

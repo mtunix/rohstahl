@@ -1,0 +1,16 @@
+"""Where the files of this repository are."""
+
+from pathlib import Path
+
+REPOSITORY = Path(__file__).resolve().parent.parent.parent
+
+PACK = REPOSITORY / "pack"
+MESHES = PACK / "Meshes"
+TEXTURES = PACK / "Textures"
+SCRIPTS = PACK / "Scripts"
+COMPILED = PACK / "Compiled"
+BLENDER_FILES = PACK / "Blender"
+
+README_TEMPLATES = REPOSITORY / "kit" / "templates"
+VERSION_FILE = REPOSITORY / "VERSION"
+RELEASES = REPOSITORY / "dist"

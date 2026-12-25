@@ -1,0 +1,8 @@
+# keep every byte: the game scripts are Windows-1252 with CRLF
+*.d -text linguist-detectable=false
+pack/*.txt -text
+*.3DS binary
+*.MRM binary
+*.TEX binary
+*.TGA binary
+*.blend binary

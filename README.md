@@ -1,0 +1,64 @@
+# New Blades: 25 swords for Gothic modders
+
+**[Deutsche Fassung](README.de.md)** · **[Download](https://github.com/mtunix/gothic-new-blades/releases/latest)**
+
+25 melee weapons in the style of the original games, for **Gothic 1** and **Gothic II: Night of the Raven**. This is not a playable mod but a pack of models for your own projects, plus the building kit they were made with.
+
+![All 25 swords](pack/Overview.png)
+
+| Gothic 1 | Gothic II |
+|---|---|
+| ![Black Briar in Gothic 1](docs/gothic1.jpg) | ![Black Briar in Gothic II](docs/gothic2.jpg) |
+
+## What you get
+
+| Folder in the download | Contents |
+|---|---|
+| `Meshes` | 25 models as `.3DS`, 106 to 242 triangles |
+| `Textures` | the blade texture, 1024 x 1024 |
+| `Scripts` | ready-made item instances for both games, German and English |
+| `Compiled` | models and texture as converted by each game (`.MRM`, `-C.TEX`) |
+| `Blender` | all swords, and every blade, guard, grip and pommel on its own |
+
+Grips, guards and pommels use the original texture `ITMELEEREST.TGA`. Both games already have it, so it is not included.
+
+## Using the swords in your mod
+
+1. Copy `Meshes/*.3DS` to `_work/Data/Meshes/` and `Textures/NEWBLADES_BLADES.TGA` to `_work/Data/Textures/`.
+2. Put **one** matching file from `Scripts` next to your items, for example `NB_Swords_G2_EN.d`, and list it in `Gothic.src` next to the other weapons.
+3. Parse the scripts again. The game converts models and texture the first time it shows them.
+4. To test, type `insert ItMw_NB_RedLeaf` in the console.
+
+If you do not want the game to convert anything, use the files from `Compiled` instead. The README in the download has the details and a list of all swords.
+
+Damage, strength, value and range are only suggestions and have not been tested in fights.
+
+## Building your own swords
+
+![All parts of the kit](docs/parts.jpg)
+
+**By hand, in Blender:** open `Blender/Parts.blend`, pick a blade, guard, grip and pommel and set their location to 0, 0, 0. They fit together. Join them and export with [KrxImpExp](https://gitlab.com/Patrix9999/krximpexp).
+
+**With the kit:** describe the sword in [`kit/swords.toml`](kit/swords.toml) and let the kit build the model, the item scripts and the Blender files. The [guide to the kit](kit/README.md) shows how, and how to add new parts.
+
+To see the grips textured in Blender, put your own copy of `ITMELEEREST.TGA` into `pack/Textures`. Git ignores it.
+
+New parts, new swords and corrections are welcome as an issue or pull request. Please do not add files from the original games.
+
+## How this repository is organised
+
+| Folder | Contents |
+|---|---|
+| [`pack`](pack) | exactly what is in the download |
+| [`kit`](kit) | the building kit that makes the pack |
+| [`tests`](tests) | checks for the kit |
+| [`docs`](docs) | pictures for this page |
+
+## Terms
+
+- **Code in `kit` and `tests`:** [MIT](LICENSE).
+- **Everything in `pack` and the pictures:** free for non-commercial Gothic mods, please credit the pack. See [LICENSE-ASSETS.md](LICENSE-ASSETS.md). The blade texture is based on original Gothic textures, which belong to THQ Nordic.
+
+The models, the texture and the scripts were made with the help of AI (Claude): built by script from separate parts and picked by hand.
+
+This is a fan project and not connected to THQ Nordic or Piranha Bytes.
