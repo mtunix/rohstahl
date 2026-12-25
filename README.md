@@ -35,6 +35,10 @@ Damage, strength, value and range are only suggestions and have not been tested 
 
 ## Building your own swords
 
+![The sword builder](docs/builder.jpg)
+
+**In the browser:** download this repository and open [`builder/index.html`](builder). Combine 29 blades, 23 guards, 4 grip shapes and 20 pommels with 77 surfaces, and download the sword with textures and item scripts. The builder uses its own textures, so it needs nothing from the games.
+
 ![All parts of the kit](docs/parts.jpg)
 
 **By hand, in Blender:** open `Blender/Parts.blend`, pick a blade, guard, grip and pommel and set their location to 0, 0, 0. They fit together. Join them and export with [KrxImpExp](https://gitlab.com/Patrix9999/krximpexp).
@@ -50,15 +54,16 @@ New parts, new swords and corrections are welcome as an issue or pull request. P
 | Folder | Contents |
 |---|---|
 | [`pack`](pack) | exactly what is in the download |
-| [`kit`](kit) | the building kit that makes the pack |
-| [`tests`](tests) | checks for the kit |
+| [`builder`](builder) | the sword builder for the browser |
+| [`kit`](kit) | the building kit that makes the pack and the builder |
+| [`tests`](tests) | checks for the kit and the builder |
 | [`docs`](docs) | pictures for this page |
 
 ## Terms
 
-- **Code in `kit` and `tests`:** [MIT](LICENSE).
-- **Everything in `pack` and the pictures:** free for non-commercial Gothic mods, please credit the pack. See [LICENSE-ASSETS.md](LICENSE-ASSETS.md). The blade texture is based on original Gothic textures, which belong to THQ Nordic.
+- **Code in `kit`, `builder` and `tests`:** [MIT](LICENSE).
+- **Everything in `pack`, the pictures, the builder's textures and swords made with it:** free for non-commercial Gothic mods, please credit the pack. See [LICENSE-ASSETS.md](LICENSE-ASSETS.md). The blade texture of the pack is based on original Gothic textures, which belong to THQ Nordic.
 
-The models, the texture and the scripts were made with the help of AI (Claude): built by script from separate parts and picked by hand.
+The models, the textures and the scripts were made with the help of AI (Claude): built by script from separate parts and picked by hand.
 
 This is a fan project and not connected to THQ Nordic or Piranha Bytes.

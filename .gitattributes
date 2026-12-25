@@ -6,3 +6,7 @@ pack/*.txt -text
 *.TEX binary
 *.TGA binary
 *.blend binary
+*.png binary
+*.woff2 binary
+# put together by kit/build_builder.py
+builder/index.html linguist-generated -diff

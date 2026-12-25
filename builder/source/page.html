@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Blades sword builder</title>
+<meta name="description" content="Build your own sword for Gothic 1 and Gothic II mods and download it as a model with item scripts.">
+<style>/* STYLE */</style>
+</head>
+<body>
+<header>
+  <h1>Sword builder</h1>
+  <p>Build a sword for your Gothic 1 or Gothic II mod and download it, ready to use.</p>
+</header>
+
+<main>
+  <section id="stage" aria-label="Your sword">
+    <canvas id="picture" role="img" aria-label="3D view of your sword"></canvas>
+    <p id="facts"></p>
+    <div id="views">
+      <button id="side-view">Side view</button>
+      <button id="hilt-view">Hilt</button>
+    </div>
+  </section>
+
+  <div id="actions">
+    <label>Start from
+      <select id="starting-point"></select>
+    </label>
+    <button id="surprise">Surprise me</button>
+    <button id="copy-link">Copy link to this sword</button>
+    <button id="download" class="main">Download</button>
+    <p id="message" role="status"></p>
+  </div>
+
+  <nav id="tabs" role="tablist" aria-label="Parts">
+    <button role="tab" id="tab-blade" aria-controls="blade">Blade</button>
+    <button role="tab" id="tab-guard" aria-controls="guard">Guard</button>
+    <button role="tab" id="tab-grip" aria-controls="grip">Grip</button>
+    <button role="tab" id="tab-pommel" aria-controls="pommel">Pommel</button>
+    <button role="tab" id="tab-details" aria-controls="details">Name and stats</button>
+  </nav>
+
+  <section role="tabpanel" id="blade" aria-labelledby="tab-blade">
+    <div class="setting">
+      <label for="blade-length">Length</label>
+      <input type="range" id="blade-length" min="35" max="130" step="1">
+      <output id="blade-length-value" for="blade-length"></output>
+      <button id="original-length">Original length</button>
+    </div>
+    <h2>Shape</h2>
+    <div class="shapes long" id="blade-shapes"></div>
+    <h2>Steel</h2>
+    <div class="surfaces" id="blade-surfaces"></div>
+  </section>
+
+  <section role="tabpanel" id="guard" aria-labelledby="tab-guard" hidden>
+    <h2>Shape</h2>
+    <div class="shapes" id="guard-shapes"></div>
+    <h2>Material</h2>
+    <div class="surfaces wide" id="guard-surfaces"></div>
+  </section>
+
+  <section role="tabpanel" id="grip" aria-labelledby="tab-grip" hidden>
+    <h2>Length</h2>
+    <div class="choices" id="grip-lengths"></div>
+    <h2>Shape</h2>
+    <div class="shapes long" id="grip-shapes"></div>
+    <h2>Wrapping</h2>
+    <div class="surfaces" id="grip-surfaces"></div>
+    <h2>Lower half</h2>
+    <div class="choices" id="grip-halves"></div>
+    <div id="lower-half">
+      <div class="surfaces" id="second-surfaces"></div>
+      <h2>Ring between the halves</h2>
+      <div class="choices" id="no-ring"></div>
+      <div class="surfaces wide" id="ring-surfaces"></div>
+    </div>
+  </section>
+
+  <section role="tabpanel" id="pommel" aria-labelledby="tab-pommel" hidden>
+    <h2>Shape</h2>
+    <div class="shapes" id="pommel-shapes"></div>
+    <h2>Material</h2>
+    <div class="surfaces wide" id="pommel-surfaces"></div>
+  </section>
+
+  <section role="tabpanel" id="details" aria-labelledby="tab-details" hidden>
+    <div class="setting">
+      <label for="sword-name">Name in the game</label>
+      <input type="text" id="sword-name" maxlength="40" autocomplete="off">
+      <span>File and script name: <code id="item-name"></code></span>
+    </div>
+    <table>
+      <thead><tr><th></th><th>Damage</th><th>Strength needed</th><th>Value</th><th>Range</th></tr></thead>
+      <tbody id="stats"></tbody>
+    </table>
+    <p>The numbers are suggestions taken from the sword you started from. Adjust them to your mod.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Shapes and textures are our own and contain nothing from the games. This is a fan project and is not connected to Piranha Bytes or THQ Nordic.</p>
+</footer>
+<script>
+"use strict";
+/* SCRIPT */
+</script>
+</body>
+</html>

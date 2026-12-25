@@ -35,6 +35,10 @@ Schaden, Stärke, Wert und Reichweite sind nur Vorschläge und nicht im Kampf ge
 
 ## Eigene Schwerter bauen
 
+![Der Schwert-Builder](docs/builder.jpg)
+
+**Im Browser:** dieses Repository herunterladen und [`builder/index.html`](builder) öffnen. Kombiniert 29 Klingen, 23 Parierstangen, 4 Griffformen und 20 Knäufe mit 77 Oberflächen und ladet das Schwert mit Texturen und Item-Scripten herunter. Der Builder (englisch) hat eigene Texturen und braucht nichts aus den Spielen.
+
 ![Alle Teile des Baukastens](docs/parts.jpg)
 
 **Von Hand, in Blender:** `Blender/Parts.blend` öffnen, Klinge, Parierstange, Griff und Knauf aussuchen und ihre Position auf 0, 0, 0 setzen. Dann passen sie zusammen. Verbinden und mit [KrxImpExp](https://gitlab.com/Patrix9999/krximpexp) exportieren.
@@ -50,15 +54,16 @@ Neue Teile, neue Schwerter und Korrekturen sind willkommen, als Issue oder Pull 
 | Ordner | Inhalt |
 |---|---|
 | [`pack`](pack) | genau das, was im Download ist |
-| [`kit`](kit) | der Baukasten, aus dem das Paket entsteht |
-| [`tests`](tests) | Prüfungen für den Baukasten |
+| [`builder`](builder) | der Schwert-Builder für den Browser |
+| [`kit`](kit) | der Baukasten, aus dem Paket und Builder entstehen |
+| [`tests`](tests) | Prüfungen für Baukasten und Builder |
 | [`docs`](docs) | Bilder für diese Seite |
 
 ## Nutzung
 
-- **Code in `kit` und `tests`:** [MIT-Lizenz](LICENSE).
-- **Alles in `pack` und die Bilder:** frei für nichtkommerzielle Gothic-Mods, bitte nennt das Paket in den Credits. Siehe [LICENSE-ASSETS.md](LICENSE-ASSETS.md). Die Klingentextur beruht auf Originaltexturen von Gothic, die Rechte daran liegen bei THQ Nordic.
+- **Code in `kit`, `builder` und `tests`:** [MIT-Lizenz](LICENSE).
+- **Alles in `pack`, die Bilder, die Texturen des Builders und damit gebaute Schwerter:** frei für nichtkommerzielle Gothic-Mods, bitte nennt das Paket in den Credits. Siehe [LICENSE-ASSETS.md](LICENSE-ASSETS.md). Die Klingentextur des Pakets beruht auf Originaltexturen von Gothic, die Rechte daran liegen bei THQ Nordic.
 
-Modelle, Textur und Scripte sind mit Hilfe von KI (Claude) entstanden: Sie wurden per Script aus Einzelteilen gebaut und von Hand ausgewählt.
+Modelle, Texturen und Scripte sind mit Hilfe von KI (Claude) entstanden: Sie wurden per Script aus Einzelteilen gebaut und von Hand ausgewählt.
 
 Das ist ein Fanprojekt ohne Verbindung zu THQ Nordic oder Piranha Bytes.

@@ -1,6 +1,6 @@
 # Terms for the models, texture, item scripts and pictures
 
-These terms cover everything in `pack` and `docs`, and the downloads made from it. The code in `kit` and `tests` is under the [MIT licence](LICENSE).
+These terms cover everything in `pack` and `docs`, the textures in `builder`, the downloads made from them and the swords made with the builder. The code in `kit`, `builder` and `tests` is under the [MIT licence](LICENSE).
 
 You may use, change, take apart, recombine and share these files in **non-commercial** Gothic mods and other non-commercial fan projects. Please credit "New Blades by mtunix".
 
@@ -12,7 +12,7 @@ The files come as they are, without any warranty.
 
 # Nutzungsbedingungen für Modelle, Textur, Item-Scripte und Bilder
 
-Sie gelten für alles in `pack` und `docs` und für die daraus erstellten Downloads. Der Code in `kit` und `tests` steht unter der [MIT-Lizenz](LICENSE).
+Sie gelten für alles in `pack` und `docs`, für die Texturen in `builder`, die daraus erstellten Downloads und die mit dem Builder gebauten Schwerter. Der Code in `kit`, `builder` und `tests` steht unter der [MIT-Lizenz](LICENSE).
 
 Ihr dürft diese Dateien in **nichtkommerziellen** Gothic-Mods und anderen nichtkommerziellen Fanprojekten benutzen, verändern, zerlegen, neu kombinieren und weitergeben. Bitte nennt "New Blades von mtunix" in den Credits.
 

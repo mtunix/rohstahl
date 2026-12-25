@@ -10,6 +10,9 @@ This folder builds the swords in [`pack`](../pack). Swords are put together from
 | `newblades/parts/` | **The parts:** lists of all blades, guards, grips and pommels with their sizes |
 | `newblades/shapes/` | How each kind of part is turned into triangles |
 | `newblades/textures.py` | Named surfaces such as "red lattice", and where they are on the texture sheets |
+| `newblades/own_textures.py` | The same for our own sheets, which the builder uses |
+| `newblades/painting/` | Paints our own surfaces from scratch |
+| `newblades/builder_data.py` | Collects parts, surfaces and swords for the builder |
 | `newblades/swords.py` | Reads `swords.toml` |
 | `newblades/mesh.py` | A simple triangle mesh |
 | `newblades/item_scripts.py` | Writes the item scripts for the games |
@@ -17,7 +20,9 @@ This folder builds the swords in [`pack`](../pack). Swords are put together from
 | `templates/` | The README files of the download |
 | `build_pack.py` | Builds models, item scripts and Blender files |
 | `build_release.py` | Checks the pack and zips it |
-| `build_blade_texture.py` | Draws the blade texture. Only needed to change the texture itself. |
+| `build_blade_texture.py` | Draws the blade texture of the pack. Only needed to change the texture itself. |
+| `build_builder.py` | Puts the [sword builder](../builder) together |
+| `build_own_textures.py` | Paints the textures of the builder |
 
 ## What you need
 
@@ -50,6 +55,7 @@ This folder builds the swords in [`pack`](../pack). Swords are put together from
    ```
    blender --background --python kit/build_pack.py
    python3 -m unittest discover tests
+   python3 kit/build_builder.py
    ```
 
 If a name is misspelt, the error message lists the possible ones.

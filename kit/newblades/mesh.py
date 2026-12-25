@@ -11,8 +11,17 @@ TexturePoint = tuple[float, float]  # position on a surface: (across, along), ea
 @dataclass(frozen=True)
 class Triangle:
     points: list[Point]
-    texture_points: list[TexturePoint]  # position on the whole texture sheet
-    sheet: str
+    surface: str
+    on_surface: list[TexturePoint]  # one position on the surface per point
+
+    @property
+    def sheet(self) -> str:
+        return SURFACES[self.surface].sheet
+
+    @property
+    def texture_points(self) -> list[TexturePoint]:
+        """Positions on the whole texture sheet."""
+        return [SURFACES[self.surface].on_sheet(across, along) for across, along in self.on_surface]
 
 
 class Mesh:
@@ -27,7 +36,6 @@ class Mesh:
 
     def add_polygon(self, surface: str, points: list[Point], texture: list[TexturePoint], facing: Point):
         """Adds a flat polygon. `facing` is any direction on the side it should be visible from."""
-        region = SURFACES[surface]
         for i in range(1, len(points) - 1):
             corners = [points[0], points[i], points[i + 1]]
             corner_texture = [texture[0], texture[i], texture[i + 1]]
@@ -37,8 +45,7 @@ class Mesh:
             if _dot(normal, facing) < 0:
                 corners.reverse()
                 corner_texture.reverse()
-            on_sheet = [region.on_sheet(across, along) for across, along in corner_texture]
-            self.triangles.append(Triangle(corners, on_sheet, region.sheet))
+            self.triangles.append(Triangle(corners, surface, corner_texture))
 
     def add_tube(
         self,

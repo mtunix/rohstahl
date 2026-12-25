@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""Paints our own texture sheets for the builder. Needs numpy and Pillow.
+
+    pip install numpy pillow
+    python3 kit/build_own_textures.py
+
+writes the sheets as PNG to builder/textures. Takes about 20 seconds.
+"""
+
+import sys
+
+import numpy as np
+from PIL import Image
+
+sys.dont_write_bytecode = True
+
+from newblades import paths
+from newblades.own_textures import GROUPS, SHEET_SIZE
+from newblades.painting import blades, discs, metals, wrappings
+from newblades.painting.brushes import Canvas, light, weather
+
+PAINTERS = {"wrapping": wrappings, "metal": metals, "disc": discs, "steel": blades}
+
+
+def main():
+    sheets = {}
+    for kind, group in GROUPS.items():
+        painters = PAINTERS[kind].SURFACES
+        if set(painters) != set(group.names):
+            sys.exit(f"own_textures.py and painting disagree about: {set(painters) ^ set(group.names)}")
+
+        sheet = sheets.setdefault(group.sheet, np.zeros((SHEET_SIZE, SHEET_SIZE, 3)))
+        for name in group.names:
+            left, top = group.place(name)
+            sheet[top : top + group.height, left : left + group.width] = paint(name, painters[name], group)
+
+    paths.BUILDER_TEXTURES.mkdir(parents=True, exist_ok=True)
+    for name, sheet in sheets.items():
+        file = paths.BUILDER_TEXTURES / f"{name}.png"
+        Image.fromarray((sheet * 255 + 0.5).astype(np.uint8)).save(file, optimize=True)
+        print(f"Done: {file} ({file.stat().st_size // 1024} KB)")
+
+
+def paint(name: str, painter, group) -> np.ndarray:
+    # The random numbers depend on the name, so a new surface does not change the others.
+    canvas = Canvas(
+        group.width, group.height, seed=sum(ord(letter) * 31**i for i, letter in enumerate(name)) % 2**32
+    )
+    return light(weather(canvas, painter(canvas)))
+
+
+if __name__ == "__main__":
+    main()

@@ -30,6 +30,8 @@ class Thorn:
     edge: float  # position of the blade's edge there
     tip_distance: float
     tip_across: float
+    half_thickness: float = 0.4
+    sunk_in: float = 0.6  # it starts a little inside the blade
 
 
 @dataclass(frozen=True)
@@ -76,6 +78,8 @@ class Blade:
                     thorn.edge * wider,
                     thorn.tip_distance * scale,
                     thorn.tip_across * wider,
+                    thorn.half_thickness * thicker,
+                    thorn.sunk_in * wider,
                 )
                 for thorn in self.thorns
             ],
@@ -149,12 +153,10 @@ class Blade:
             mesh.add_polygon(self.surface, [front, back, (-distance, y, 0)], texture, (0, -y, 0))
 
     def _add_thorn(self, mesh: Mesh, thorn: Thorn):
-        half_thickness = 0.4
-        sunk_in = 0.6  # the thorn starts a little inside the blade
         direction = -1 if thorn.edge < 0 else 1
         edge_texture, middle_texture = (0.97, 0.8) if direction > 0 else (0.03, 0.2)
 
-        y = thorn.edge - direction * sunk_in
+        y = thorn.edge - direction * thorn.sunk_in
         middle_distance = (thorn.start + thorn.end) / 2
         start, end, tip = (-thorn.start, y, 0), (-thorn.end, y, 0), (-thorn.tip_distance, thorn.tip_across, 0)
         start_texture = (edge_texture, self._along(thorn.start))
@@ -162,7 +164,7 @@ class Blade:
         end_texture = (edge_texture, self._along(thorn.end))
 
         for side in (1, -1):
-            middle = (-middle_distance, y, side * half_thickness)
+            middle = (-middle_distance, y, side * thorn.half_thickness)
             first_half = [start_texture, middle_point_texture, end_texture]
             second_half = [middle_point_texture, end_texture, end_texture]
             mesh.add_polygon(self.surface, [start, middle, tip], first_half, (0, 0, side))
