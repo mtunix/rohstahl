@@ -7,12 +7,12 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "kit"))
 sys.dont_write_bytecode = True
 
-from newblades import paths
-from newblades.item_scripts import GAMES, script_name, write_script
-from newblades.mesh import Mesh
-from newblades.parts import BLADES, GRIPS, GUARDS, POMMELS
-from newblades.shapes.grip import GRIP_LENGTHS
-from newblades.swords import load_swords
+from rohstahl import paths
+from rohstahl.item_scripts import GAMES, script_name, write_script
+from rohstahl.mesh import Mesh
+from rohstahl.parts import BLADES, GRIPS, GUARDS, POMMELS
+from rohstahl.shapes.grip import GRIP_LENGTHS
+from rohstahl.swords import load_swords
 
 MOST_TRIANGLES = 250  # the original weapons have about 100
 

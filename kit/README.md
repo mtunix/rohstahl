@@ -7,22 +7,29 @@ This folder builds the swords in [`pack`](../pack). Swords are put together from
 | File or folder | What it is |
 |---|---|
 | `swords.toml` | **The swords:** name, parts and stats. Start here. |
-| `newblades/parts/` | **The parts:** lists of all blades, guards, grips and pommels with their sizes |
-| `newblades/shapes/` | How each kind of part is turned into triangles |
-| `newblades/textures.py` | Named surfaces such as "red lattice", and where they are on the texture sheets |
-| `newblades/own_textures.py` | The same for our own sheets, which the builder uses |
-| `newblades/painting/` | Paints our own surfaces from scratch |
-| `newblades/builder_data.py` | Collects parts, surfaces and swords for the builder |
-| `newblades/swords.py` | Reads `swords.toml` |
-| `newblades/mesh.py` | A simple triangle mesh |
-| `newblades/item_scripts.py` | Writes the item scripts for the games |
-| `newblades/blender_scene.py` | Everything that talks to Blender |
+| `rohstahl/parts/` | **The parts:** lists of all blades, guards, grips and pommels with their sizes |
+| `rohstahl/shapes/` | How each kind of part is turned into triangles |
+| `rohstahl/textures.py` | Named surfaces such as "red lattice", and where they are on the texture sheets |
+| `rohstahl/own_textures.py` | The same for our own sheets, which the builder uses |
+| `rohstahl/painting/` | Paints our own surfaces from scratch |
+| `rohstahl/pictures.py` | Reads and writes `.TGA`, `.PNG` and `.WebP` for the pack and the builder |
+| `rohstahl/builder_data.py` | Collects parts, surfaces and swords for the builder |
+| `rohstahl/swords.py` | Reads `swords.toml` |
+| `rohstahl/mesh.py` | A simple triangle mesh |
+| `rohstahl/item_scripts.py` | Writes the item scripts for the games |
+| `rohstahl/blender_scene.py` | Everything that talks to Blender |
 | `templates/` | The README files of the download |
 | `build_pack.py` | Builds models, item scripts and Blender files |
+| `convert_pack.mjs` | Converts the models for both games, so that the games do not have to do it (`pack/Compiled`). Run it after `build_pack.py` |
+| `read_model.mjs` | Reads a `.3DS` file, for `convert_pack.mjs` and the tests |
 | `build_release.py` | Checks the pack and zips it |
 | `build_blade_texture.py` | Draws the blade texture of the pack. Only needed to change the texture itself. |
 | `build_builder.py` | Puts the [sword builder](../builder) together |
-| `build_own_textures.py` | Paints the textures of the builder |
+| `build_homepage.mjs`, `measure.mjs` | Puts the [homepage](../homepage) together and measures the swords for it |
+| `export_models.mjs`, `build_pictures.py` | Makes the pictures of the homepage |
+| `build_own_textures.py` | Paints the high-res textures of the builder |
+| `build_upscaled_textures.py` | Makes sharper versions of the textures from the games. Needs your own copy of them. |
+| `build_classic_textures.py` | Makes the classic versions of them, which look like the textures of the games |
 
 ## What you need
 
@@ -58,11 +65,13 @@ This folder builds the swords in [`pack`](../pack). Swords are put together from
    python3 kit/build_builder.py
    ```
 
+   Then add the new names to `builder/source/german_names.js` and, for a new part, to `builder/styles.toml`. The tests tell you what is missing. The [homepage](../homepage/README.md) needs new pictures, too.
+
 If a name is misspelt, the error message lists the possible ones.
 
 ## Adding a part
 
-Add an entry to one of the lists in `newblades/parts`. This is a simple blade, 76 cm long:
+Add an entry to one of the lists in `rohstahl/parts`. This is a simple blade, 76 cm long:
 
 ```python
 "Broad round-tipped blade": Blade(
@@ -81,11 +90,11 @@ Add an entry to one of the lists in `newblades/parts`. This is a simple blade, 7
 
 A blade is a row of cross-sections, called stations, that ends in a tip. Sizes are in centimetres. The guard is at the origin, the blade points to -x and the grip to +x.
 
-To keep the original look, stay below 250 triangles for a whole sword and use the surfaces listed in `newblades/textures.py`.
+To keep the original look, stay below 250 triangles for a whole sword and use the surfaces listed in `rohstahl/textures.py`.
 
 ## Making a release
 
-1. Look at every new or changed sword once in each game. The game then converts it to `_work/Data/Meshes/_compiled/<NAME>.MRM`. Copy these files to `pack/Compiled/Gothic1` and `pack/Compiled/Gothic2`.
+1. Run `node kit/convert_pack.mjs`, and look at every new or changed sword once in each game.
 2. Raise the number in `VERSION` and describe the changes in `CHANGELOG.md`.
 3. Run `python3 kit/build_release.py`. It checks that nothing is missing and writes the zip to `dist`.
 

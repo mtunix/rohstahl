@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Leaf in rust",
+    "german": "Blatt in Rost",
+    "style": "worn",
+    "design": {
+      "blade": "Hollow leaf", "bladeLength": 84, "steel": "rusted steel",
+      "guard": "Bent iron bar", "guardSurface": "spotted iron",
+      "gripShape": "straight", "gripLength": "hand-and-a-half", "wrapping": "hemp rope", "secondWrapping": null, "ring": null,
+      "pommel": "Iron nut", "pommelSurface": "spotted iron"
+    }
+  },
+  {
+    "name": "Leaf in plain steel",
+    "german": "Blatt in schlichtem Stahl",
+    "style": "plain",
+    "design": {
+      "blade": "Hollow leaf", "bladeLength": 84, "steel": "fullered steel",
+      "guard": "Heavy iron cross", "guardSurface": "polished steel",
+      "gripShape": "waisted", "gripLength": "hand-and-a-half", "wrapping": "brown leather", "secondWrapping": null, "ring": null,
+      "pommel": "Steel almond", "pommelSurface": "polished steel"
+    }
+  },
+  {
+    "name": "Leaf in black",
+    "german": "Blatt in Schwarz",
+    "style": "dark",
+    "design": {
+      "blade": "Hollow leaf", "bladeLength": 84, "steel": "blackened steel",
+      "guard": "Dark crescent", "guardSurface": "black iron",
+      "gripShape": "bottle", "gripLength": "hand-and-a-half", "wrapping": "black leather", "secondWrapping": null, "ring": null,
+      "pommel": "Long dark knob", "pommelSurface": "black iron"
+    }
+  },
+  {
+    "name": "Leaf with horns",
+    "german": "Blatt mit Hörnern",
+    "style": "wild",
+    "design": {
+      "blade": "Hollow leaf", "bladeLength": 84, "steel": "mossy steel",
+      "guard": "Dark horns", "guardSurface": "crawler chitin",
+      "gripShape": "straight", "gripLength": "hand-and-a-half", "wrapping": "marsh cord", "secondWrapping": null, "ring": null,
+      "pommel": "Horn claw", "pommelSurface": "crawler chitin"
+    }
+  }
+]

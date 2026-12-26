@@ -3,7 +3,7 @@
 
     python3 kit/build_release.py
 
-writes dist/NewBlades-<version>.zip. The version is in the file VERSION.
+writes dist/Rohstahl-<version>.zip. The version is in the file VERSION.
 """
 
 import re
@@ -13,9 +13,9 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True
 
-from newblades import paths
-from newblades.item_scripts import GAMES
-from newblades.swords import Sword, load_swords
+from rohstahl import paths
+from rohstahl.item_scripts import GAMES
+from rohstahl.swords import Sword, load_swords
 
 IGNORED = ("ITMELEEREST.TGA", ".blend1")  # an original texture you may have added, and backups
 PRIVATE_FOLDER = re.compile(rb"/home/|/Users/|[A-Z]:\\Users\\")
@@ -31,7 +31,7 @@ def main():
     if problems:
         sys.exit("\n".join(problems))
 
-    archive = write_zip(files, f"NewBlades-{version}")
+    archive = write_zip(files, f"Rohstahl-{version}")
     print(f"Done: {archive} ({archive.stat().st_size // 1024} KB, {len(files)} files)")
 
 

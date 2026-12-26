@@ -7,7 +7,11 @@
 //     secondWrapping: "red lattice" (or null for a grip in one piece), ring: "beast chrome" (or null),
 //     pommel: "Silver disc", pommelSurface: "silver disc" }
 //
+// The newer parts have a texture painted just for them. A design asks for it with the surface "own".
+//
 // Sizes are in cm. The guard is at the origin, the blade points to -x.
+
+export const OWN = "own";
 
 export function findByName(list, name) {
   const found = list.find((entry) => entry.name === name);
@@ -37,7 +41,7 @@ export function buildBlade(design, data) {
 export function buildGuard(design, data) {
   const guard = findByName(data.guards, design.guard);
   const mesh = guard.meshes.any ?? guard.meshes[design.gripLength];
-  const turned = kindOf(guard.surface, data) !== kindOf(design.guardSurface, data);
+  const turned = design.guardSurface !== OWN && kindOfPart(guard, data) !== kindOf(design.guardSurface, data);
   return toTriangles(mesh.all, design.guardSurface, data, undefined, turned);
 }
 
@@ -70,15 +74,29 @@ export function kindOf(surfaceName, data) {
   return findByName(data.surfaces, surfaceName).kind;
 }
 
-/** Surfaces that suit a part: discs only fit disc pommels, everything else can be metal, horn or wood. */
+/** The kind of surface a part was made for. */
+function kindOfPart(part, data) {
+  return part.kind ?? kindOf(part.surface, data);
+}
+
+/**
+ * Surfaces that suit a blade, guard, grip or pommel. Its own texture comes first, if it has one.
+ * Discs only fit disc pommels; guards and other pommels can be metal, horn or wood.
+ */
 export function surfacesFor(part, data) {
-  const kind = kindOf(part.surface, data);
-  if (kind === "disc") return data.surfaces.filter((surface) => surface.kind === "disc");
-  const woods = ["dark wood", "red wood", "pale wood"];
-  return data.surfaces.filter((surface) => surface.kind === "metal" || woods.includes(surface.name));
+  const kind = kindOfPart(part, data);
+  const suits = (surface) => surface.kind === kind || (kind === "metal" && surface.name.endsWith(" wood"));
+  const own = part.own ? [{ name: OWN, kind, ...part.own }] : [];
+  return [...own, ...data.surfaces.filter(suits)];
+}
+
+/** A grip shape in the form that surfacesFor needs. */
+export function gripPart(shape, data) {
+  return { kind: "wrapping", own: data.grips[shape].own };
 }
 
 function toTriangles(mesh, surfaceName, data, move = (point) => point, turned = false) {
+  if (surfaceName === OWN) return toOwnTriangles(mesh, move);
   const surface = findByName(data.surfaces, surfaceName);
   const corner = (number) => mesh.corners.slice(number * 5, number * 5 + 5);
   const triangles = [];
@@ -95,11 +113,26 @@ function toTriangles(mesh, surfaceName, data, move = (point) => point, turned = 
   return triangles;
 }
 
-/** From a position on a surface (0 to 1) to one on the sheet, two pixels off the border. */
+/** Triangles with the texture that was painted for this part. */
+function toOwnTriangles(mesh, move) {
+  const triangles = [];
+  for (let i = 0; i < mesh.faces.length; i += 3) {
+    const corners = mesh.faces.slice(i, i + 3);
+    triangles.push({
+      sheet: mesh.own.sheet,
+      points: corners.map((number) => move(mesh.corners.slice(number * 5, number * 5 + 3))),
+      texture: corners.map((number) => mesh.own.texture.slice(number * 2, number * 2 + 2)),
+    });
+  }
+  return triangles;
+}
+
+/** From a position on a surface (0 to 1) to one on the sheet, two pixels off the border. The grain of some surfaces runs downwards. */
 function onSheet(surface, across, along, data) {
   const [left, top, width, height] = surface.box;
   const margin = 2;
   const limit = (value) => Math.min(Math.max(value, 0), 1);
+  if (surface.onItsSide) [across, along] = [along, across];
   return [
     (left + margin + limit(across) * (width - 2 * margin)) / data.sheetSize,
     (top + margin + limit(along) * (height - 2 * margin)) / data.sheetSize,

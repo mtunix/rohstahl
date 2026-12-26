@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohstahl: swords for Gothic 1 and Gothic II</title>
+<meta name="description" content="New swords for Gothic 1 and Gothic II: look at them, change them in your browser and play with them.">
+<link rel="icon" type="image/png" href="ICON">
+<!-- The preview that forums and chats show for a link. It needs the full address of the page on the web. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rohstahl: swords for Gothic 1 and Gothic II">
+<meta property="og:description" content="New swords for Gothic 1 and Gothic II: look at them, change them in your browser and play with them.">
+<meta property="og:url" content="https://mtunix.github.io/rohstahl/">
+<meta property="og:image" content="https://mtunix.github.io/rohstahl/homepage/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>/* STYLE */</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#swords">Swords</a>
+    <a href="BUILDER" data-builder>Sword builder</a>
+    <a href="#get">Get them into your game</a>
+    <a href="#origin">What is our own</a>
+    <button id="language"></button>
+  </nav>
+  <div id="lead">
+    <div>
+      <h1>Rohstahl</h1>
+      <p id="intro"></p>
+      <div class="actions">
+        <a class="button main" href="#swords">See the swords</a>
+        <a class="button" href="BUILDER" data-builder>Build your own</a>
+      </div>
+    </div>
+    <img src="PICTURES/crawlers-bite-lead.webp" alt="" width="2000" height="1100">
+  </div>
+</header>
+
+<main>
+  <section id="swords">
+    <h2>The swords</h2>
+    <p>All at the same scale. Click one for a closer look.</p>
+    <div id="filter" role="group" aria-label="Show">
+      <div class="choices" id="hand-filter"></div>
+      <div class="choices" id="style-filter"></div>
+    </div>
+    <div id="wall"></div>
+    <p id="nothing" hidden>Nothing fits both choices.</p>
+  </section>
+
+  <section id="builder">
+    <h2>One blade, four swords</h2>
+    <p id="parts"></p>
+    <div id="variants"></div>
+    <a class="button main" href="BUILDER" data-builder>Open the sword builder</a>
+  </section>
+
+  <section id="get">
+    <h2>Get them into your game</h2>
+    <div class="columns">
+      <div>
+        <h3>For playing</h3>
+        <ol>
+          <li>Install the free mod loader <a href="https://github.com/szapp/Ninja/releases/latest">Ninja</a>.</li>
+          <li>Download the swords you like, or all of them, and copy the file into the Data folder of your game.</li>
+          <li>Buy them from Fisk in the Old Camp (Gothic 1) or from Hakon in Khorinis (Gothic II). This works with your savegames, too.</li>
+        </ol>
+        <a class="button" href="BUILDER#tab=collection" data-builder>Choose swords to download</a>
+      </div>
+      <div>
+        <h3>For your own mod</h3>
+        <p>The builder also gives you models, textures and item scripts for both games. The first 25 swords come as a pack with Blender files, too.</p>
+        <a class="button" href="https://github.com/mtunix/rohstahl">Pack and building kit on GitHub</a>
+      </div>
+    </div>
+    <div class="columns screenshots">
+      <figure><img src="PICTURES/gothic1.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption>Black Briar in Gothic 1</figcaption></figure>
+      <figure><img src="PICTURES/gothic2.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption>Black Briar in Gothic II</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="origin">
+    <h2>What is our own</h2>
+    <dl class="columns">
+      <div><dt><span>Our own work</span>Models</dt><dd>All blades, guards, grips and pommels were built from scratch. No model from the games was used.</dd></div>
+      <div><dt><span>Our own work</span>Textures of the new designs</dt><dd id="new-designs"></dd></div>
+      <div><dt><span>Derived from the games</span>Blade textures of the other 25 swords</dt><dd>Based on a texture of the games and reworked: sharper, with new scratches, pits and wear. The ornaments and the basic look are from the original.</dd></div>
+      <!-- HILTS -->
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p>This is a fan project and is not connected to Piranha Bytes or THQ Nordic. The rights to all material from the games belong to THQ Nordic. The models and textures were made with the help of AI (Claude).</p>
+</footer>
+
+<dialog id="details" aria-labelledby="sword-name">
+  <button id="close" aria-label="Close">×</button>
+  <h2 id="sword-name"></h2>
+  <p id="sword-facts"></p>
+  <div id="sword-drawing"></div>
+  <dl id="sword-parts"></dl>
+  <div id="sword-stats"></div>
+  <div class="actions">
+    <a class="button main" id="change">Change it in the builder</a>
+    <button id="previous">Previous</button>
+    <button id="next">Next</button>
+  </div>
+</dialog>
+<script>
+/* SCRIPT */
+</script>
+</body>
+</html>

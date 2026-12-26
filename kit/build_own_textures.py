@@ -4,20 +4,21 @@
     pip install numpy pillow
     python3 kit/build_own_textures.py
 
-writes the sheets as PNG to builder/textures. Takes about 20 seconds.
+writes the high-res sheets to builder/textures. Takes about a minute.
+Then run build_classic_textures.py.
 """
 
 import sys
 
 import numpy as np
-from PIL import Image
 
 sys.dont_write_bytecode = True
 
-from newblades import paths
-from newblades.own_textures import GROUPS, SHEET_SIZE
-from newblades.painting import blades, discs, metals, wrappings
-from newblades.painting.brushes import Canvas, light, weather
+from rohstahl import paths
+from rohstahl.own_textures import GROUPS, SHEET_SIZE
+from rohstahl.painting import blades, discs, metals, wrappings
+from rohstahl.painting.brushes import Canvas, light, weather
+from rohstahl.pictures import save_webp
 
 PAINTERS = {"wrapping": wrappings, "metal": metals, "disc": discs, "steel": blades}
 
@@ -36,8 +37,8 @@ def main():
 
     paths.BUILDER_TEXTURES.mkdir(parents=True, exist_ok=True)
     for name, sheet in sheets.items():
-        file = paths.BUILDER_TEXTURES / f"{name}.png"
-        Image.fromarray((sheet * 255 + 0.5).astype(np.uint8)).save(file, optimize=True)
+        file = paths.BUILDER_TEXTURES / f"{name}.webp"
+        save_webp((sheet * 255 + 0.5).astype(np.uint8), file)
         print(f"Done: {file} ({file.stat().st_size // 1024} KB)")
 
 

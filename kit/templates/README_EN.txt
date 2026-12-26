@@ -1,7 +1,7 @@
-NEW BLADES - swords for modders
+ROHSTAHL - swords for modders
 Version {VERSION}, for Gothic 1 and Gothic II: Night of the Raven
 By: mtunix
-https://github.com/mtunix/gothic-new-blades
+https://github.com/mtunix/rohstahl
 
 25 melee weapons in the style of the original games, from rusty scrap to
 master blades. This is not a playable mod but a pack of models for your own
@@ -11,10 +11,11 @@ projects.
 CONTENTS
 
   Meshes\      25 models as .3DS
-  Textures\    NEWBLADES_BLADES.TGA, the blade texture (1024 x 1024)
+  Textures\    ROHSTAHL_BLADES.TGA, the blades (1024 x 1024)
+               ROHSTAHL_HILTS.TGA, the hooked hilts (512 x 256)
   Scripts\     ready-made item instances for Gothic 1 (G1) and Gothic II (G2),
                with German (DE) or English (EN) names
-  Compiled\    the same models and the texture as converted by the games
+  Compiled\    the same models and textures as converted by the games
                (.MRM and -C.TEX), separate for Gothic 1 and Gothic II
   Blender\     Swords.blend: all 25 swords, sorted by quality
                Parts.blend: every blade, guard, grip and pommel on its own,
@@ -24,13 +25,13 @@ CONTENTS
 HOW TO GET THE SWORDS INTO YOUR MOD
 
   1. Copy Meshes\*.3DS to _work\Data\Meshes\ (subfolders are fine).
-  2. Copy Textures\NEWBLADES_BLADES.TGA to _work\Data\Textures\.
+  2. Copy Textures\*.TGA to _work\Data\Textures\.
   3. Put ONE matching file from Scripts\ next to your items, for example
-     NB_Swords_G2_EN.d, and list it in Gothic.src. It has to come after the
+     Rohstahl_G2_EN.d, and list it in Gothic.src. It has to come after the
      constants and classes, best next to the other weapons.
-  4. Parse the scripts again. The game converts models and texture the first
+  4. Parse the scripts again. The game converts models and textures the first
      time it shows them.
-  5. To test, type in the console:  insert ItMw_NB_RedLeaf
+  5. To test, type in the console:  insert ItMw_RS_RedLeaf
 
 If you do not want the game to convert anything, use the files from Compiled\
 instead: .MRM go to _work\Data\Meshes\_compiled\ and .TEX to
@@ -39,9 +40,9 @@ _work\Data\Textures\_compiled\.
 
 GOOD TO KNOW
 
-  - Grips, guards and pommels use the original texture ITMELEEREST.TGA. Both
-    games already have it, so it is not included. To see it in Blender as
-    well, put it into the Textures\ folder of this pack.
+  - All other grips, guards and pommels use the original texture
+    ITMELEEREST.TGA. Both games already have it, so it is not included. To
+    see it in Blender as well, put it into the Textures\ folder of this pack.
   - Damage, strength, value and range are only suggestions and have not been
     tested in fights. Adjust them to your mod.
   - The origin of each model is at the guard, as with the original weapons.
@@ -67,5 +68,5 @@ USE
   THQ Nordic. The terms of the Mod Development Kit rule out any commercial
   use.
 
-  Models, texture and scripts were made with the help of AI (Claude): built by
+  Models, textures and scripts were made with the help of AI (Claude): built by
   script from separate parts and picked by hand.

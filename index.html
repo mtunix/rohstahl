@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohstahl: swords for Gothic 1 and Gothic II</title>
+<meta name="description" content="New swords for Gothic 1 and Gothic II: look at them, change them in your browser and play with them.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<!-- The preview that forums and chats show for a link. It needs the full address of the page on the web. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rohstahl: swords for Gothic 1 and Gothic II">
+<meta property="og:description" content="New swords for Gothic 1 and Gothic II: look at them, change them in your browser and play with them.">
+<meta property="og:url" content="https://mtunix.github.io/rohstahl/">
+<meta property="og:image" content="https://mtunix.github.io/rohstahl/homepage/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>@font-face {
+  font-family: "Rohstahl Heading"; /* Cinzel by Natanael Gama, reduced; see builder/source/font/OFL.txt */
+  src: url("data:font/woff2;base64,d09GMgABAAAAADUUABAAAAAAeYQAADSyAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGoE4G8BEHHIGYD9TVEFUKgCDYBEICoGZePttATYCJAOGXguDMgAEIAWDZAcgDAcbr2cF3Bh62DhgxrB2kyKqSf1k/1+Tk8MWrw34DzHbVJCyUDkGMVypTEEZppGqULCWFPfZ9DSsPcnEIOqSRMkXPep2RY/o+5nccN1s3DhhvpaeYaj5U/OJij+G1OcIjX2Sy0P92LM/u/chopbEstt0vJJIDJHOdPGqDdr/c49ozuYuQm4jQAhRJARIQhKSgAePEAcCgRAoHqxAgQItUBWqTsW+tP5Sod+vGBV/6Uvtxfr8e99a/P/2a3fE2Lc22KyYYVISIZK8cvp+TEugNEoAVbiAD45+UamFui2X9Pu9SEUR0QlWtg2ibODmdv+trquuriEIgsQIRe9/5/LN7vm5uQkl7myrD3GhEiWlQ/5pBtc066bUC4WSQL0aEx9ze7y0SbkA/iGCud2Qn/0Ms0RJeIyU0O6+d2o7gYMZuSgwFIgOgAW2lXTDTqpj0P5qf20O07saEj4AGF3LXubazD4CTB2MIX7OkiWgQl9dHHevauv/35+W7bsfxl9e8h84Gs+G/pLtZRfdaIk9Aaan977m/6f3/wgsg2TLGDAMSA7JXhJYPrLGg17GKtyRYcGwCNSFuMvJ6cOn3xTdnlQpy+T0VDRlmjZFE9/8qX6WiDNbN2pOOQRVqBF0zN/s9vY2+ta3ox3uOjqRzklwQYIEkSD92vd+9pv5EK7LuUIUpkQZuPy7/wkJoDUAKQQGg6GhwSAIhoEBw8KC4eDCiITChAuHiRABIyWFUVLDJEqESZYMk0oHkyMHxsAAY2KCMTPDOOXDlPDAeHlhypXDVKuGqdcA06QZpl07TKdOmG7dMBjQUpR4+OKnsxhYx7572oGFDKhjGBBHf7ragQYEEMhwNDjUpB7mJTJwOirmUidn2jMN61x4hzNtls/GDz6YnNhTkWkkYfjl2ZF9uZwXJZO4qJBY0ko1curquSTcL9HyNl8zDNOubuyu6+w7abPOqbf6qfOr/rbB/w+7IW6oY3KO+TivRIpuDrSe6+fO241nvk44NgwBtBaGEEEuhEKsKAn05EzypXCpYeDTza0P5etNMVWDReWbDFii2Qq1xSq11Xq1zR51ggMXpt0jH+pA1mz5i+iUH21/mwnXLnmH0Y2BSLZ+J7staT8l3DLrPcCcBtpcAAUkApJgqQ2kwYNKEAQDF3jABwEIIQRCIRzkEANK0IMJzGABK9jADg7Ig3xwQSEUgRtKwAO1UAf18OiM4IBXxPpRJQ2asPwPZbL+DmGCC4ZarJQnUwm2v05+9pOB8rL30C/JEcCRHbGl4liYZtZAq/mfmq2JZLQnSe/qfvJL+w8HrTXhHWRZAHj1kYUWOLArUiFHDARvnDFAOiCusxI0qIY9eA8FyAFxl044oi7z60RPkxx5PqyeaDFx5DZe+yVw/hKKd3aBh8ATXvCGD3zRjxAgsToNQqzUIVHXkWJuGp4IqibsFs2jsilPa/okQBSz9kZpPCSC83ryimoVYgK6OmW7xC0vbqxU0ZUaLOW2I3nIQySLZaRPXO2H4TIuIECCAg0GLCu2h5+VtOBt5dqGtqtpD/bhAA7hCI7hZPwzWeclF21XNl3H2Q3gdvx/Wcwdkse6xhMIkKBAgwF75gbITNvc0ELdlpTtpO12aQ/24QAO4QiO4WT8C+suBVfAn3eT4JaULtiVNPedT6KAiYvIL5Kw/5B1YggC0B2A2R+qDyZ8KgTdS4EsQqm75zboitFF5VRrYQSCndpEhiwnPnjtWRDFbGEXr1k8zEmtEs6l+A4FC0A8OUoNDJiLBp3WGXAoOy5T8flZpokTFjtbD7tllPkblYN4WcrQqpM0RcV5ffWU++xwlGLjAjGW0ew8c2WVe1nrOtoxju3g9E7UxfFJ2+JAA6wbWGLldn3UpWMYjc2K/i8v0gFWio0DcG/5bR5AW1FIzMs1HpA12eL40IBtsvqhkg2AzX+gLs9cjYgM/DNlaaic1nh2uF/qpeB94YedtD4k4hMrTuMyEDfWJ4uIcgvdplCk+iiq0sIe3AgMjGD0RCF3LfSZ/eDEEXOc6R1dRoL2QHaLLjux2c+q7rJO1Wmwei24fuVi0Mqa9B43ukHLozMc9KiDnx/2qbywFQYThBaXNbyw0FijdullRXrBEnKZIw0WUzDl3OchS1lAqVYi8BFJLlh8IRvaX228HNf8QeZqEjFoaqiUtB87QEflNqgbpeMmkoT9XSl0i7SwiIGG0vf9LRtn6BlQdZN7ckHaSbVa+4baZeGtoMwvkBQ4XRpYiAuSyp7lnX3DtkN1z0rGB5Y6t5/GAA5n6PzNcVJFKY5ynVGE+1jNHYoNKE0yJ50aeFpoDrxqavkW+/LMF3mkQ4K7vLy8rhiR2GIr54WmtXhl5y7ZtzM7j0U9L2J7kGavyyVy9YEyiCe3cZUCSgYXUpyalukKOOgeaeatyFa12p/H5aZ25ZDmmJVhSSu6zGMPA0/taj2pdeGHiviQuvTkPnG5LQ5q5LXVvIqH0Ef6BiJkcn22ZDnAFMsgumxm7yIDjD9KY3lZrD3O3gZ3+0zrI0TQx21yh4Hj+D548CnRiHGwAuKc6OCFYPDBmZJxkUJPDLfPdJuhIw0qHG+dBjzp8JwhZkkw/c0LMTLpQ+T5USAT7hZ3ZJ6O9aTsT7PqljRftmnH021+gF2+at5T0SZwqFJB4C3Yc+tSTBZXvlUdlqTYNs82944l4jlUemoITnLgNR6C7+RT0666lVz3fpbSxrGBCBFAX+t6FhWlJRhEDckafuBNex95huW7YaKzKIa3U/95xbCHHqhWS+4SMHAMmrmHev9VM9xzcDLZtW69IWoOvl7oFybN36gYswQxVNEh5zje18Kuu0RjSKXyRq08uAn6/YP+mrkHGgzxbL9btMaX37HXYTHrqClyzILJZuF8VFflfqnR9EiNm8T2tla7OwSq9lJr/FGwkzm7MArK5Ws/JnuAzQjBgQfGJ+jjcbMkMrzy499KwauIHFUMSK8whnZHtTTz+c0Obx3qZjrBDhw/PuWCowM3h4T93z+xUq7UTYIeVvoj3L7XhZfeWMjoSc+0z5m3W6bmUFI+QxWyNrIJQ1qlyp/1bFjr50LN0bY7YijhUFyMJEqOXk7VzSWV7sC4W81+UPUvwIPprM92t5GfZJ60m6U0fOiVTREuJfwX6rKXiBEWln1dxy1T65KWfTseVEwe+PDBYxQMAYkGrFzDzXblFQ89e0llmBrota+GW0muprakNUfRouSx7A9hPmLBETD5wHrT5VtsiWlWWGGmNdaZZdABcx133AqnnLLSIx9aBYP5EPVOI4vFBqyA/IZqQlB+CCk6DaYrdvIychgRFj/EVFYrSBxOxRA0jSJeMJAKKFqCMLgTZFklhij+rqTyqdKQRAhw8qANZuLLIvhJl8iWIkO6JIlUdBSSwaSOwBXAeGEdMKcYIPfZaDgxrsCKXDDQQZutRmOKqlUao+JIqTwRP3UjRoAkHXNGHKPD4J5WiIcWckCI350uiUUYEEB8V4xHm7AII7uQjUjGhDMIsUElDpXgn3SBWDIKMaJEEpMLJwWT2hdbAOOFtcWcwoDcdaM8fGysimww0J6brYYWRLDjt+RU/veBAj5gmCYL3rlikkVFxRd1lb586mZ9saPIkfQ3g1c+9udr01+AplEtgJ2TfOTszVkUkLfjBVZNXzr2ig8V94YXQUH+69KQsIO4v5R077MUUNX05NHE35xV+8P1bCro3AR640/8NvdgwtMjxQbQ8aOdkaKvbXLcAjoKQILT0JlhTLwmForDxNKxMdCfVpod/Sfmi0P87osBfH8gEx0BDBsY673oAdM/y/DCUmssd9hJZ6y11TYLnTJghxXWW2ydd5zwtlWGYQgIA0sQjmBcIiFChQkXQU5BSSWWWoJESZKl2myRLS7ZYISOnoGJmYNTnnzFSniU8ipXy6degybNJmjXoVO3jc7a5Jghyxx0xCFHve+ia86Zb5d37XTBDR84ba55LvvQeStdMccCu80y02yrUeBI/JBR0dCx+QsQSIiHT4BJLJpEJJko75GKp6EVJ0WMRpnSpMuWIUsOIzsLKxs3l0JFcpWpMk6FGpWOq9ZmvBatJqrTZbtBe+2zBwarJUmA94B4CeI/0PUPQJ+DAOUMyN0ANKkuwKAuhpy4SKKgB9UVmCeqC42EViCNtnkACTdxtaNS4AYq5YP7RdoqQG0WuVLiMq4Vh9GLlZ5tvO8BybjzRNEPuu+l+vQhyuG9kOMLDWUEPc5AIVsO6EqCQ7AXY6Hy0FENDUB+BuTgL77qnETtfDYGhb8dggxQgIkg3t6gupxDhBsg3L7rc0AvsNX68KjQ1ZdwXxRIrKaaGRi4T6ZYQGM1SQ2Y4Pv+STf0fk/s+cZkxmI1WH7vEUBamgN8YBO51qsOa0VsYbozfm2hucNgDycKLmbzrwfoREAQWWqriLN3vEdWsg12n9n3/qWbVSBPLMYUf4Yiu83NZJwfm58T3WIPnx4j0SeuHFHQ0iJMLjszA+5jzmeRqlKvNWWLYo4YYb4KeuocuImN5pPS9B+yekBc3en6yZ2IqpqTU8Yd3rWteSuTgs/u6o79NnJsMv57cG8870jujBExBKGDvOg9qwm93GhhABJMgVaaS0jowBQgaV396D6UN+BfYXBX9z+SAWI+JkmjJeL8PLY4+V4DNjaPBOMi0lgrU8BlW/a+xZS7u9ErdRHhDRPvk0qyv2+uRXFYXW3DvagDbziRLQ/HnKQkwC8/LN9OfsCLXiR6AmhYxgl34ycIMlq92bOfbtZ3i5TxTIHUSRYxjsUcAw2B3rJml5n/VT8njvh2KZm08L/YlwK+JIJskDyJHdwjHYfVPSMgtBxCQKWFUUACT35Lgk5uiCmpNCiSW+Z1wZ7TrBQhpCqhk41KZr7Ydn5lhnjH8najSGB3Iiw+kbhF4ek3UyEjoRPDt9gkYBhwFCTWHEgKSfxWO+IbIcQ8cS9XdnrQFYjzHK4RiAUaBGm4JyJIBIIoQAlEwT1zZSeub9mGtNXxirpK1tGp1++ak/UB4xqsKsY1WthndWCsVOdUcphhsH+irqz5VR19C1IdD6cchsHRYQfw4KREm75j7JIAcK6v7XYfL66lwz6rm6N8ZHULtsjQbuMNELH82lAjA+x0OFlNyHvMrteaMemYDweBRiNJQdT5O9a7TfeIsPf6siA4D3DdasZGUXGvNPiTAqDdqOsCBCQWmZ6hYASCNQLGQ1a0xjG1auTsxLTc8fadXqTVGoegfodpCoReW93cmxvpw1WfFkWubuAk/08hKcjrx9VgzNzNaj1obj3zLalms3Qwltd6K9SKP81LNCo/4UipE1TGXs4MnluPTGWVw4y11pc1a2dRL/Ij0j+jL/f6XE//j9ayfjBi+Zrd1dOTu8dDzURxtytNPjtuLUuDHCO9uYqzmzEalKQuS+w6Zf/UPNK3TIQR7PHVt7Mt8ArTxw4fBczZucHKT8CqgUzwLTK9Ol+SybWhnurUxX0rQ0Hik4dsuAgxhNBqAZ2b1hvUbNqcutP92V6Vl0xEyuccNQr2n+tjMll74kScW02iPxhGm2sJ83r7AkT2a5ZIHZctPRHvwRvN6c5Ut2mcT/Jwu8/Esd0q3BAxRbGQdV2Ws5fX7OIdImyNP+gSw+DqMHNdaU9F5wkz2VmH9SmKP+qu4UAPKVpq6DrmsJDyUSCN+Z6oQTeCp0BIRrWmXdr9NRNjhlRS179IJLLs+y/owWQ8j+fEkUXMs+Lo5noDA0bCUMtRIa3ulzrp9KmKkx5KFIJEADhFEXKoE53tF54rVpeFByg2b/E8+wdLhRChXni5F75TZhbyv2FDNOpiibzMXrMmyRVmglOv8KLPEuBikVu6j5hlcZx4iCk8ZZJ3AnDWVS8X8jo0v5+TQmOs+HMI2HzGdLoMM9asiWoEAQgPEnBERS9J7oLhcDGSl2ubkOV/md1SUma1yURyEpQySjWiMLbDe1hcYQoXmSD6cZMRNl+S/EwVxRjEYReeVmR/rW0DSJpUcAw2QWLOa0U9xLjVQyqRItXwu7dZGxvz06JbUWHnqKIohnwkjcSIgRgdfgjn+tZu92lOi9soI+2W4cD496wOwWbD90hjeEUeSXeepIOzdU5JhP3e3o0vrj3FHvSiOqwXU6luXv3+QGPMcJQgiBJKKElP2PJdLWsWOjz92qFBN9oHQp9YXbg7pM57sN8IXAICSLi/21CsySA5dB+cgj7yuTHPDyH5QPba2N3UCD/KaVgh0gc+b08j/1TGXsqMMXd8Co/RzCd8sX7WHRiMNuEb3W+uVHF8rge62X7gzuMzH3qjawRPHSbWIEEyNIJ6i5D8iDkacBVmIAwURHoEGoBKQVEFcZJzCWPW8eYVN6+IEutzKZ5u9xYQJQ6vUeSAkKnFRbuXIQom2xcI9D9XB7akg5q8gcuImHNP3N7MxM8iDBxeAacjDpslE88OoSvuKr0T4tm4kXbc2EGFhBzGolqn/k1iwSM1X9qDvaAQRA5Ho/sYvYABh0YcPT48WJgfDbMGHyGqrj2TVPTwGxI7SIrNs2QqsJnoNasgyP+nNdm/PNhmWZ9kAW0Z37II9RsVXExTv/lT5BssoL2qlhxqQL6/IySpQeYWaPWN5DUmxjavxfxfDRr+aa6mjLFaph/pRuV1t12KGHnaPzjgW26R3PBOuDoyHqv6zGMF/23V5DuVSqLHEJUEhcw8q6kwwuU4areFC1UmjxyZ2DCVeMeqJfCNX5PLg8yDL51ZeJs/v9svLwH4R7Vy2QdhbvyWGq/+qKDrPf4dDEoMhuTl4TFhaJNX/ArjOCT9b4Ax7Hd4d7qAAYF6TPuVq0YV6hTGCUa3LeXPhyVgyANfwDPzS+WSSTZTDk+cLpng2oq6Z4f5U8JHV+SHymz/Zs8zaiyBtplu7J/U/xvugUy4BBavaVFmAbiyFne/NTCz392D9B/gO+upS/YB44kXzDPOU9o+0z5r3aM+bDuXzXN4wbZ2m4/q9zmmpqlqoIEOhsF7rt1wJqLlyBzcvMT0Cav/RHY4YAU5iIJkxvzURjtJcV5w3DScRVYCXU5N6InmMgVaU9hz3TzAF/4fElbmWp3wWBr1RtTqWl+yNjdvwvDEt1+AzYzB9lmdMDPv1aFO5uhA1KisNHm2rHJxd4jvV6TrUpwGdwrjf24i+sBsxHH8v9n4aN4T3XeyEFPc3NRObUgrl5jWDxtLh8aSuU+srl9WjbirdT271CH3b9uJ+mBFyyw0lp6r6cm/GlO36LVi5Lrr9urRcT7/X9yc0RgnZjZYTPFuUcBptMFbAiz8WxuS6n+j/Kckbvw79kd4fTWq8GRHz3a2rTKNGtq9S9njWobt6ObnBlO2apmaE8snt2fReVVHjGqjbOh4ZtD70cTBTRgEioZPFMnZl2RMDpTgTYDiM5a83HTF3VQkuy5xZg1obqNibSXlWSy/qeKweNI61imacsI5nko5Idrf8SJMDDgiVLvswzm3L79/5TWzDNhWrZ4swXxURZhRTPyvL/Vwmjjirlz6xjpYYj4sNVmtHL944VdDp5TjhZauEFMqsna6ahwcVt92efp8RWNiIEpD8AKD89ebbTx1Q0yxAgKC9l7MucmCbKYhMgS0shZo351q2XtFbS3uVraF56hu591doY57U1xK3gRcmnQV/h/vhC9/QoaveKNbW/X8ZonKYLlyeOxyblyuqyhI2onmeqpzFBywTS8WfHUa2/5z27mZun1afyUkyspA+6bvf1+yv2KpYWYI9iJwR0a3kZ7tx9NodnD3kPwVjlhIV0xycRi03/vXN6AHEl79pJtGXlD8Lg4nXgSye1g+7u/djqALBpks/kiZ3G13nWQgjLHWAqZABxWN45VhE5jkdAs6VIe3SqZ9GqKkfihDu0HnjSOiA9bsqQ18LlyVT3QaEpcv4D9h8ObEp3jWE9tZIe9pebZ0CBt8uEnoM94IJHtp4ohiiOT/qjlVajx7TC+NejRyedplvu3nz9oD4f3Mj6H1X+SHR8RheIhOQ4p6+5TmagZrmYbGMCB6tvkwacvI/Yg/XTThZPAE/muvZ4j3Uk1e9oXz/kodoXpotD/35a/zX2K7s1CurvpjpWh5fblydKai4l+DPJafBUKyv0qLZkHRgXVF7w075FhkI5/5/LvHjMgk4Eg73b/j2IaT7x7gb731KJm35ORB0Zah96Jmr8eqg+cBL3kyzKUXLq3Jl4AWVjOBMfXccSE227DgRaumbzi4P3rv6dPRS4aPbheitW/tke47cwYNnDq0tdqNkXGhxXqTtGXXXv4ijW7g2rvmkXfu0jZd6d4yg0GgjxAQwGP8GrKA1P+qyIbbop8RH9EnPldIFYl7jmL/84AGKAsRnHtQO2K+lOaEb/oAZiGnZNycz/5epXWHyTwR4WUyWTMLmnxBSwS8pUFBS6m0JbDFvKp8JhOhpwhowD/vDO0+u3455k7LIoAAzi18N0sZqHyaoRDb7G5lY1NPQ+mhOTu/D6Qg7G/VxdPIVFMYnFs7vRYRUb9Ek6rm11bjOb9EEbpbHQgxTLGkFl1oP+JSNsC24cO2LonenqnWTPwyyKWJLUjOyfXMUBb7gMqF5FhThNSSqjp89XgEwTunSYxO+GmLdA5mMnWcXX8W77K5EI4woYnAY0iESYghHLngfiTtYLEtfUKUox/e8/h2dnfW7nqvdKZrRvg+GCKEdf3FRa6JeZnLfL60FW0FNixvfFxOt38trB2efLC4Ymtbm2Adc/IoEZqdoQkBa5M9ZXF1NTD2aIXQ+CxDmGJiu9OBCaWFxUJgADFGTFejorGta/JQ8bitbW3ZGuJSLl0rAluzXYeBldny5mc6CJOCoQBjePqq2rZySqTya4PiGwU3T8lTukdjb11Oi3dIk6y/+vpqEC16LKeuan6NXdui/dKuTeIF6qZneAesdNssoaszobovj+MgX0/i8hHvQCjWFEtqXW5Fl6R3hd/aO70qfa60sOuAt3J3Z2fFzkPeySlNrFLeXWyIYBstripJUmFnfuqqxprE5Q1OK0SbuOlHYWNsQgASIP9E+EYiZpKvzwubslS5SN4a624VYowqc8xfdbHQCT6smoMJBh9d7b2Pd4nt+8q/HvErGl9ZRGbJg82vttV5QsB/eDBF6bVnVockEqsSzFyvegture+zcr2OYesRSuOEN89QET3idY5kpvnj3iF3DbS0qOo/ZLdsoxLkiIEkF3bsNQcRz293yInRMbfNhUKMbtCS42g5987oGfzxXJVyrJo/iLQXb/i1yXGIjxAgqUdFsXUgzB9EKzP1/hiOB7QE+BOZOt5KQuIzNJgbRsz81MuyX+a8rBrZGXez5bV1VnDeSiEEAGpfmOqnyyT8A8sDcBxab0yvpvdNr6ISFjcCNiZIEKyQGxZjA3Jbls1dsRHiVuSn0k2wkmWPLq8GYuVO+RMEbBDEEyTL524LTkiEwMbg9EjfMW/NzomdNbuU9RlUQ3Vi72FLQ37KCp8v4xy1mBsRRq+rF9ua8pOx4By1WZsQxrkq/7nRzyw0R97f8u37hsYQODnSd/QZg/UZVEFV7xr/Zq846ay5nQX4cJ+nJS7Rw2VHu/UpxfxyxkEEgqa9lesyxEx/gzMzF0wmplcVYXEFhBFBYPrSxObMKkDAiGAx+OYuDEAFK7uYvfDHu2kMhqcXaO0rbYmPL+HiUW59inu3parWZmpY4Y4M8/UKJ5jX1lQy3OwSYW3UxwbBHF4vpSlytludVFitm8PZJvSqpvpyqtLHyWM+Mxo6nmrA1SyNWG1LASl/LgV8eHZsSZBBKbMkKSRFlrT5/xgJrGA0/H65dsZKVJdcyjbGLpgapZM+ld/VxCMSG4miJ07ly1i4RW+AeyCiYKZcZsgTjR04uqcDZ4Sz+5tv5tIXoERnVk6aOYXHnPri3NTHareMXLukrU9VxPpXMinU/zIRr/J44o/pwZKjDtevP9Kdp6k0GxPyy5UUgjM5GDaeOr3+9ABJMUsxUzp5JV3T+IzUkToarjFjtm8NvrH560j3GjX0lZN1axYGB/cjgOFTFnWTJyUj05uoqTVesX5QZOqdlTOuZVWOdXLReVIGifsjFwIAiREEgDXiGctWCx5cGugIso+8/SEt8zze/7rISrMFPxNcRQ8X3P4laJ5H3E/tOPYrY06/2YPOQ9S7u7dfSie9/CKw7gs6HN+JCNHksUb/s681f/1SXTsx7IXVXTQkqjtSz9ZP384h0H0ENOBV7Ni3+3yGCIh7mN2Fb4cvnzl+8cyk7mVtXUxgAnqFWOIE6p0oyufG4t2WE6S/isJZqAQBEzj71y5GwABWXcX04/hfRjELDf7aOOtK0ibECjdS3fiytiIWMICAR2dudS9jfj97Wp9hvSG5L//vpTHvpC+bRgmgn4Mj+r7pwN/CP3KLWcjBt4XbHJFt7EIGZgT3tQwVI0DA4vP7iAmLaxSnOJeiyVvLHisog5HXT979x1DlYVsujzzzaBhockd7qkP+PxJZXbIJB06/N6t/6GwgDV1HQAPOqSckLdb7ySv7938FP/nrAVF1RDYmY87eO3qKAzRAUkQLPAsDGdsbnHQauoLAD4LHox95pcu12Ov4JITRIHBB4HRC/rv8Okv+S0pwuDy30Ea4ZkQPXg0g0e7ukx7dcy29xKJx13gIquQM4CX9Hg8eMRzhF7+3niDkIMdrkwTNtJB/YaB0n6yArg/v10j/DD1+IlemMKg1spxceXlgfDlwOKCNGspMiDS5ssMJ7rQb9HDjI800zBDf7F3uxfnZJoQRGH+Ugj8m+b3kYwSGTND/L1qvMcbXhuo7YKfNM1BfVzKw0z7R1CPwwSCNP67VZrfVGLX9RW5tf6VRj1kqlMm19ELoKm3dZC5cUFVVOH+TpfUJz1mphKrWxVOmtA5UgarOJZvgXenFeTlWBAyM58/FPsGpTB4wAFmarcrPRqznPcZ5oX4jr9Hsgj/sbvp+TRNJPsKR35D/JZS/kiu3R588/K3SINHk3PRWeREtYokYL5nq9eDipRF+yYMtiFA9P4bXJ/KbaaH/To7MtwtWuaOUYupPXMyyc43xCuU35X8/m/+ceI6IIi3uUUtx7TlK2d5GR8oX50mNCfzxtKA9yVOjssiG33DxxyTe67v+Aj5OGeUBAyNsMLFeXYFcnPe308aOLIWhWnO1XjvN61b2lugzxWtPLYNeji+YRWAEU+U331Ga1Btp8cEae+GSurrCgXV2GCj1rvDSvCu92/lygXzuWHYuAnpbtctxyvOkQAdkEmSbENCB+5q6bPeIHs1dz1+D2xikIwQQoNwuDOD9xFvORBvWwyu2Fm3eMK4Ki1+EIev6rQQgjM+cGcoHRtQGv1blRt7eUSg9ygUEhFExoKnA/Yn/dHeXMsIfdHExrtzkUv4fRM1tdr48hawnUf0FdCIUMfj+VJIepvc/TVZuPUbkofuHPphgnsjUPBZAlo6csO6lbgUVkUODf3Nihz/pj53ry1aWYbq+iMB4byga9w0PQx2CnFyErc7kLcepRYAw3Zd76tP0kuSqFdLQqDnS5/jwssfZS6jZ3PDAAwLO1/s1MoYggEklpIVMyKlDwASBQ/cF+p/DQhmFnHhaRHUWWV9ZLzuTdJZYbfqqtH6Ttq35lSkqyObgAQtQ3dw4amEGYnE/h/IGO4lot5GopzPtCAKA9z93MUWuHAgEZM9cKF+87t7iPxIGoYL5S6TJCcTiwavzMzIdCAKBywit+pI3Bsytd81WVBbGd9us8V2KLegqKK8vrstqi+s282cklBu0/cUl2ik0RGZGmSFuSklxXH/6fg2Tpmdyp2VG+fJnKaoLE2pfzd+X1hT6lHH2MGF8aUlsAzmAgOC/Il/NVqoQNSsnVQPxRrp3pRfjZ1kRhvoU+nTol1ycwJFtIR+nPOH1CLsV4IcnDa56pdbBUsZ7SmLryQE04FAT/l6lUtG5WTmpSWAw+vd5l3kxfr6dADrweieJ3RbCPofvawXoXWwkfpYNbR3zNQ+m1ufPUJQXarttVm2XYrPyy7VdVpsnMFSePc1jUPcXl6in6BBpaSUGzZSSYk1/ejhNeugrQRZ/S3BhiGlvO8dHLglVGELUjsL4zsBFAqfs72JdXqJDAr9oi8kLeJSviQwxXfC7bvwmJf6lX9rn/wWj4mS7f0v90sSkL5V3GSwCWPTg5cL+4Ggmp40rZ4qfdWKJCci7youbZXUCLxNMIjBkfWwJlByg4cgKP9Vz5vbs62L0E+o/M7QH2IGMrxVba7pjHdGytMJGhVlpY1qedPP/PkFTSR0OVVLauiiRomdZmUBVUlSgNuZFfk/DWtnQXVyyqqSFJDfJjVEtdAJhO0gNCYLxRNA7ybXRPbaastyIN2AuJJCOPVcS9JbE2bI97GYCvintryhuchZ4asEzzzCjdc7UvlXLprTOxBNxfEMQsIDwI4AFQYad13ktsNEpxIT9FwT0jOjqoXf3606Sej55afvmW86Tvy6ho5Khw+xF1rX59IYZrds3+hYH/ABFE7SA90FWuGWBL+XvR52B464ehcPvCwhh+7cY7dJi9TcfHVtzcPcrWDGDku9qZRtw4bTxgTR0FoEf8D5d4txycLMAaIAEiBawCT4rnePZP8vTLLg4iw10QJ8jRsit34f/2nWZ6cCadW/hF1+GMFAyAjqwOztjv7sETtyxF3/wfDaK4EEiaR8MAGKKfnzoxHfUNr+QcMkzbJrH+tTdYA5YyQq12p+Xf7eLs8sVBAxAH8e6vXzownfijz7be7XC/Bz9y57ZFoTRgfeGMo16uUw3uBkU9UCDcRWHaFZ5unxt0K5gUlrju7IfVipOvst9lhuhzfmcM7WJpMJVNDTYZb4c1EaAecQ7rcywq6PDsEujXu/0AiO2NCYre9f27RLKyoT/rIFqFMxlcZeg6vdGN8QhoejHCBJ3jBdMQNU3mk3r7eGeQIVjklbvzYmLqTAVFdic6R/fDrtkx1Da8ydoWlm9Z7ylNaZZa7EUPtSTzBVeeDMLNMpSrAny19YnJ8NNnM+jbUmZSbWVxl7JXOxPwfk2sTtLU5ackWwtjYgX3HMptHmGwDHr/oupHsyF5MuYLTIwhi85gEbWL7k+kFc/JaRzORL2KNCDQa4/l45EBOKxeHAmhcsJ6SgKWsCqTtfWanCbeXybflpID/WEYJad5YqwJGrsmjyLZRo9L3Sey41zxOl7Efzy5IqQzuK0CUGLCgvYnZ8pYl6wC9XJQUbD6nXP3zSHfeNg2AKfSd1ZOamtXTkerASmmvRLoLkmeVd77/4sCBhDh0PD4vTbbkmLYivVlQr367ltAndYZXhlSP6B3ugnGOTTMlJKfOqcTJ883ZEUqzW4pF99/YWcqUda/x07HivCViz9p6dAro+XmhJyjOOmatya8iCLQm7CZI+/G6eNqnmQ5TZDrsG1unbpb2HC5NpZhp8N8gWRdpgXnVwh6ixOaw9a4CoK7HqsjHnOdmkoQSbD6rXPRps0Hzno9sBfo9wZYEpr6cp0wxxsxZbt1cm72vv2ZUFy8+dXy+CHBCqTGcGaSP1+2aniYxQGW8wNY0pYDCoYMyLqJuVz5Wqr6ER0VKxhfkWH0DlKjdoopz4y2FLtUfao6E0R7MXJMHg9xxGnCpOyGmbNWSZPSDQUi304TvmlQPSvQvIXhFBmrZNq+mZjoySqaJzWyIHha3sd46s/1w+3jyEyZSIFyMCYMXO5ApyTQDmLxjn9Pi3+K+Ey4bLcxhXtdCAD5RCFQozhdC2lIEbpSEhQOgvkKcnAcJvp8LFJuhhFvsFAD6kYoTsoRxWb7YbIx3di8rcVTxt7YruSlTOt/rA8f/zV9wpkn8m+K2Vt23mb4T1FO8X03vD5e1nf8W665DPcERTMiOFgJFHEkHqn+fKr5quQ1e1/8b2NFJp9y1OTwtsVm3R3byPMI8I2hYVjM/w6JvVjteRQoGEz2wALr4UNhWK0sLDNYaGbKY81kqFNbfBwOH4KuOE2/o9f7h9pD3zLK0A7jwi08Utoo7DxivTrbPJpc9u6xxWJxWjhiOXphMSPJ2WPSIWNZFpuNCNRH5egc+ahvf5hB8LKgTBy+7wr9tL6ovCIf11KyxRTMpP12hZwoj1El9GNM5Y53MLEtwlyPsp49OMwdUNkKzNoG3/UzXn5s5tUSBnujC13Hui8Q2m++goy/lD8AXPdzgNMmyRNW9OcVsL7zEMtiMug25eWnnqvdQXKTZCCYQ9HziupS1NU66IY1o2V6aeOoXu7IfTzkqYFd4Q0jGXb5LRfOo/Ob3TkLWJYSTpFdW1aCU9O3gMGaQI9d0XrvrealtLtGXHUAvNn0Hv/DWqKvtUSjTCQ31dhqGWAmq5gWPzwL3NL1DbwYa3SA8ZJ57yW4PYSW490kdUZPd8+viPXSofQh6VWenuuY7zzO62TCfaeCSWWYO+5IA5fV1gr5oveZm6BTHGiGDL/SPwDZCZV50TVRJBF3roxv/Jyxfke+pVfPzy4sccrPZXnqy7Pp9+AXx68nQKS704LiCKV3iTpUfXt13qfnhkP5KDI8KDvzsjR8xkrPX+jH8QaNLuvOcVdA0uznX3FJYL1CqtN83HHFsfX6UaevKKsb8IE7xQ3lpkXGVtE5L6zdJbuchdM/mtTm/AYXrxJuC+/aVGbqE20cbGo/MN4XiWvIiGhAnMct4JbGZ/woidveqTJYi4J5sD6V+SazcUcziIgRriXLl2UNUQvFqLQJaOPqIvkpNqBtl5rZ8QQHjpBWeKJyzz2xW9hYfoNrFSq105Mzvcq/muHxj2LbOyfA86LqiGWy99B2vWuIXDzb8S/t00IyZXVoatIdWDk9KZU1qTayHryOIld1odg2n9xXQl2xmySh+wOnBCtN3823cMqflHJKczcxzy6VbPxyP1Gy44fVYxuvaG4kR+zXbEdxj3SrRLqJ/4iWtrIYmspZ95PfxhquBspajMzXSsRyApX61ZfPxx0IOjsZd8uH5i+gFswyCZLLMjuZK06m8QJWV3HWHD6TvcO7/SVsUG2GunQvVTdPR24PxaJeomb8t9X8HTEmluJilBRY4XLaqpmlDBcjWXm8BClkzAiI9shuqe0EwbCFORMPF1QuW5wxUWSnXJhWuRPQZrCCwH7XzHrzeZKoogoaqpwWXOrmSUMV0OZsenzhGEqh65E5cGDUnrb/2Ba8Kuvyv8Ado/Inf5v/CKXE7GCvBp1fJY+Ic3TXGjRFzjCK0sdtniC7mvAW3mRqz/YQbxcVVWb0pShlhlMSg9nekdwYKOqzJnbJXXF1jLLwqyJMY7EmLMvxxVoJb2l7ouBgTLniwKBMilflWDhlZDcv+7/muOPfkAs3i2YeLSdtXa8eZBSTS6z7pw99e2c52h+sq5BfpKySdfVkbuJOs6vLHagtszKuDGN3ZNd1xqZV8urhYJnz0QJrw7LZxyC6Xt0fszc+ee0Jlu5IbbzV7s2xguTRMZwR0fv2rwj4cw7586eC6tPzfXHqMC9Q/Vj/B2tXmO/0hNpA9+wrlMHvgO6KsUyJOwfccxN9flS5zocCQNbPkd5KHusoSvO44nrMhgIE6Z8hnzMmWX0pn/qtXoTtOmy6rNz6AxN0JmVlcFR0EFNKczOinkS4dalprFGFZaKPJoLpmyIWRQTs5jRprU2zuHc4MDQBQP8mwb97v33ZqyWsvIG5zaf3TlDiztTvKqEQh0Nl9arTD5Mv6DNDw+Rfro1buF3QxARBlPOhqtfhIe/UId/30fQgQAccKDTQ+gISIAH4L19IX0kFZ0OOOCZ7FkB/v4Xavws7ENdeIBA1RGVQsbBj0xaFxNM5brOAx8cUpMUPSAg6fqJnCC398UDTJrl9WTGSle81/rUYNVtJpbruzpyrfhFU9DFgS//wHI7++fHXgk2uKuN+uHUaTAlptXuro3vmFlJKxbkpeQfCLOWSbzLyikFogJd0dCWVP2/d0BytGDXRr6j5N+9rocbo4zQBuORV5sfmCVmkR9wQLvykWvcUiIgM49ZQQSfHSPIXx3ngQ1gxsnS5dkbsps2bqTD7n0CiUAYIRBECK+5927bQL5PmKBtiUJhoiA/+iFgtNHPIsqVPFjy6rCxQQXbxth6NrAf1qm/iJI+1aifRkU9/ST4rkh4N5j3gVD0AfRvoVeYX7N3XfvwWEjf5Klx9NTi/yIuXr8sEo1v2gaXyus6qRvG164vu379a/YP5dTAggq/aCsrkeVHPUv180/wB1wKGAD4wW2YB+zSIircdRhz571cl/NhHUf9uMDHUUPtDswaeyWy6m83sYEIEdQSS5BLLMFscVmFbySucEjiCvt4uHDtY1gJPjtC0sYnICqV3IW94Ci5B9vBq30MB6BVVJfchm+BXXIXjoCx5B68BS7tIVwFjp3cRDxh6WStqT5SOO9KnzrvRbx0Psw65vyI9YX6sXJMNKh38v+0zOIEi2QWWJJZICSzILUKWEO3jyICwlqpQFguFQiHLG+bgs8u1yRwYGzlqlAudErl0OJhKHkIi8aOzfy4Zwx4w6PWgJMA7GZB6vaxI1Kz0Cg1Q62nCD6c8WB3MosDVidDkeMlKHPwFinMyKd1zMUOvLm1KoJQPu0BVgbzkKw+qFrjGg2MEJkVIC6gfnuVrC9BiUskp5IKA5RJeRhxR/xbLv1fDn4E0CGz33WEYVfKLKCplXS258gvP/ArD/zqA7/2KV7nI+3w/EK5f2NaUyjlN9G1dQvM6fD8fBLPH/mzX6rm9NVg519kyJ8PoNk3Y1+B/NF93/JauUPeP9ZcsTWWf5YbFCD3Rj0gr5U7hP2huEpzxD6NBeJk97D6W42dKw4zTD0ib5X71CWkM7hln7xW7ojdvwrIbwisgRnPa5C1Ml02ytmbDiepKj4/DRsB2a8YZK1MF4yBOAbEVmJZoP4FbVsZYw6bhO7B9fe8arhIzPi2BlkrM2RTUbjYuD5JAxHYoaiOZK1M50adzMfkQUPRIaqOlp93SZIjdyAExtYvq385ldTiTLHwzjTgckqIA8cqJpeiTov1VpFkVKypjiIlsb4pFHWmh9a6md/N9q71ZS1jy2Fm5rF5u4Wac/+MZPYj2psaKTMCgcQW5tzxPbD+vV6b0+B8nplNrdObm+Z6xTAgwfRX8vOXf8Y/IZG+A7zdO8gHfJr2JI+Jn6U3r/dgqHCAAP8o4G9saij/L8lj6ss36l38IT5vr/4+am+tnV0UhQGx2dQMiu3LPlQcKKY2qlox5gKw4qkxGyX/jMD4zzy9sLXCYM4d4qzW73FypdhcSFm6afNHYwb/lW7BKkmk+aT5yeq9uWIer51zq2RsXfwgzVsDRq1vk6kQlQdJsmkvRcw5kQR48Cn62RE1UCIWI3aZTU/JOpMXslNkRpOU6kWlQ3D2khAQiWPIHpfplDlmiavFJAliG9T8IWcplBeITm/6Gm1cJwPrZdoq2a6rReYy6lhs33BsJmhiK79UEOZkdMsIgTmO1M6sOvU4JUdUfk9S2EKCDJJYLawCF3X6FmYdfswTHUMIT8h8S5E7yYIJadCa2Tib2Gfts3IHLb4jjVZS14l9S9akW/wB4qwS0kJipz5NHvuVLwgrYkDjYlD/Je+ZEScp4hzJd7M/RUJUTPQvyFVCM1R8qil0IL7d04wSxHNyhH5S0ruH2EqVX+FsaisyokIdkYFBPRq2uGT4Ez854nV8lCyQZ4zIFLiZXl8CZkIz+9FDJgzC+dpe0FaAAhSggBOIdfyAOVHj8zMBvNELA95rF2AylWCAc1fgQEszkGANAsATUKyLYRhcF0cztC6Jyol1ybierEsh9Me6VNxgrcOSHFEbwXBgRDknizu7Rh069esyXpNmPcTiaVFYrNhBAzM2wu2mGGsrZV26dGjhPtaw3iRlzT7cpXusyjXjwjqPu06jodFkPPVXP0kdNZ8OE2jkM7FxMyrgkauIppX+MWh0gw5t6sVT076G0+Wvgvz+6Ve+WLaUDQVi5hlrXbqN3287sbDMAtJrgpX7bBXu1ENcLYS1EdH95JtoFDBzKtVgz0qSlzdXt4rX9XWMVbzEMgAAAA==") format("woff2");
+}
+
+:root {
+  color-scheme: dark;
+  --background: #131110;
+  --card: #1c1917;
+  --text: #ece6da;
+  --quiet: #aca294;
+  --line: #36302a;
+  --ember: #e39a45;
+  --heading: "Rohstahl Heading", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 16px/1.55 system-ui, sans-serif;
+}
+
+nav, #lead, main, footer { max-width: 1500px; margin: auto; padding: 0 28px; }
+section { padding-top: 72px; scroll-margin-top: -30px; }
+
+h1, h2, h3 { font-family: var(--heading); font-weight: 400; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(48px, 6vw, 88px); }
+h2 { font-size: 30px; }
+h3 { font-size: 19px; }
+p { margin: 8px 0 18px; color: var(--quiet); max-width: 62ch; }
+a { color: var(--ember); }
+
+button, .button {
+  display: inline-block;
+  padding: 9px 16px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #1c1917;
+  color: var(--text);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:hover, .button:hover { border-color: #7a6a56; }
+button[aria-pressed="true"] { border-color: var(--ember); background: #33241a; color: #ffc98a; }
+.button.main { border-color: var(--ember); background: var(--ember); color: #1b1008; font-weight: 600; }
+.button.main:hover { background: #f0ae5f; }
+:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Top */
+
+header { overflow: hidden; background: radial-gradient(52% 78% at 68% 104%, #a8480f66, transparent), #0f0d0c; }
+nav { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; padding-top: 20px; }
+nav a { color: var(--text); text-decoration: none; border-bottom: 1px solid transparent; }
+nav a:hover { border-color: var(--ember); }
+nav button { margin-left: auto; padding: 4px 12px; font-size: 14px; }
+
+#lead { position: relative; display: flex; align-items: center; height: clamp(480px, 74vh, 760px); }
+#lead > div { position: relative; z-index: 1; max-width: 460px; }
+#lead p { margin: 16px 0 26px; font-size: 18px; color: #cdc3b3; }
+#lead img { position: absolute; right: -80px; top: 50%; width: min(1420px, 88vw); height: auto; transform: translateY(-50%); pointer-events: none; }
+
+/* The wall of swords */
+
+#filter { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.choices { display: flex; flex-wrap: wrap; gap: 6px; }
+.choices button { padding: 4px 12px; font-size: 14px; }
+
+#wall { display: flex; flex-wrap: wrap; gap: 40px 44px; margin-top: 30px; }
+.rack { display: flex; flex-direction: column; padding: 0; }
+.rack h3 { margin-bottom: auto; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.rack > div { display: flex; flex-wrap: wrap; align-items: flex-end; }
+
+.sword {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 105px;
+  padding: 22px 4px 10px;
+  border: 0;
+  background: none;
+}
+.sword img { display: block; height: auto; transition: transform 0.2s; }
+.sword:hover { background: linear-gradient(transparent 25%, #e39a4526); }
+.sword:hover img { transform: translateY(-6px); }
+.sword b { min-height: 2.5em; margin-top: 14px; font-family: var(--heading); font-size: 12px; font-weight: 400; line-height: 1.3; }
+.sword:hover b { color: #ffc98a; }
+
+/* Examples from the builder */
+
+#variants { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 14px; margin: 24px 0; }
+#variants a {
+  display: block;
+  padding: 26px 26px 14px;
+  border-radius: 6px;
+  background: radial-gradient(75% 95% at 50% 125%, #a8480f4d, transparent), var(--card);
+  color: var(--text);
+  text-decoration: none;
+}
+#variants a:hover { box-shadow: 0 0 0 1px var(--ember); }
+#variants img { display: block; width: 100%; height: 190px; object-fit: contain; }
+#variants b { font-family: var(--heading); font-size: 15px; font-weight: 400; }
+#variants span { display: block; color: var(--quiet); font-size: 14px; }
+
+/* Texts */
+
+.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 28px 48px; margin: 24px 0 0; }
+.columns ol { margin: 10px 0 20px; padding-left: 20px; color: var(--quiet); max-width: 60ch; }
+.columns li { margin-bottom: 6px; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+figcaption { margin-top: 6px; color: var(--quiet); font-size: 14px; }
+.screenshots { gap: 20px; margin-top: 40px; }
+
+#origin dt { font-size: 17px; }
+#origin dt span { display: block; color: var(--ember); font-size: 14px; }
+#origin dd { margin: 6px 0 0; color: var(--quiet); }
+
+footer { margin-top: 72px; padding-top: 20px; padding-bottom: 48px; border-top: 1px solid var(--line); font-size: 14px; }
+footer p { max-width: 80ch; }
+
+/* Closer look */
+
+dialog {
+  width: min(1240px, calc(100vw - 24px));
+  max-height: calc(100vh - 24px);
+  padding: 30px 38px 28px;
+  border: 0;
+  border-radius: 8px;
+  background: radial-gradient(70% 60% at 50% 110%, #a8480f40, transparent), var(--card);
+  color: var(--text);
+  box-shadow: 0 24px 70px #000b;
+}
+dialog::backdrop { background: #0a0908e0; }
+dialog h2 { padding-right: 44px; font-size: clamp(30px, 4vw, 44px); }
+#close { position: absolute; right: 12px; top: 12px; width: 40px; height: 40px; padding: 0; border: 0; background: none; font-size: 26px; line-height: 1; }
+#sword-drawing { margin: 16px 0 22px; }
+#sword-drawing svg { display: block; width: 100%; height: auto; overflow: visible; }
+#sword-drawing text { fill: var(--text); font: 15px system-ui, sans-serif; }
+#sword-drawing .title, #sword-drawing .number { fill: var(--quiet); font-size: 13px; }
+#sword-drawing .number { dominant-baseline: hanging; }
+#sword-drawing path { fill: none; stroke: #8d8274; }
+#sword-drawing .ruler { stroke: #6b6258; }
+#sword-parts { display: none; grid-template-columns: auto 1fr; gap: 4px 20px; margin: 0 0 18px; }
+#sword-parts dt { color: var(--quiet); }
+#sword-parts dd { margin: 0; }
+#sword-stats { display: flex; flex-wrap: wrap; gap: 6px 56px; margin-bottom: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+#sword-stats p { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; }
+#sword-stats b { color: var(--text); font-weight: 600; }
+#sword-stats i { color: var(--text); font-style: normal; font-variant-numeric: tabular-nums; }
+#change { margin-right: auto; }
+
+@media (max-width: 760px) {
+  body { font-size: 15px; }
+  nav, #lead, main, footer { padding-left: 16px; padding-right: 16px; }
+  nav { gap: 2px 18px; }
+  section { padding-top: 52px; }
+  h2 { font-size: 26px; }
+  #lead { display: block; height: auto; padding-top: 34px; padding-bottom: 8px; }
+  #lead img { position: static; width: 122%; margin: 8px 0 0 -16%; transform: none; }
+  #wall { gap: 34px; }
+  .rack { width: 100%; }
+  .sword { width: 25%; min-width: 86px; }
+  .sword b { font-size: 11px; }
+  #variants img { height: 90px; }
+  #variants a { padding: 18px 16px 12px; }
+  dialog { padding: 22px 18px; }
+  #sword-drawing .name { display: none; }
+  #sword-drawing .number { font-size: 34px; }
+  #sword-parts { display: grid; }
+  #change { width: 100%; text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#swords">Swords</a>
+    <a href="builder/index.html" data-builder>Sword builder</a>
+    <a href="#get">Get them into your game</a>
+    <a href="#origin">What is our own</a>
+    <button id="language"></button>
+  </nav>
+  <div id="lead">
+    <div>
+      <h1>Rohstahl</h1>
+      <p id="intro"></p>
+      <div class="actions">
+        <a class="button main" href="#swords">See the swords</a>
+        <a class="button" href="builder/index.html" data-builder>Build your own</a>
+      </div>
+    </div>
+    <img src="homepage/pictures/crawlers-bite-lead.webp" alt="" width="2000" height="1100">
+  </div>
+</header>
+
+<main>
+  <section id="swords">
+    <h2>The swords</h2>
+    <p>All at the same scale. Click one for a closer look.</p>
+    <div id="filter" role="group" aria-label="Show">
+      <div class="choices" id="hand-filter"></div>
+      <div class="choices" id="style-filter"></div>
+    </div>
+    <div id="wall"></div>
+    <p id="nothing" hidden>Nothing fits both choices.</p>
+  </section>
+
+  <section id="builder">
+    <h2>One blade, four swords</h2>
+    <p id="parts"></p>
+    <div id="variants"></div>
+    <a class="button main" href="builder/index.html" data-builder>Open the sword builder</a>
+  </section>
+
+  <section id="get">
+    <h2>Get them into your game</h2>
+    <div class="columns">
+      <div>
+        <h3>For playing</h3>
+        <ol>
+          <li>Install the free mod loader <a href="https://github.com/szapp/Ninja/releases/latest">Ninja</a>.</li>
+          <li>Download the swords you like, or all of them, and copy the file into the Data folder of your game.</li>
+          <li>Buy them from Fisk in the Old Camp (Gothic 1) or from Hakon in Khorinis (Gothic II). This works with your savegames, too.</li>
+        </ol>
+        <a class="button" href="builder/index.html#tab=collection" data-builder>Choose swords to download</a>
+      </div>
+      <div>
+        <h3>For your own mod</h3>
+        <p>The builder also gives you models, textures and item scripts for both games. The first 25 swords come as a pack with Blender files, too.</p>
+        <a class="button" href="https://github.com/mtunix/rohstahl">Pack and building kit on GitHub</a>
+      </div>
+    </div>
+    <div class="columns screenshots">
+      <figure><img src="homepage/pictures/gothic1.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption>Black Briar in Gothic 1</figcaption></figure>
+      <figure><img src="homepage/pictures/gothic2.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption>Black Briar in Gothic II</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="origin">
+    <h2>What is our own</h2>
+    <dl class="columns">
+      <div><dt><span>Our own work</span>Models</dt><dd>All blades, guards, grips and pommels were built from scratch. No model from the games was used.</dd></div>
+      <div><dt><span>Our own work</span>Textures of the new designs</dt><dd id="new-designs"></dd></div>
+      <div><dt><span>Derived from the games</span>Blade textures of the other 25 swords</dt><dd>Based on a texture of the games and reworked: sharper, with new scratches, pits and wear. The ornaments and the basic look are from the original.</dd></div>
+      <div><dt><span>Our own work</span>Textures of the hilts</dt><dd>The guards, grips and pommels of the other 25 swords are painted for this page and the builder. The pack for modders uses a texture that both games already have.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p>This is a fan project and is not connected to Piranha Bytes or THQ Nordic. The rights to all material from the games belong to THQ Nordic. The models and textures were made with the help of AI (Claude).</p>
+</footer>
+
+<dialog id="details" aria-labelledby="sword-name">
+  <button id="close" aria-label="Close">×</button>
+  <h2 id="sword-name"></h2>
+  <p id="sword-facts"></p>
+  <div id="sword-drawing"></div>
+  <dl id="sword-parts"></dl>
+  <div id="sword-stats"></div>
+  <div class="actions">
+    <a class="button main" id="change">Change it in the builder</a>
+    <button id="previous">Previous</button>
+    <button id="next">Next</button>
+  </div>
+</dialog>
+<script>
+const PAGE = {"swords":[{"name":"Viper's Bite","german":"Vipernbiss","design":{"blade":"Scale-backed sabre","bladeLength":70,"steel":"own","guard":"Striking viper","guardSurface":"own","gripShape":"Red temple leather","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Rattle","pommelSurface":"own"},"file":"vipers-bite","measures":{"end":20.7,"tip":70,"above":5.76,"below":3.65,"labels":{"blade":{"along":59.2,"across":-3.81},"guard":{"along":20.7,"across":1.87},"grip":{"along":13.4,"across":-1.79},"pommel":{"along":3.05,"across":1.81}}},"length":91,"links":{"en":"name=Viper%27s+Bite&blade=Scale-backed+sabre&bladeLength=70&steel=own&guard=Striking+viper&guardSurface=own&gripShape=Red+temple+leather&gripLength=one-hand&wrapping=own&pommel=Rattle&pommelSurface=own&gothic1=56-23-1500-100&gothic2=112-92-1900-75","de":"name=Vipernbiss&blade=Scale-backed+sabre&bladeLength=70&steel=own&guard=Striking+viper&guardSurface=own&gripShape=Red+temple+leather&gripLength=one-hand&wrapping=own&pommel=Rattle&pommelSurface=own&gothic1=56-23-1500-100&gothic2=112-92-1900-75"},"sizes":{"wall":{"width":75,"height":644},"side":{"width":1103,"height":128}},"isNew":true,"styles":["temple"],"gothic1":{"damage":56,"strength":23,"value":1500,"range":100},"gothic2":{"damage":112,"strength":92,"value":1900,"range":75}},{"name":"Stone Serpent","german":"Steinschlange","design":{"blade":"Winding blade","bladeLength":68,"steel":"own","guard":"Stone viper","guardSurface":"own","gripShape":"Dark temple leather II","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Stone tail","pommelSurface":"own"},"file":"stone-serpent","measures":{"end":20.5,"tip":68,"above":5.3,"below":5,"labels":{"blade":{"along":57.9,"across":-2.09},"guard":{"along":20.5,"across":4.84},"grip":{"along":13.2,"across":-1.79},"pommel":{"along":2.95,"across":1.9}}},"length":89,"links":{"en":"name=Stone+Serpent&blade=Winding+blade&bladeLength=68&steel=own&guard=Stone+viper&guardSurface=own&gripShape=Dark+temple+leather+II&gripLength=one-hand&wrapping=own&pommel=Stone+tail&pommelSurface=own&gothic1=58-24-1600-90&gothic2=115-95-2000-70","de":"name=Steinschlange&blade=Winding+blade&bladeLength=68&steel=own&guard=Stone+viper&guardSurface=own&gripShape=Dark+temple+leather+II&gripLength=one-hand&wrapping=own&pommel=Stone+tail&pommelSurface=own&gothic1=58-24-1600-90&gothic2=115-95-2000-70"},"sizes":{"wall":{"width":81,"height":628},"side":{"width":1077,"height":138}},"isNew":true,"styles":["temple"],"gothic1":{"damage":58,"strength":24,"value":1600,"range":90},"gothic2":{"damage":115,"strength":95,"value":2000,"range":70}},{"name":"Obsidian Tooth","german":"Obsidianzahn","design":{"blade":"Obsidian teeth","bladeLength":62,"steel":"own","guard":"Temple sleeve","guardSurface":"own","gripShape":"Dark temple leather","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Temple stone","pommelSurface":"own"},"file":"obsidian-tooth","measures":{"end":19.9,"tip":62,"above":3.84,"below":3.96,"labels":{"blade":{"along":54,"across":-1.9},"guard":{"along":19.9,"across":2.81},"grip":{"along":12.6,"across":-1.79},"pommel":{"along":2.65,"across":2.42}}},"length":82,"links":{"en":"name=Obsidian+Tooth&blade=Obsidian+teeth&bladeLength=62&steel=own&guard=Temple+sleeve&guardSurface=own&gripShape=Dark+temple+leather&gripLength=one-hand&wrapping=own&pommel=Temple+stone&pommelSurface=own&gothic1=60-25-1700-90&gothic2=118-96-2100-65","de":"name=Obsidianzahn&blade=Obsidian+teeth&bladeLength=62&steel=own&guard=Temple+sleeve&guardSurface=own&gripShape=Dark+temple+leather&gripLength=one-hand&wrapping=own&pommel=Temple+stone&pommelSurface=own&gothic1=60-25-1700-90&gothic2=118-96-2100-65"},"sizes":{"wall":{"width":64,"height":582},"side":{"width":998,"height":109}},"isNew":true,"styles":["temple"],"gothic1":{"damage":60,"strength":25,"value":1700,"range":90},"gothic2":{"damage":118,"strength":96,"value":2100,"range":65}},{"name":"Dead Man's Hand","german":"Totenhand","design":{"blade":"Grave blade","bladeLength":88,"steel":"own","guard":"Skeleton hand","guardSurface":"own","gripShape":"Spine","gripLength":"hand-and-a-half","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Grave iron cap","pommelSurface":"own"},"file":"dead-mans-hand","measures":{"end":25.8,"tip":88,"above":10.02,"below":10.02,"labels":{"blade":{"along":74.2,"across":-2.35},"guard":{"along":25.8,"across":7.71},"grip":{"along":16.05,"across":-1.79},"pommel":{"along":3.15,"across":2.04}}},"length":114,"links":{"en":"name=Dead+Man%27s+Hand&blade=Grave+blade&bladeLength=88&steel=own&guard=Skeleton+hand&guardSurface=own&gripShape=Spine&gripLength=hand-and-a-half&wrapping=own&pommel=Grave+iron+cap&pommelSurface=own&gothic1=62-28-1600-120&gothic2=110-98-1600-90","de":"name=Totenhand&blade=Grave+blade&bladeLength=88&steel=own&guard=Skeleton+hand&guardSurface=own&gripShape=Spine&gripLength=hand-and-a-half&wrapping=own&pommel=Grave+iron+cap&pommelSurface=own&gothic1=62-28-1600-120&gothic2=110-98-1600-90"},"sizes":{"wall":{"width":149,"height":805},"side":{"width":1380,"height":255}},"isNew":true,"styles":["dark"],"gothic1":{"damage":62,"strength":28,"value":1600,"range":120},"gothic2":{"damage":110,"strength":98,"value":1600,"range":90}},{"name":"Marsh Tendril","german":"Moorranke","design":{"blade":"Marsh sabre","bladeLength":80,"steel":"own","guard":"Marsh tendrils","guardSurface":"own","gripShape":"Marsh cord","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Marsh bud","pommelSurface":"own"},"file":"marsh-tendril","measures":{"end":21.1,"tip":80,"above":7.49,"below":8.76,"labels":{"blade":{"along":65.1,"across":-2.45},"guard":{"along":21.1,"across":4.69},"grip":{"along":13.8,"across":-1.72},"pommel":{"along":3.25,"across":1.92}}},"length":101,"links":{"en":"name=Marsh+Tendril&blade=Marsh+sabre&bladeLength=80&steel=own&guard=Marsh+tendrils&guardSurface=own&gripShape=Marsh+cord&gripLength=one-hand&wrapping=own&pommel=Marsh+bud&pommelSurface=own&gothic1=46-19-700-110&gothic2=90-76-1150-80","de":"name=Moorranke&blade=Marsh+sabre&bladeLength=80&steel=own&guard=Marsh+tendrils&guardSurface=own&gripShape=Marsh+cord&gripLength=one-hand&wrapping=own&pommel=Marsh+bud&pommelSurface=own&gothic1=46-19-700-110&gothic2=90-76-1150-80"},"sizes":{"wall":{"width":123,"height":717},"side":{"width":1228,"height":210}},"isNew":true,"styles":["wild"],"gothic1":{"damage":46,"strength":19,"value":700,"range":110},"gothic2":{"damage":90,"strength":76,"value":1150,"range":80}},{"name":"Crawler's Bite","german":"Crawlerbiss","design":{"blade":"Miner's blade","bladeLength":72,"steel":"own","guard":"Crawler jaws","guardSurface":"own","gripShape":"Miner's cord","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Crawler tail","pommelSurface":"own"},"file":"crawlers-bite","measures":{"end":21.1,"tip":72,"above":10.65,"below":10.65,"labels":{"blade":{"along":60.7,"across":-2.28},"guard":{"along":21.1,"across":6.94},"grip":{"along":13.8,"across":-1.79},"pommel":{"along":3.25,"across":1.53}}},"length":93,"links":{"en":"name=Crawler%27s+Bite&blade=Miner%27s+blade&bladeLength=72&steel=own&guard=Crawler+jaws&guardSurface=own&gripShape=Miner%27s+cord&gripLength=one-hand&wrapping=own&pommel=Crawler+tail&pommelSurface=own&gothic1=44-18-600-100&gothic2=85-72-1000-75","de":"name=Crawlerbiss&blade=Miner%27s+blade&bladeLength=72&steel=own&guard=Crawler+jaws&guardSurface=own&gripShape=Miner%27s+cord&gripLength=one-hand&wrapping=own&pommel=Crawler+tail&pommelSurface=own&gothic1=44-18-600-100&gothic2=85-72-1000-75"},"sizes":{"wall":{"width":158,"height":661},"side":{"width":1132,"height":270}},"isNew":true,"styles":["wild"],"gothic1":{"damage":44,"strength":18,"value":600,"range":100},"gothic2":{"damage":85,"strength":72,"value":1000,"range":75}},{"name":"Cold Slag","german":"Kalte Schlacke","design":{"blade":"Slag blade","bladeLength":68,"steel":"own","guard":"Bent-back iron bar","guardSurface":"own","gripShape":"Brown strap","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Worn iron nut","pommelSurface":"own"},"file":"cold-slag","measures":{"end":17.5,"tip":68,"above":5.4,"below":5.6,"labels":{"blade":{"along":54.9,"across":-2.12},"guard":{"along":17.5,"across":4.61},"grip":{"along":10.2,"across":-1.76},"pommel":{"along":1.45,"across":2}}},"length":86,"links":{"en":"name=Cold+Slag&blade=Slag+blade&bladeLength=68&steel=own&guard=Bent-back+iron+bar&guardSurface=own&gripShape=Brown+strap&gripLength=one-hand&wrapping=own&pommel=Worn+iron+nut&pommelSurface=own&gothic1=46-19-750-90&gothic2=88-75-1200-70","de":"name=Kalte+Schlacke&blade=Slag+blade&bladeLength=68&steel=own&guard=Bent-back+iron+bar&guardSurface=own&gripShape=Brown+strap&gripLength=one-hand&wrapping=own&pommel=Worn+iron+nut&pommelSurface=own&gothic1=46-19-750-90&gothic2=88-75-1200-70"},"sizes":{"wall":{"width":86,"height":607},"side":{"width":1041,"height":147}},"isNew":true,"styles":["worn","dark"],"gothic1":{"damage":46,"strength":19,"value":750,"range":90},"gothic2":{"damage":88,"strength":75,"value":1200,"range":70}},{"name":"Shadow Horn","german":"Schattenhorn","design":{"blade":"Straight horn","bladeLength":64.01424718542862,"steel":"own","guard":"Horn socket","guardSurface":"own","gripShape":"Worn cord","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Rusty iron nut","pommelSurface":"own"},"file":"shadow-horn","measures":{"end":17.5,"tip":64.01,"above":5.96,"below":3.06,"labels":{"blade":{"along":52.71,"across":-2.81},"guard":{"along":17.5,"across":2.9},"grip":{"along":10.2,"across":-1.76},"pommel":{"along":1.45,"across":2}}},"length":82,"links":{"en":"name=Shadow+Horn&blade=Straight+horn&bladeLength=64.01424718542862&steel=own&guard=Horn+socket&guardSurface=own&gripShape=Worn+cord&gripLength=one-hand&wrapping=own&pommel=Rusty+iron+nut&pommelSurface=own&gothic1=42-17-550-90&gothic2=82-70-950-70","de":"name=Schattenhorn&blade=Straight+horn&bladeLength=64.01424718542862&steel=own&guard=Horn+socket&guardSurface=own&gripShape=Worn+cord&gripLength=one-hand&wrapping=own&pommel=Rusty+iron+nut&pommelSurface=own&gothic1=42-17-550-90&gothic2=82-70-950-70"},"sizes":{"wall":{"width":72,"height":579},"side":{"width":993,"height":123}},"isNew":true,"styles":["wild"],"gothic1":{"damage":42,"strength":17,"value":550,"range":90},"gothic2":{"damage":82,"strength":70,"value":950,"range":70}},{"name":"Lurker Claw","german":"Lurkerkralle","design":{"blade":"Short claw blade","bladeLength":50,"steel":"own","guard":"Lurker claws","guardSurface":"own","gripShape":"Lurker hide","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Iron cone","pommelSurface":"own"},"file":"lurker-claw","measures":{"end":19,"tip":50,"above":3,"below":9.15,"labels":{"blade":{"along":46.5,"across":-2.2},"guard":{"along":19,"across":8.4},"grip":{"along":11.7,"across":-1.76},"pommel":{"along":2.2,"across":1.99}}},"length":69,"links":{"en":"name=Lurker+Claw&blade=Short+claw+blade&bladeLength=50&steel=own&guard=Lurker+claws&guardSurface=own&gripShape=Lurker+hide&gripLength=one-hand&wrapping=own&pommel=Iron+cone&pommelSurface=own&gothic1=30-13-300-70&gothic2=62-40-850-50","de":"name=Lurkerkralle&blade=Short+claw+blade&bladeLength=50&steel=own&guard=Lurker+claws&guardSurface=own&gripShape=Lurker+hide&gripLength=one-hand&wrapping=own&pommel=Iron+cone&pommelSurface=own&gothic1=30-13-300-70&gothic2=62-40-850-50"},"sizes":{"wall":{"width":94,"height":492},"side":{"width":843,"height":161}},"isNew":true,"styles":["wild"],"gothic1":{"damage":30,"strength":13,"value":300,"range":70},"gothic2":{"damage":62,"strength":40,"value":850,"range":50}},{"name":"Wreckage","german":"Strandgut","design":{"blade":"Wrecked blade","bladeLength":87,"steel":"own","guard":"Rusted-off bar","guardSurface":"own","gripShape":"Sea rope","gripLength":"hand-and-a-half","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Salt-eaten nut","pommelSurface":"own"},"file":"wreckage","measures":{"end":22.4,"tip":87,"above":7.8,"below":5.1,"labels":{"blade":{"along":70.25,"across":-1.47},"guard":{"along":22.4,"across":5.1},"grip":{"along":12.65,"across":-1.7},"pommel":{"along":1.45,"across":2}}},"length":109,"links":{"en":"name=Wreckage&blade=Wrecked+blade&bladeLength=87&steel=own&guard=Rusted-off+bar&guardSurface=own&gripShape=Sea+rope&gripLength=hand-and-a-half&wrapping=own&pommel=Salt-eaten+nut&pommelSurface=own&gothic1=34-15-150-120&gothic2=45-45-200-90","de":"name=Strandgut&blade=Wrecked+blade&bladeLength=87&steel=own&guard=Rusted-off+bar&guardSurface=own&gripShape=Sea+rope&gripLength=hand-and-a-half&wrapping=own&pommel=Salt-eaten+nut&pommelSurface=own&gothic1=34-15-150-120&gothic2=45-45-200-90"},"sizes":{"wall":{"width":99,"height":775},"side":{"width":1328,"height":170}},"isNew":true,"styles":["worn"],"gothic1":{"damage":34,"strength":15,"value":150,"range":120},"gothic2":{"damage":45,"strength":45,"value":200,"range":90}},{"name":"Salt Sabre","german":"Salzsäbel","design":{"blade":"Salt-eaten sabre","bladeLength":67.04306703397613,"steel":"own","guard":"Rusty knuckle bow","guardSurface":"own","gripShape":"Salt-stained leather","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Salt-eaten cap","pommelSurface":"own"},"file":"salt-sabre","measures":{"end":16.3,"tip":67.04,"above":7.01,"below":6.38,"labels":{"blade":{"along":53.17,"across":-4.01},"guard":{"along":16.3,"across":4.49},"grip":{"along":9,"across":-1.7},"pommel":{"along":0.85,"across":1.87}}},"length":83,"links":{"en":"name=Salt+Sabre&blade=Salt-eaten+sabre&bladeLength=67.04306703397613&steel=own&guard=Rusty+knuckle+bow&guardSurface=own&gripShape=Salt-stained+leather&gripLength=one-hand&wrapping=own&pommel=Salt-eaten+cap&pommelSurface=own&gothic1=24-11-90-90&gothic2=36-30-150-70","de":"name=Salzs%C3%A4bel&blade=Salt-eaten+sabre&bladeLength=67.04306703397613&steel=own&guard=Rusty+knuckle+bow&guardSurface=own&gripShape=Salt-stained+leather&gripLength=one-hand&wrapping=own&pommel=Salt-eaten+cap&pommelSurface=own&gothic1=24-11-90-90&gothic2=36-30-150-70"},"sizes":{"wall":{"width":103,"height":592},"side":{"width":1015,"height":176}},"isNew":true,"styles":["worn"],"gothic1":{"damage":24,"strength":11,"value":90,"range":90},"gothic2":{"damage":36,"strength":30,"value":150,"range":70}},{"name":"Hewer","german":"Hauklinge","design":{"blade":"Hewing blade","bladeLength":57,"steel":"own","guard":"Leather collar","guardSurface":"own","gripShape":"Broad strap","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Plain iron ring","pommelSurface":"own"},"file":"hewer","measures":{"end":19.14,"tip":57,"above":3,"below":5.8,"labels":{"blade":{"along":50.49,"across":-2.58},"guard":{"along":19.14,"across":2.72},"grip":{"along":11.84,"across":-1.89},"pommel":{"along":2.27,"across":2.42}}},"length":76,"links":{"en":"name=Hewer&blade=Hewing+blade&bladeLength=57&steel=own&guard=Leather+collar&guardSurface=own&gripShape=Broad+strap&gripLength=one-hand&wrapping=own&pommel=Plain+iron+ring&pommelSurface=own&gothic1=36-16-240-80&gothic2=60-60-600-60","de":"name=Hauklinge&blade=Hewing+blade&bladeLength=57&steel=own&guard=Leather+collar&guardSurface=own&gripShape=Broad+strap&gripLength=one-hand&wrapping=own&pommel=Plain+iron+ring&pommelSurface=own&gothic1=36-16-240-80&gothic2=60-60-600-60"},"sizes":{"wall":{"width":70,"height":542},"side":{"width":929,"height":120}},"isNew":true,"styles":["worn","plain"],"gothic1":{"damage":36,"strength":16,"value":240,"range":80},"gothic2":{"damage":60,"strength":60,"value":600,"range":60}},{"name":"Old Vow","german":"Altes Gelübde","design":{"blade":"Open blade","bladeLength":91,"steel":"own","guard":"Long steel bar","guardSurface":"own","gripShape":"Blue-grey leather","gripLength":"hand-and-a-half","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Steel wheel","pommelSurface":"own"},"file":"old-vow","measures":{"end":24.44,"tip":91,"above":9.6,"below":9.5,"labels":{"blade":{"along":74.49,"across":-2.05},"guard":{"along":24.44,"across":9.5},"grip":{"along":14.69,"across":-1.65},"pommel":{"along":2.47,"across":2.56}}},"length":115,"links":{"en":"name=Old+Vow&blade=Open+blade&bladeLength=91&steel=own&guard=Long+steel+bar&guardSurface=own&gripShape=Blue-grey+leather&gripLength=hand-and-a-half&wrapping=own&pommel=Steel+wheel&pommelSurface=own&gothic1=56-25-1300-120&gothic2=100-90-1350-95","de":"name=Altes+Gel%C3%BCbde&blade=Open+blade&bladeLength=91&steel=own&guard=Long+steel+bar&guardSurface=own&gripShape=Blue-grey+leather&gripLength=hand-and-a-half&wrapping=own&pommel=Steel+wheel&pommelSurface=own&gothic1=56-25-1300-120&gothic2=100-90-1350-95"},"sizes":{"wall":{"width":143,"height":817},"side":{"width":1400,"height":244}},"isNew":true,"styles":["plain"],"gothic1":{"damage":56,"strength":25,"value":1300,"range":120},"gothic2":{"damage":100,"strength":90,"value":1350,"range":95}},{"name":"Second Vow","german":"Zweites Gelübde","design":{"blade":"Twin-slot blade","bladeLength":80,"steel":"own","guard":"Drooping steel bar","guardSurface":"own","gripShape":"Dark red leather","gripLength":"hand-and-a-half","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Small steel wheel","pommelSurface":"own"},"file":"second-vow","measures":{"end":23.86,"tip":80,"above":7.6,"below":7.5,"labels":{"blade":{"along":67.86,"across":-2.65},"guard":{"along":23.86,"across":4.97},"grip":{"along":14.11,"across":-1.65},"pommel":{"along":2.18,"across":2.28}}},"length":104,"links":{"en":"name=Second+Vow&blade=Twin-slot+blade&bladeLength=80&steel=own&guard=Drooping+steel+bar&guardSurface=own&gripShape=Dark+red+leather&gripLength=hand-and-a-half&wrapping=own&pommel=Small+steel+wheel&pommelSurface=own&gothic1=54-24-1200-110&gothic2=97-87-1250-90","de":"name=Zweites+Gel%C3%BCbde&blade=Twin-slot+blade&bladeLength=80&steel=own&guard=Drooping+steel+bar&guardSurface=own&gripShape=Dark+red+leather&gripLength=hand-and-a-half&wrapping=own&pommel=Small+steel+wheel&pommelSurface=own&gothic1=54-24-1200-110&gothic2=97-87-1250-90"},"sizes":{"wall":{"width":115,"height":736},"side":{"width":1261,"height":196}},"isNew":true,"styles":["plain"],"gothic1":{"damage":54,"strength":24,"value":1200,"range":110},"gothic2":{"damage":97,"strength":87,"value":1250,"range":90}},{"name":"Heavy Vow","german":"Schweres Gelübde","design":{"blade":"Tall open blade","bladeLength":100,"steel":"own","guard":"Great steel bar","guardSurface":"own","gripShape":"Banded dark leather","gripLength":"two-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Steel cone","pommelSurface":"own"},"file":"heavy-vow","measures":{"end":30.9,"tip":100,"above":12,"below":11.8,"labels":{"blade":{"along":85.9,"across":-2.24},"guard":{"along":30.9,"across":9.02},"grip":{"along":17.65,"across":-1.65},"pommel":{"along":2.2,"across":1.99}}},"length":131,"links":{"en":"name=Heavy+Vow&blade=Tall+open+blade&bladeLength=100&steel=own&guard=Great+steel+bar&guardSurface=own&gripShape=Banded+dark+leather&gripLength=two-hand&wrapping=own&pommel=Steel+cone&pommelSurface=own&gothic1=84-58-2700-140&gothic2=122-118-1600-105","de":"name=Schweres+Gel%C3%BCbde&blade=Tall+open+blade&bladeLength=100&steel=own&guard=Great+steel+bar&guardSurface=own&gripShape=Banded+dark+leather&gripLength=two-hand&wrapping=own&pommel=Steel+cone&pommelSurface=own&gothic1=84-58-2700-140&gothic2=122-118-1600-105"},"sizes":{"wall":{"width":175,"height":925},"side":{"width":1586,"height":300}},"isNew":true,"styles":["plain"],"gothic1":{"damage":84,"strength":58,"value":2700,"range":140},"gothic2":{"damage":122,"strength":118,"value":1600,"range":105}},{"name":"Mended Blade","german":"Geflickte Klinge","design":{"blade":"Mended blade","bladeLength":67,"steel":"own","guard":"Mender's bar","guardSurface":"own","gripShape":"Dark slanted leather","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Iron pear","pommelSurface":"own"},"file":"mended-blade","measures":{"end":19.8,"tip":67,"above":5.8,"below":6,"labels":{"blade":{"along":56.65,"across":-2.7},"guard":{"along":19.8,"across":5.36},"grip":{"along":12.5,"across":-1.7},"pommel":{"along":2.6,"across":1.99}}},"length":87,"links":{"en":"name=Mended+Blade&blade=Mended+blade&bladeLength=67&steel=own&guard=Mender%27s+bar&guardSurface=own&gripShape=Dark+slanted+leather&gripLength=one-hand&wrapping=own&pommel=Iron+pear&pommelSurface=own&gothic1=27-12-110-90&gothic2=42-38-350-65","de":"name=Geflickte+Klinge&blade=Mended+blade&bladeLength=67&steel=own&guard=Mender%27s+bar&guardSurface=own&gripShape=Dark+slanted+leather&gripLength=one-hand&wrapping=own&pommel=Iron+pear&pommelSurface=own&gothic1=27-12-110-90&gothic2=42-38-350-65"},"sizes":{"wall":{"width":91,"height":616},"side":{"width":1056,"height":156}},"isNew":true,"styles":["worn","plain"],"gothic1":{"damage":27,"strength":12,"value":110,"range":90},"gothic2":{"damage":42,"strength":38,"value":350,"range":65}},{"name":"Sellsword","german":"Mietklinge","design":{"blade":"Stepped blade","bladeLength":77,"steel":"original stepped steel","guard":"Riveted steel cross","guardSurface":"polished steel","gripShape":"straight","gripLength":"one-hand","wrapping":"brown leather","secondWrapping":null,"ring":null,"pommel":"Bronze disc","pommelSurface":"bronze disc"},"file":"sellsword","measures":{"end":19.14,"tip":77,"above":11.33,"below":11.33,"labels":{"blade":{"along":61.49,"across":-2.13},"guard":{"along":19.14,"across":8.21},"grip":{"along":11.84,"across":-1.68},"pommel":{"along":2.27,"across":2.54}}},"length":96,"links":{"en":"name=Sellsword&blade=Stepped+blade&bladeLength=77&steel=original+stepped+steel&guard=Riveted+steel+cross&guardSurface=polished+steel&gripShape=straight&gripLength=one-hand&wrapping=brown+leather&pommel=Bronze+disc&pommelSurface=bronze+disc&gothic1=37-15-260-110&gothic2=45-35-400-80","de":"name=Mietklinge&blade=Stepped+blade&bladeLength=77&steel=original+stepped+steel&guard=Riveted+steel+cross&guardSurface=polished+steel&gripShape=straight&gripLength=one-hand&wrapping=brown+leather&pommel=Bronze+disc&pommelSurface=bronze+disc&gothic1=37-15-260-110&gothic2=45-35-400-80"},"sizes":{"wall":{"width":168,"height":682},"side":{"width":1169,"height":287}},"isNew":false,"styles":["plain"],"gothic1":{"damage":37,"strength":15,"value":260,"range":110},"gothic2":{"damage":45,"strength":35,"value":400,"range":80}},{"name":"Snapped Blade","german":"Abgebrochene Klinge","design":{"blade":"Snapped stub","bladeLength":44,"steel":"original rusty inscription","guard":"Bent iron bar","guardSurface":"spotted iron","gripShape":"waisted","gripLength":"one-hand","wrapping":"red cloth","secondWrapping":null,"ring":null,"pommel":"Rusted ring","pommelSurface":"rusted copper"},"file":"snapped-blade","measures":{"end":19.44,"tip":44,"above":9.32,"below":8.93,"labels":{"blade":{"along":43.64,"across":-2.83},"guard":{"along":19.44,"across":5.86},"grip":{"along":12.14,"across":-1.48},"pommel":{"along":2.42,"across":2.59}}},"length":63,"links":{"en":"name=Snapped+Blade&blade=Snapped+stub&bladeLength=44&steel=original+rusty+inscription&guard=Bent+iron+bar&guardSurface=spotted+iron&gripShape=waisted&gripLength=one-hand&wrapping=red+cloth&pommel=Rusted+ring&pommelSurface=rusted+copper&gothic1=9-5-10-70&gothic2=10-5-5-40","de":"name=Abgebrochene+Klinge&blade=Snapped+stub&bladeLength=44&steel=original+rusty+inscription&guard=Bent+iron+bar&guardSurface=spotted+iron&gripShape=waisted&gripLength=one-hand&wrapping=red+cloth&pommel=Rusted+ring&pommelSurface=rusted+copper&gothic1=9-5-10-70&gothic2=10-5-5-40"},"sizes":{"wall":{"width":137,"height":453},"side":{"width":776,"height":234}},"isNew":false,"styles":["worn"],"gothic1":{"damage":9,"strength":5,"value":10,"range":70},"gothic2":{"damage":10,"strength":5,"value":5,"range":40}},{"name":"Rust Tongue","german":"Rostzunge","design":{"blade":"Rusted wave","bladeLength":90,"steel":"original rusted wave","guard":"Rusted cross","guardSurface":"rusted copper","gripShape":"straight","gripLength":"hand-and-a-half","wrapping":"ribbed cord","secondWrapping":null,"ring":null,"pommel":"Iron nut","pommelSurface":"original sooty steel"},"file":"rust-tongue","measures":{"end":22.25,"tip":90,"above":10.2,"below":10.2,"labels":{"blade":{"along":71.75,"across":-2.65},"guard":{"along":22.25,"across":10.2},"grip":{"along":12.5,"across":-1.69},"pommel":{"along":1.38,"across":1.86}}},"length":112,"links":{"en":"name=Rust+Tongue&blade=Rusted+wave&bladeLength=90&steel=original+rusted+wave&guard=Rusted+cross&guardSurface=rusted+copper&gripShape=straight&gripLength=hand-and-a-half&wrapping=ribbed+cord&pommel=Iron+nut&pommelSurface=original+sooty+steel&gothic1=30-14-90-120&gothic2=35-35-30-90","de":"name=Rostzunge&blade=Rusted+wave&bladeLength=90&steel=original+rusted+wave&guard=Rusted+cross&guardSurface=rusted+copper&gripShape=straight&gripLength=hand-and-a-half&wrapping=ribbed+cord&pommel=Iron+nut&pommelSurface=original+sooty+steel&gothic1=30-14-90-120&gothic2=35-35-30-90"},"sizes":{"wall":{"width":152,"height":795},"side":{"width":1362,"height":260}},"isNew":false,"styles":["worn"],"gothic1":{"damage":30,"strength":14,"value":90,"range":120},"gothic2":{"damage":35,"strength":35,"value":30,"range":90}},{"name":"Gate Iron","german":"Toreisen","design":{"blade":"Hammered gate bar","bladeLength":104,"steel":"original rusty plate","guard":"Bent iron bar","guardSurface":"spotted iron","gripShape":"stick","gripLength":"two-hand","wrapping":"dark wood","secondWrapping":null,"ring":null,"pommel":"Hammered cap","pommelSurface":"spotted iron"},"file":"gate-iron","measures":{"end":27.55,"tip":104,"above":9.32,"below":8.93,"labels":{"blade":{"along":84.75,"across":-4.08},"guard":{"along":27.55,"across":5.86},"grip":{"along":14.3,"across":-1.54},"pommel":{"along":0.53,"across":1.24}}},"length":132,"links":{"en":"name=Gate+Iron&blade=Hammered+gate+bar&bladeLength=104&steel=original+rusty+plate&guard=Bent+iron+bar&guardSurface=spotted+iron&gripShape=stick&gripLength=two-hand&wrapping=dark+wood&pommel=Hammered+cap&pommelSurface=spotted+iron&gothic1=48-28-200-140&gothic2=45-50-40-100","de":"name=Toreisen&blade=Hammered+gate+bar&bladeLength=104&steel=original+rusty+plate&guard=Bent+iron+bar&guardSurface=spotted+iron&gripShape=stick&gripLength=two-hand&wrapping=dark+wood&pommel=Hammered+cap&pommelSurface=spotted+iron&gothic1=48-28-200-140&gothic2=45-50-40-100"},"sizes":{"wall":{"width":137,"height":930},"side":{"width":1593,"height":234}},"isNew":false,"styles":["worn"],"gothic1":{"damage":48,"strength":28,"value":200,"range":140},"gothic2":{"damage":45,"strength":50,"value":40,"range":100}},{"name":"Skinner's Blade","german":"Abdeckerklinge","design":{"blade":"Clipped knife","bladeLength":54,"steel":"original worn steel","guard":"Dark disc","guardSurface":"original sooty steel","gripShape":"bottle","gripLength":"one-hand","wrapping":"studded leather","secondWrapping":null,"ring":null,"pommel":"Bronze disc","pommelSurface":"bronze disc"},"file":"skinners-blade","measures":{"end":19.14,"tip":54,"above":4.7,"below":4.7,"labels":{"blade":{"along":48.84,"across":-1.79},"guard":{"along":19.14,"across":4.7},"grip":{"along":11.84,"across":-1.48},"pommel":{"along":2.27,"across":2.54}}},"length":73,"links":{"en":"name=Skinner%27s+Blade&blade=Clipped+knife&bladeLength=54&steel=original+worn+steel&guard=Dark+disc&guardSurface=original+sooty+steel&gripShape=bottle&gripLength=one-hand&wrapping=studded+leather&pommel=Bronze+disc&pommelSurface=bronze+disc&gothic1=17-8-60-70&gothic2=30-15-300-50","de":"name=Abdeckerklinge&blade=Clipped+knife&bladeLength=54&steel=original+worn+steel&guard=Dark+disc&guardSurface=original+sooty+steel&gripShape=bottle&gripLength=one-hand&wrapping=studded+leather&pommel=Bronze+disc&pommelSurface=bronze+disc&gothic1=17-8-60-70&gothic2=30-15-300-50"},"sizes":{"wall":{"width":75,"height":521},"side":{"width":893,"height":128}},"isNew":false,"styles":["worn","plain"],"gothic1":{"damage":17,"strength":8,"value":60,"range":70},"gothic2":{"damage":30,"strength":15,"value":300,"range":50}},{"name":"Digger's Falchion","german":"Buddlerhauer","design":{"blade":"Falchion","bladeLength":73,"steel":"original steel plate","guard":"Drooping copper","guardSurface":"carved copper","gripShape":"straight","gripLength":"one-hand","wrapping":"dark wool","secondWrapping":null,"ring":null,"pommel":"Fishtail","pommelSurface":"polished steel"},"file":"diggers-falchion","measures":{"end":18.95,"tip":73,"above":10.26,"below":10.26,"labels":{"blade":{"along":59.1,"across":-1.97},"guard":{"along":18.95,"across":6.34},"grip":{"along":11.65,"across":-1.68},"pommel":{"along":2.18,"across":2.28}}},"length":92,"links":{"en":"name=Digger%27s+Falchion&blade=Falchion&bladeLength=73&steel=original+steel+plate&guard=Drooping+copper&guardSurface=carved+copper&gripShape=straight&gripLength=one-hand&wrapping=dark+wool&pommel=Fishtail&pommelSurface=polished+steel&gothic1=28-12-100-100&gothic2=45-40-350-70","de":"name=Buddlerhauer&blade=Falchion&bladeLength=73&steel=original+steel+plate&guard=Drooping+copper&guardSurface=carved+copper&gripShape=straight&gripLength=one-hand&wrapping=dark+wool&pommel=Fishtail&pommelSurface=polished+steel&gothic1=28-12-100-100&gothic2=45-40-350-70"},"sizes":{"wall":{"width":152,"height":653},"side":{"width":1118,"height":261}},"isNew":false,"styles":["plain"],"gothic1":{"damage":28,"strength":12,"value":100,"range":100},"gothic2":{"damage":45,"strength":40,"value":350,"range":70}},{"name":"Marsh Longsword","german":"Sumpfklinge","design":{"blade":"Broad pale blade","bladeLength":95.5,"steel":"original pale steel","guard":"Riveted steel cross","guardSurface":"polished steel","gripShape":"straight","gripLength":"hand-and-a-half","wrapping":"ochre hide","secondWrapping":null,"ring":null,"pommel":"Silver disc","pommelSurface":"silver disc"},"file":"marsh-longsword","measures":{"end":23.94,"tip":95.5,"above":11.33,"below":11.33,"labels":{"blade":{"along":76.47,"across":-2.59},"guard":{"along":23.94,"across":8.21},"grip":{"along":14.19,"across":-1.69},"pommel":{"along":2.22,"across":2.49}}},"length":119,"links":{"en":"name=Marsh+Longsword&blade=Broad+pale+blade&bladeLength=95.5&steel=original+pale+steel&guard=Riveted+steel+cross&guardSurface=polished+steel&gripShape=straight&gripLength=hand-and-a-half&wrapping=ochre+hide&pommel=Silver+disc&pommelSurface=silver+disc&gothic1=43-18-700-120&gothic2=65-65-600-90","de":"name=Sumpfklinge&blade=Broad+pale+blade&bladeLength=95.5&steel=original+pale+steel&guard=Riveted+steel+cross&guardSurface=polished+steel&gripShape=straight&gripLength=hand-and-a-half&wrapping=ochre+hide&pommel=Silver+disc&pommelSurface=silver+disc&gothic1=43-18-700-120&gothic2=65-65-600-90"},"sizes":{"wall":{"width":168,"height":845},"side":{"width":1448,"height":287}},"isNew":false,"styles":["plain"],"gothic1":{"damage":43,"strength":18,"value":700,"range":120},"gothic2":{"damage":65,"strength":65,"value":600,"range":90}},{"name":"Leafblade","german":"Blattklinge","design":{"blade":"Hollow leaf","bladeLength":54,"steel":"original grey leaf","guard":"Copper S-curve","guardSurface":"copper scrollwork","gripShape":"waisted","gripLength":"one-hand","wrapping":"bronze filigree","secondWrapping":null,"ring":null,"pommel":"Bronze disc","pommelSurface":"bronze disc"},"file":"leafblade","measures":{"end":19.14,"tip":54,"above":9.57,"below":9.57,"labels":{"blade":{"along":48.84,"across":-3.08},"guard":{"along":19.14,"across":6.98},"grip":{"along":11.84,"across":-1.48},"pommel":{"along":2.27,"across":2.54}}},"length":73,"links":{"en":"name=Leafblade&blade=Hollow+leaf&bladeLength=54&steel=original+grey+leaf&guard=Copper+S-curve&guardSurface=copper+scrollwork&gripShape=waisted&gripLength=one-hand&wrapping=bronze+filigree&pommel=Bronze+disc&pommelSurface=bronze+disc&gothic1=24-10-220-70&gothic2=55-28-800-50","de":"name=Blattklinge&blade=Hollow+leaf&bladeLength=54&steel=original+grey+leaf&guard=Copper+S-curve&guardSurface=copper+scrollwork&gripShape=waisted&gripLength=one-hand&wrapping=bronze+filigree&pommel=Bronze+disc&pommelSurface=bronze+disc&gothic1=24-10-220-70&gothic2=55-28-800-50"},"sizes":{"wall":{"width":143,"height":521},"side":{"width":893,"height":245}},"isNew":false,"styles":["plain"],"gothic1":{"damage":24,"strength":10,"value":220,"range":70},"gothic2":{"damage":55,"strength":28,"value":800,"range":50}},{"name":"Baron's Sabre","german":"Baronsäbel","design":{"blade":"Sabre","bladeLength":80,"steel":"original plain steel","guard":"Beast bar","guardSurface":"beast chrome","gripShape":"waisted","gripLength":"one-hand","wrapping":"golden braid","secondWrapping":null,"ring":null,"pommel":"Gilded knob","pommelSurface":"black gold"},"file":"barons-sabre","measures":{"end":18.05,"tip":80,"above":11.59,"below":11.59,"labels":{"blade":{"along":62.05,"across":-4.43},"guard":{"along":18.05,"across":11.45},"grip":{"along":10.75,"across":-1.48},"pommel":{"along":1.73,"across":2.04}}},"length":98,"links":{"en":"name=Baron%27s+Sabre&blade=Sabre&bladeLength=80&steel=original+plain+steel&guard=Beast+bar&guardSurface=beast+chrome&gripShape=waisted&gripLength=one-hand&wrapping=golden+braid&pommel=Gilded+knob&pommelSurface=black+gold&gothic1=38-16-420-100&gothic2=75-65-900-75","de":"name=Barons%C3%A4bel&blade=Sabre&bladeLength=80&steel=original+plain+steel&guard=Beast+bar&guardSurface=beast+chrome&gripShape=waisted&gripLength=one-hand&wrapping=golden+braid&pommel=Gilded+knob&pommelSurface=black+gold&gothic1=38-16-420-100&gothic2=75-65-900-75"},"sizes":{"wall":{"width":171,"height":695},"side":{"width":1191,"height":293}},"isNew":false,"styles":["plain"],"gothic1":{"damage":38,"strength":16,"value":420,"range":100},"gothic2":{"damage":75,"strength":65,"value":900,"range":75}},{"name":"Eagle's Oath","german":"Adlerschwur","design":{"blade":"Waisted knotwork","bladeLength":99,"steel":"original knotwork","guard":"Eagle wings","guardSurface":"engraved wings","gripShape":"bottle","gripLength":"hand-and-a-half","wrapping":"diamond bands","secondWrapping":null,"ring":null,"pommel":"Winged cap","pommelSurface":"engraved wings"},"file":"eagles-oath","measures":{"end":22.55,"tip":99,"above":13.4,"below":13.4,"labels":{"blade":{"along":77,"across":-2.35},"guard":{"along":22.55,"across":9.64},"grip":{"along":12.8,"across":-1.47},"pommel":{"along":1.53,"across":3.31}}},"length":122,"links":{"en":"name=Eagle%27s+Oath&blade=Waisted+knotwork&bladeLength=99&steel=original+knotwork&guard=Eagle+wings&guardSurface=engraved+wings&gripShape=bottle&gripLength=hand-and-a-half&wrapping=diamond+bands&pommel=Winged+cap&pommelSurface=engraved+wings&gothic1=52-23-1100-120&gothic2=95-85-1200-95","de":"name=Adlerschwur&blade=Waisted+knotwork&bladeLength=99&steel=original+knotwork&guard=Eagle+wings&guardSurface=engraved+wings&gripShape=bottle&gripLength=hand-and-a-half&wrapping=diamond+bands&pommel=Winged+cap&pommelSurface=engraved+wings&gothic1=52-23-1100-120&gothic2=95-85-1200-95"},"sizes":{"wall":{"width":196,"height":860},"side":{"width":1473,"height":336}},"isNew":false,"styles":["ornate"],"gothic1":{"damage":52,"strength":23,"value":1100,"range":120},"gothic2":{"damage":95,"strength":85,"value":1200,"range":95}},{"name":"Rune Flame","german":"Runenflamme","design":{"blade":"Rune flame","bladeLength":121,"steel":"original grey rune","guard":"Long parrying cross","guardSurface":"polished steel","gripShape":"straight","gripLength":"two-hand","wrapping":"blue wrap","secondWrapping":"blue wrap","ring":"spotted iron","pommel":"Silver disc","pommelSurface":"silver disc"},"file":"rune-flame","measures":{"end":30.94,"tip":121,"above":15.3,"below":15.3,"labels":{"blade":{"along":97.49,"across":-2.52},"guard":{"along":30.94,"across":15.22},"grip":{"along":17.69,"across":-1.98},"pommel":{"along":2.22,"across":2.49}}},"length":152,"links":{"en":"name=Rune+Flame&blade=Rune+flame&bladeLength=121&steel=original+grey+rune&guard=Long+parrying+cross&guardSurface=polished+steel&gripShape=straight&gripLength=two-hand&wrapping=blue+wrap&secondWrapping=blue+wrap&ring=spotted+iron&pommel=Silver+disc&pommelSurface=silver+disc&gothic1=78-52-2400-150&gothic2=110-105-1400-120","de":"name=Runenflamme&blade=Rune+flame&bladeLength=121&steel=original+grey+rune&guard=Long+parrying+cross&guardSurface=polished+steel&gripShape=straight&gripLength=two-hand&wrapping=blue+wrap&secondWrapping=blue+wrap&ring=spotted+iron&pommel=Silver+disc&pommelSurface=silver+disc&gothic1=78-52-2400-150&gothic2=110-105-1400-120"},"sizes":{"wall":{"width":223,"height":1073},"side":{"width":1838,"height":382}},"isNew":false,"styles":["ornate"],"gothic1":{"damage":78,"strength":52,"value":2400,"range":150},"gothic2":{"damage":110,"strength":105,"value":1400,"range":120}},{"name":"Blackthorn","german":"Schwarzdorn","design":{"blade":"Thorned gothic","bladeLength":105,"steel":"original gothic carving","guard":"Dark crescent","guardSurface":"original sooty steel","gripShape":"waisted","gripLength":"hand-and-a-half","wrapping":"red lattice","secondWrapping":null,"ring":null,"pommel":"Skull-breaker spike","pommelSurface":"beast chrome"},"file":"blackthorn","measures":{"end":25.25,"tip":105,"above":9.84,"below":9.84,"labels":{"blade":{"along":83,"across":-2.14},"guard":{"along":25.25,"across":5.9},"grip":{"along":15.5,"across":-1.49},"pommel":{"along":2.88,"across":0.91}}},"length":130,"links":{"en":"name=Blackthorn&blade=Thorned+gothic&bladeLength=105&steel=original+gothic+carving&guard=Dark+crescent&guardSurface=original+sooty+steel&gripShape=waisted&gripLength=hand-and-a-half&wrapping=red+lattice&pommel=Skull-breaker+spike&pommelSurface=beast+chrome&gothic1=72-34-2200-130&gothic2=130-115-2200-100","de":"name=Schwarzdorn&blade=Thorned+gothic&bladeLength=105&steel=original+gothic+carving&guard=Dark+crescent&guardSurface=original+sooty+steel&gripShape=waisted&gripLength=hand-and-a-half&wrapping=red+lattice&pommel=Skull-breaker+spike&pommelSurface=beast+chrome&gothic1=72-34-2200-130&gothic2=130-115-2200-100"},"sizes":{"wall":{"width":147,"height":921},"side":{"width":1578,"height":251}},"isNew":false,"styles":["dark"],"gothic1":{"damage":72,"strength":34,"value":2200,"range":130},"gothic2":{"damage":130,"strength":115,"value":2200,"range":100}},{"name":"Red Leaf","german":"Rotlaub","design":{"blade":"Hollow leaf","bladeLength":106,"steel":"original grey leaf","guard":"Heavy iron cross","guardSurface":"spotted iron","gripShape":"waisted","gripLength":"two-hand","wrapping":"red lattice","secondWrapping":"red lattice","ring":"beast chrome","pommel":"Silver disc","pommelSurface":"silver disc"},"file":"red-leaf","measures":{"end":30.94,"tip":106,"above":12.68,"below":12.68,"labels":{"blade":{"along":89.24,"across":-4.31},"guard":{"along":30.94,"across":12.61},"grip":{"along":17.69,"across":-1.75},"pommel":{"along":2.22,"across":2.49}}},"length":137,"links":{"en":"name=Red+Leaf&blade=Hollow+leaf&bladeLength=106&steel=original+grey+leaf&guard=Heavy+iron+cross&guardSurface=spotted+iron&gripShape=waisted&gripLength=two-hand&wrapping=red+lattice&secondWrapping=red+lattice&ring=beast+chrome&pommel=Silver+disc&pommelSurface=silver+disc&gothic1=80-54-2500-150&gothic2=115-110-1450-115","de":"name=Rotlaub&blade=Hollow+leaf&bladeLength=106&steel=original+grey+leaf&guard=Heavy+iron+cross&guardSurface=spotted+iron&gripShape=waisted&gripLength=two-hand&wrapping=red+lattice&secondWrapping=red+lattice&ring=beast+chrome&pommel=Silver+disc&pommelSurface=silver+disc&gothic1=80-54-2500-150&gothic2=115-110-1450-115"},"sizes":{"wall":{"width":186,"height":968},"side":{"width":1658,"height":319}},"isNew":false,"styles":["plain"],"gothic1":{"damage":80,"strength":54,"value":2500,"range":150},"gothic2":{"damage":115,"strength":110,"value":1450,"range":115}},{"name":"Notched Veteran","german":"Alte Scharte","design":{"blade":"Notched old blade","bladeLength":70,"steel":"original rusty inscription","guard":"Broken cross","guardSurface":"rusted copper","gripShape":"straight","gripLength":"one-hand","wrapping":"dark wool","secondWrapping":"ribbed cord","ring":"spotted iron","pommel":"Iron ball","pommelSurface":"spotted iron"},"file":"notched-veteran","measures":{"end":18.65,"tip":70,"above":3.58,"below":9.34,"labels":{"blade":{"along":57.15,"across":-1.67},"guard":{"along":18.65,"across":9.28},"grip":{"along":11.35,"across":-1.87},"pommel":{"along":2.02,"across":2.21}}},"length":89,"links":{"en":"name=Notched+Veteran&blade=Notched+old+blade&bladeLength=70&steel=original+rusty+inscription&guard=Broken+cross&guardSurface=rusted+copper&gripShape=straight&gripLength=one-hand&wrapping=dark+wool&secondWrapping=ribbed+cord&ring=spotted+iron&pommel=Iron+ball&pommelSurface=spotted+iron&gothic1=18-10-30-100&gothic2=28-25-20-70","de":"name=Alte+Scharte&blade=Notched+old+blade&bladeLength=70&steel=original+rusty+inscription&guard=Broken+cross&guardSurface=rusted+copper&gripShape=straight&gripLength=one-hand&wrapping=dark+wool&secondWrapping=ribbed+cord&ring=spotted+iron&pommel=Iron+ball&pommelSurface=spotted+iron&gothic1=18-10-30-100&gothic2=28-25-20-70"},"sizes":{"wall":{"width":99,"height":629},"side":{"width":1079,"height":170}},"isNew":false,"styles":["worn"],"gothic1":{"damage":18,"strength":10,"value":30,"range":100},"gothic2":{"damage":28,"strength":25,"value":20,"range":70}},{"name":"Grave Find","german":"Grabfund","design":{"blade":"Notched old blade","bladeLength":108,"steel":"original rusty inscription","guard":"Rusted cross","guardSurface":"rusted copper","gripShape":"straight","gripLength":"two-hand","wrapping":"dark wool","secondWrapping":"dark wool","ring":"original sooty steel","pommel":"Iron nut","pommelSurface":"original sooty steel"},"file":"grave-find","measures":{"end":29.25,"tip":108,"above":10.2,"below":10.2,"labels":{"blade":{"along":88.65,"across":-2.07},"guard":{"along":29.25,"across":10.2},"grip":{"along":16,"across":-1.98},"pommel":{"along":1.38,"across":1.86}}},"length":137,"links":{"en":"name=Grave+Find&blade=Notched+old+blade&bladeLength=108&steel=original+rusty+inscription&guard=Rusted+cross&guardSurface=rusted+copper&gripShape=straight&gripLength=two-hand&wrapping=dark+wool&secondWrapping=dark+wool&ring=original+sooty+steel&pommel=Iron+nut&pommelSurface=original+sooty+steel&gothic1=50-30-220-150&gothic2=50-55-50-110","de":"name=Grabfund&blade=Notched+old+blade&bladeLength=108&steel=original+rusty+inscription&guard=Rusted+cross&guardSurface=rusted+copper&gripShape=straight&gripLength=two-hand&wrapping=dark+wool&secondWrapping=dark+wool&ring=original+sooty+steel&pommel=Iron+nut&pommelSurface=original+sooty+steel&gothic1=50-30-220-150&gothic2=50-55-50-110"},"sizes":{"wall":{"width":152,"height":970},"side":{"width":1662,"height":260}},"isNew":false,"styles":["worn"],"gothic1":{"damage":50,"strength":30,"value":220,"range":150},"gothic2":{"damage":50,"strength":55,"value":50,"range":110}},{"name":"Road Warden","german":"Wegehüter","design":{"blade":"Plain greatblade","bladeLength":116,"steel":"original clean inscription","guard":"Back-curled steel","guardSurface":"polished steel","gripShape":"straight","gripLength":"two-hand","wrapping":"brown leather","secondWrapping":"brown leather","ring":"polished steel","pommel":"Long dark knob","pommelSurface":"original sooty steel"},"file":"road-warden","measures":{"end":31.55,"tip":116,"above":10.89,"below":10.89,"labels":{"blade":{"along":95.35,"across":-2.51},"guard":{"along":31.55,"across":9.74},"grip":{"along":18.3,"across":-1.98},"pommel":{"along":2.53,"across":1.6}}},"length":148,"links":{"en":"name=Road+Warden&blade=Plain+greatblade&bladeLength=116&steel=original+clean+inscription&guard=Back-curled+steel&guardSurface=polished+steel&gripShape=straight&gripLength=two-hand&wrapping=brown+leather&secondWrapping=brown+leather&ring=polished+steel&pommel=Long+dark+knob&pommelSurface=original+sooty+steel&gothic1=68-38-1800-150&gothic2=80-80-800-115","de":"name=Wegeh%C3%BCter&blade=Plain+greatblade&bladeLength=116&steel=original+clean+inscription&guard=Back-curled+steel&guardSurface=polished+steel&gripShape=straight&gripLength=two-hand&wrapping=brown+leather&secondWrapping=brown+leather&ring=polished+steel&pommel=Long+dark+knob&pommelSurface=original+sooty+steel&gothic1=68-38-1800-150&gothic2=80-80-800-115"},"sizes":{"wall":{"width":161,"height":1042},"side":{"width":1785,"height":276}},"isNew":false,"styles":["plain","ornate"],"gothic1":{"damage":68,"strength":38,"value":1800,"range":150},"gothic2":{"damage":80,"strength":80,"value":800,"range":115}},{"name":"Stonecleft","german":"Steinspalter","design":{"blade":"Broad round-tipped blade","bladeLength":76,"steel":"original worn steel","guard":"Short iron bar","guardSurface":"spotted iron","gripShape":"bottle","gripLength":"one-hand","wrapping":"studded leather","secondWrapping":null,"ring":null,"pommel":"Lobed iron","pommelSurface":"spotted iron"},"file":"stonecleft","measures":{"end":17.85,"tip":76,"above":6.2,"below":6.2,"labels":{"blade":{"along":59.65,"across":-2.78},"guard":{"along":17.85,"across":6.2},"grip":{"along":10.55,"across":-1.48},"pommel":{"along":1.63,"across":2.78}}},"length":94,"links":{"en":"name=Stonecleft&blade=Broad+round-tipped+blade&bladeLength=76&steel=original+worn+steel&guard=Short+iron+bar&guardSurface=spotted+iron&gripShape=bottle&gripLength=one-hand&wrapping=studded+leather&pommel=Lobed+iron&pommelSurface=spotted+iron&gothic1=30-13-110-100&gothic2=50-45-400-70","de":"name=Steinspalter&blade=Broad+round-tipped+blade&bladeLength=76&steel=original+worn+steel&guard=Short+iron+bar&guardSurface=spotted+iron&gripShape=bottle&gripLength=one-hand&wrapping=studded+leather&pommel=Lobed+iron&pommelSurface=spotted+iron&gothic1=30-13-110-100&gothic2=50-45-400-70"},"sizes":{"wall":{"width":96,"height":666},"side":{"width":1141,"height":164}},"isNew":false,"styles":["plain"],"gothic1":{"damage":30,"strength":13,"value":110,"range":100},"gothic2":{"damage":50,"strength":45,"value":400,"range":70}},{"name":"Poacher's Bend","german":"Wildererklinge","design":{"blade":"Forward-bent blade","bladeLength":58,"steel":"original worn steel","guard":"Dark collar","guardSurface":"original sooty steel","gripShape":"Wound antler","gripLength":"one-hand","wrapping":"own","secondWrapping":null,"ring":null,"pommel":"Antler hook","pommelSurface":"own"},"file":"poachers-bend","measures":{"end":18.9,"tip":58,"above":3.3,"below":4.1,"labels":{"blade":{"along":50.8,"across":-1.62},"guard":{"along":18.9,"across":3.3},"grip":{"along":11.6,"across":-1.65},"pommel":{"along":2.15,"across":3.75}}},"length":77,"links":{"en":"name=Poacher%27s+Bend&blade=Forward-bent+blade&bladeLength=58&steel=original+worn+steel&guard=Dark+collar&guardSurface=original+sooty+steel&gripShape=Wound+antler&gripLength=one-hand&wrapping=own&pommel=Antler+hook&pommelSurface=own&gothic1=19-9-70-70&gothic2=35-20-320-50","de":"name=Wildererklinge&blade=Forward-bent+blade&bladeLength=58&steel=original+worn+steel&guard=Dark+collar&guardSurface=original+sooty+steel&gripShape=Wound+antler&gripLength=one-hand&wrapping=own&pommel=Antler+hook&pommelSurface=own&gothic1=19-9-70-70&gothic2=35-20-320-50"},"sizes":{"wall":{"width":61,"height":547},"side":{"width":938,"height":104}},"isNew":false,"styles":["plain"],"gothic1":{"damage":19,"strength":9,"value":70,"range":70},"gothic2":{"damage":35,"strength":20,"value":320,"range":50}},{"name":"Lakeside Longsword","german":"Uferklinge","design":{"blade":"Broad round-tipped blade","bladeLength":92,"steel":"original worn steel","guard":"Iron V","guardSurface":"spotted iron","gripShape":"straight","gripLength":"hand-and-a-half","wrapping":"ribbed cord","secondWrapping":null,"ring":null,"pommel":"Steel almond","pommelSurface":"polished steel"},"file":"lakeside-longsword","measures":{"end":22.25,"tip":92,"above":9.74,"below":9.74,"labels":{"blade":{"along":72.85,"across":-3.06},"guard":{"along":22.25,"across":4.54},"grip":{"along":12.5,"across":-1.69},"pommel":{"along":1.38,"across":3.28}}},"length":114,"links":{"en":"name=Lakeside+Longsword&blade=Broad+round-tipped+blade&bladeLength=92&steel=original+worn+steel&guard=Iron+V&guardSurface=spotted+iron&gripShape=straight&gripLength=hand-and-a-half&wrapping=ribbed+cord&pommel=Steel+almond&pommelSurface=polished+steel&gothic1=41-17-650-120&gothic2=60-60-550-90","de":"name=Uferklinge&blade=Broad+round-tipped+blade&bladeLength=92&steel=original+worn+steel&guard=Iron+V&guardSurface=spotted+iron&gripShape=straight&gripLength=hand-and-a-half&wrapping=ribbed+cord&pommel=Steel+almond&pommelSurface=polished+steel&gothic1=41-17-650-120&gothic2=60-60-550-90"},"sizes":{"wall":{"width":145,"height":809},"side":{"width":1386,"height":249}},"isNew":false,"styles":["plain"],"gothic1":{"damage":41,"strength":17,"value":650,"range":120},"gothic2":{"damage":60,"strength":60,"value":550,"range":90}},{"name":"Tollman's Sabre","german":"Zöllnersäbel","design":{"blade":"Knotwork sabre","bladeLength":83.5,"steel":"original knotwork","guard":"Knuckle bow","guardSurface":"polished steel","gripShape":"straight","gripLength":"one-hand","wrapping":"silver-green wire","secondWrapping":null,"ring":null,"pommel":"Beaked steel","pommelSurface":"polished steel"},"file":"tollmans-sabre","measures":{"end":18.65,"tip":83.5,"above":8.48,"below":6.05,"labels":{"blade":{"along":64.58,"across":-4.05},"guard":{"along":18.65,"across":4.53},"grip":{"along":11.35,"across":-1.68},"pommel":{"along":2.02,"across":2.86}}},"length":102,"links":{"en":"name=Tollman%27s+Sabre&blade=Knotwork+sabre&bladeLength=83.5&steel=original+knotwork&guard=Knuckle+bow&guardSurface=polished+steel&gripShape=straight&gripLength=one-hand&wrapping=silver-green+wire&pommel=Beaked+steel&pommelSurface=polished+steel&gothic1=40-17-450-100&gothic2=80-70-950-75","de":"name=Z%C3%B6llners%C3%A4bel&blade=Knotwork+sabre&bladeLength=83.5&steel=original+knotwork&guard=Knuckle+bow&guardSurface=polished+steel&gripShape=straight&gripLength=one-hand&wrapping=silver-green+wire&pommel=Beaked+steel&pommelSurface=polished+steel&gothic1=40-17-450-100&gothic2=80-70-950-75"},"sizes":{"wall":{"width":111,"height":724},"side":{"width":1241,"height":189}},"isNew":false,"styles":["ornate"],"gothic1":{"damage":40,"strength":17,"value":450,"range":100},"gothic2":{"damage":80,"strength":70,"value":950,"range":75}},{"name":"Night Watch","german":"Nachtwache","design":{"blade":"Ornamented short blade","bladeLength":56,"steel":"original light ornament","guard":"Copper plate","guardSurface":"copper scrollwork","gripShape":"straight","gripLength":"one-hand","wrapping":"dark wool","secondWrapping":null,"ring":null,"pommel":"Copper drum","pommelSurface":"copper scrollwork"},"file":"night-watch","measures":{"end":17.25,"tip":56,"above":5.2,"below":5.2,"labels":{"blade":{"along":48.05,"across":-2.29},"guard":{"along":17.25,"across":5.2},"grip":{"along":9.95,"across":-1.68},"pommel":{"along":1.32,"across":2.03}}},"length":73,"links":{"en":"name=Night+Watch&blade=Ornamented+short+blade&bladeLength=56&steel=original+light+ornament&guard=Copper+plate&guardSurface=copper+scrollwork&gripShape=straight&gripLength=one-hand&wrapping=dark+wool&pommel=Copper+drum&pommelSurface=copper+scrollwork&gothic1=26-11-240-70&gothic2=60-32-850-50","de":"name=Nachtwache&blade=Ornamented+short+blade&bladeLength=56&steel=original+light+ornament&guard=Copper+plate&guardSurface=copper+scrollwork&gripShape=straight&gripLength=one-hand&wrapping=dark+wool&pommel=Copper+drum&pommelSurface=copper+scrollwork&gothic1=26-11-240-70&gothic2=60-32-850-50"},"sizes":{"wall":{"width":82,"height":522},"side":{"width":894,"height":140}},"isNew":false,"styles":["ornate"],"gothic1":{"damage":26,"strength":11,"value":240,"range":70},"gothic2":{"damage":60,"strength":32,"value":850,"range":50}},{"name":"Harvest Due","german":"Erntezins","design":{"blade":"Great war knife","bladeLength":111,"steel":"original steel plate","guard":"Carved copper cross","guardSurface":"carved copper","gripShape":"waisted","gripLength":"two-hand","wrapping":"red lattice","secondWrapping":"red lattice","ring":"beast chrome","pommel":"Steel almond","pommelSurface":"polished steel"},"file":"harvest-due","measures":{"end":29.25,"tip":111,"above":12.18,"below":12.18,"labels":{"blade":{"along":90.3,"across":-1.59},"guard":{"along":29.25,"across":12.04},"grip":{"along":16,"across":-1.75},"pommel":{"along":1.38,"across":3.28}}},"length":140,"links":{"en":"name=Harvest+Due&blade=Great+war+knife&bladeLength=111&steel=original+steel+plate&guard=Carved+copper+cross&guardSurface=carved+copper&gripShape=waisted&gripLength=two-hand&wrapping=red+lattice&secondWrapping=red+lattice&ring=beast+chrome&pommel=Steel+almond&pommelSurface=polished+steel&gothic1=82-56-2600-150&gothic2=120-115-1500-115","de":"name=Erntezins&blade=Great+war+knife&bladeLength=111&steel=original+steel+plate&guard=Carved+copper+cross&guardSurface=carved+copper&gripShape=waisted&gripLength=two-hand&wrapping=red+lattice&secondWrapping=red+lattice&ring=beast+chrome&pommel=Steel+almond&pommelSurface=polished+steel&gothic1=82-56-2600-150&gothic2=120-115-1500-115"},"sizes":{"wall":{"width":179,"height":991},"side":{"width":1698,"height":307}},"isNew":false,"styles":["plain"],"gothic1":{"damage":82,"strength":56,"value":2600,"range":150},"gothic2":{"damage":120,"strength":115,"value":1500,"range":115}},{"name":"Old Blood","german":"Altes Blut","design":{"blade":"Blood-dark blade","bladeLength":80,"steel":"original blood-stained ornament","guard":"Iron V","guardSurface":"original sooty steel","gripShape":"bottle","gripLength":"one-hand","wrapping":"studded leather","secondWrapping":null,"ring":null,"pommel":"Black wheel","pommelSurface":"black disc"},"file":"old-blood","measures":{"end":20.01,"tip":80,"above":9.74,"below":9.74,"labels":{"blade":{"along":64.01,"across":-1.85},"guard":{"along":20.01,"across":4.54},"grip":{"along":12.71,"across":-1.48},"pommel":{"along":2.7,"across":2.96}}},"length":100,"links":{"en":"name=Old+Blood&blade=Blood-dark+blade&bladeLength=80&steel=original+blood-stained+ornament&guard=Iron+V&guardSurface=original+sooty+steel&gripShape=bottle&gripLength=one-hand&wrapping=studded+leather&pommel=Black+wheel&pommelSurface=black+disc&gothic1=58-24-1600-100&gothic2=115-95-2000-80","de":"name=Altes+Blut&blade=Blood-dark+blade&bladeLength=80&steel=original+blood-stained+ornament&guard=Iron+V&guardSurface=original+sooty+steel&gripShape=bottle&gripLength=one-hand&wrapping=studded+leather&pommel=Black+wheel&pommelSurface=black+disc&gothic1=58-24-1600-100&gothic2=115-95-2000-80"},"sizes":{"wall":{"width":145,"height":709},"side":{"width":1215,"height":249}},"isNew":false,"styles":["dark"],"gothic1":{"damage":58,"strength":24,"value":1600,"range":100},"gothic2":{"damage":115,"strength":95,"value":2000,"range":80}},{"name":"Black Briar","german":"Dornenranke","design":{"blade":"Gothic greatblade","bladeLength":122,"steel":"original gothic carving","guard":"Dark crescent","guardSurface":"original sooty steel","gripShape":"straight","gripLength":"two-hand","wrapping":"dark wool","secondWrapping":"dark wool","ring":"original sooty steel","pommel":"Skull-breaker spike","pommelSurface":"beast chrome"},"file":"black-briar","measures":{"end":32.25,"tip":122,"above":9.84,"below":9.84,"labels":{"blade":{"along":99.35,"across":-2.69},"guard":{"along":32.25,"across":5.9},"grip":{"along":19,"across":-1.98},"pommel":{"along":2.88,"across":0.91}}},"length":154,"links":{"en":"name=Black+Briar&blade=Gothic+greatblade&bladeLength=122&steel=original+gothic+carving&guard=Dark+crescent&guardSurface=original+sooty+steel&gripShape=straight&gripLength=two-hand&wrapping=dark+wool&secondWrapping=dark+wool&ring=original+sooty+steel&pommel=Skull-breaker+spike&pommelSurface=beast+chrome&gothic1=94-70-3700-160&gothic2=150-135-2600-130","de":"name=Dornenranke&blade=Gothic+greatblade&bladeLength=122&steel=original+gothic+carving&guard=Dark+crescent&guardSurface=original+sooty+steel&gripShape=straight&gripLength=two-hand&wrapping=dark+wool&secondWrapping=dark+wool&ring=original+sooty+steel&pommel=Skull-breaker+spike&pommelSurface=beast+chrome&gothic1=94-70-3700-160&gothic2=150-135-2600-130"},"sizes":{"wall":{"width":147,"height":1089},"side":{"width":1866,"height":251}},"isNew":false,"styles":["dark"],"gothic1":{"damage":94,"strength":70,"value":3700,"range":160},"gothic2":{"damage":150,"strength":135,"value":2600,"range":130}},{"name":"Whisper","german":"Flüstern","design":{"blade":"Rune short blade","bladeLength":55,"steel":"original grey rune","guard":"Carved copper cross","guardSurface":"carved copper","gripShape":"straight","gripLength":"one-hand","wrapping":"silver-green wire","secondWrapping":null,"ring":null,"pommel":"Bone claw","pommelSurface":"light horn"},"file":"whisper","measures":{"end":19.75,"tip":55,"above":12.18,"below":12.18,"labels":{"blade":{"along":50,"across":-2},"guard":{"along":19.75,"across":12.04},"grip":{"along":12.45,"across":-1.68},"pommel":{"along":2.57,"across":1.33}}},"length":75,"links":{"en":"name=Whisper&blade=Rune+short+blade&bladeLength=55&steel=original+grey+rune&guard=Carved+copper+cross&guardSurface=carved+copper&gripShape=straight&gripLength=one-hand&wrapping=silver-green+wire&pommel=Bone+claw&pommelSurface=light+horn&gothic1=36-15-750-70&gothic2=85-50-1700-50","de":"name=Fl%C3%BCstern&blade=Rune+short+blade&bladeLength=55&steel=original+grey+rune&guard=Carved+copper+cross&guardSurface=carved+copper&gripShape=straight&gripLength=one-hand&wrapping=silver-green+wire&pommel=Bone+claw&pommelSurface=light+horn&gothic1=36-15-750-70&gothic2=85-50-1700-50"},"sizes":{"wall":{"width":179,"height":532},"side":{"width":912,"height":307}},"isNew":false,"styles":["ornate"],"gothic1":{"damage":36,"strength":15,"value":750,"range":70},"gothic2":{"damage":85,"strength":50,"value":1700,"range":50}}],"variants":[{"name":"Leaf in rust","german":"Blatt in Rost","design":{"blade":"Hollow leaf","bladeLength":84,"steel":"rusted steel","guard":"Bent iron bar","guardSurface":"spotted iron","gripShape":"straight","gripLength":"hand-and-a-half","wrapping":"hemp rope","secondWrapping":null,"ring":null,"pommel":"Iron nut","pommelSurface":"spotted iron"},"file":"leaf-in-rust","measures":{"end":22.25,"tip":84,"above":9.32,"below":8.93,"labels":{"blade":{"along":68.45,"across":-3.84},"guard":{"along":22.25,"across":5.86},"grip":{"along":12.5,"across":-1.69},"pommel":{"along":1.38,"across":1.86}}},"length":106,"links":{"en":"name=Leaf+in+rust&blade=Hollow+leaf&bladeLength=84&steel=rusted+steel&guard=Bent+iron+bar&guardSurface=spotted+iron&gripShape=straight&gripLength=hand-and-a-half&wrapping=hemp+rope&pommel=Iron+nut&pommelSurface=spotted+iron&gothic1=41-17-650-120&gothic2=60-60-550-90","de":"name=Blatt+in+Rost&blade=Hollow+leaf&bladeLength=84&steel=rusted+steel&guard=Bent+iron+bar&guardSurface=spotted+iron&gripShape=straight&gripLength=hand-and-a-half&wrapping=hemp+rope&pommel=Iron+nut&pommelSurface=spotted+iron&gothic1=41-17-650-120&gothic2=60-60-550-90"},"sizes":{"wall":{"width":137,"height":753},"side":{"width":1290,"height":234}}},{"name":"Leaf in plain steel","german":"Blatt in schlichtem Stahl","design":{"blade":"Hollow leaf","bladeLength":84,"steel":"fullered steel","guard":"Heavy iron cross","guardSurface":"polished steel","gripShape":"waisted","gripLength":"hand-and-a-half","wrapping":"brown leather","secondWrapping":null,"ring":null,"pommel":"Steel almond","pommelSurface":"polished steel"},"file":"leaf-in-plain-steel","measures":{"end":22.25,"tip":84,"above":12.68,"below":12.68,"labels":{"blade":{"along":68.45,"across":-3.84},"guard":{"along":22.25,"across":12.61},"grip":{"along":12.5,"across":-1.49},"pommel":{"along":1.38,"across":3.28}}},"length":106,"links":{"en":"name=Leaf+in+plain+steel&blade=Hollow+leaf&bladeLength=84&steel=fullered+steel&guard=Heavy+iron+cross&guardSurface=polished+steel&gripShape=waisted&gripLength=hand-and-a-half&wrapping=brown+leather&pommel=Steel+almond&pommelSurface=polished+steel&gothic1=41-17-650-120&gothic2=60-60-550-90","de":"name=Blatt+in+schlichtem+Stahl&blade=Hollow+leaf&bladeLength=84&steel=fullered+steel&guard=Heavy+iron+cross&guardSurface=polished+steel&gripShape=waisted&gripLength=hand-and-a-half&wrapping=brown+leather&pommel=Steel+almond&pommelSurface=polished+steel&gothic1=41-17-650-120&gothic2=60-60-550-90"},"sizes":{"wall":{"width":186,"height":753},"side":{"width":1290,"height":319}}},{"name":"Leaf in black","german":"Blatt in Schwarz","design":{"blade":"Hollow leaf","bladeLength":84,"steel":"blackened steel","guard":"Dark crescent","guardSurface":"black iron","gripShape":"bottle","gripLength":"hand-and-a-half","wrapping":"black leather","secondWrapping":null,"ring":null,"pommel":"Long dark knob","pommelSurface":"black iron"},"file":"leaf-in-black","measures":{"end":24.55,"tip":84,"above":9.84,"below":9.84,"labels":{"blade":{"along":70.75,"across":-3.84},"guard":{"along":24.55,"across":5.9},"grip":{"along":14.8,"across":-1.47},"pommel":{"along":2.53,"across":1.6}}},"length":109,"links":{"en":"name=Leaf+in+black&blade=Hollow+leaf&bladeLength=84&steel=blackened+steel&guard=Dark+crescent&guardSurface=black+iron&gripShape=bottle&gripLength=hand-and-a-half&wrapping=black+leather&pommel=Long+dark+knob&pommelSurface=black+iron&gothic1=41-17-650-120&gothic2=60-60-550-90","de":"name=Blatt+in+Schwarz&blade=Hollow+leaf&bladeLength=84&steel=blackened+steel&guard=Dark+crescent&guardSurface=black+iron&gripShape=bottle&gripLength=hand-and-a-half&wrapping=black+leather&pommel=Long+dark+knob&pommelSurface=black+iron&gothic1=41-17-650-120&gothic2=60-60-550-90"},"sizes":{"wall":{"width":147,"height":769},"side":{"width":1317,"height":251}}},{"name":"Leaf with horns","german":"Blatt mit Hörnern","design":{"blade":"Hollow leaf","bladeLength":84,"steel":"mossy steel","guard":"Dark horns","guardSurface":"crawler chitin","gripShape":"straight","gripLength":"hand-and-a-half","wrapping":"marsh cord","secondWrapping":null,"ring":null,"pommel":"Horn claw","pommelSurface":"crawler chitin"},"file":"leaf-with-horns","measures":{"end":25.65,"tip":84,"above":14.14,"below":14.14,"labels":{"blade":{"along":71.85,"across":-3.84},"guard":{"along":25.65,"across":10.01},"grip":{"along":15.9,"across":-1.69},"pommel":{"along":3.07,"across":1.32}}},"length":110,"links":{"en":"name=Leaf+with+horns&blade=Hollow+leaf&bladeLength=84&steel=mossy+steel&guard=Dark+horns&guardSurface=crawler+chitin&gripShape=straight&gripLength=hand-and-a-half&wrapping=marsh+cord&pommel=Horn+claw&pommelSurface=crawler+chitin&gothic1=41-17-650-120&gothic2=60-60-550-90","de":"name=Blatt+mit+H%C3%B6rnern&blade=Hollow+leaf&bladeLength=84&steel=mossy+steel&guard=Dark+horns&guardSurface=crawler+chitin&gripShape=straight&gripLength=hand-and-a-half&wrapping=marsh+cord&pommel=Horn+claw&pommelSurface=crawler+chitin&gothic1=41-17-650-120&gothic2=60-60-550-90"},"sizes":{"wall":{"width":207,"height":776},"side":{"width":1331,"height":354}}}],"partCounts":{"blades":45,"guards":39,"grips":26,"pommels":41},"pictures":"homepage/pictures","builder":"builder/index.html"};
+// The German texts of the builder, by their English ones.
+
+const GERMAN = {
+  // the page
+  "Rohstahl sword builder": "Rohstahl-Schwertbauer",
+  "Loading": "Wird geladen",
+  "This browser draws without 3D acceleration, so turning a sword can be slow.":
+    "Dieser Browser zeichnet ohne 3D-Beschleunigung, deshalb kann das Drehen langsam sein.",
+  "How to switch it on": "So schaltest du sie ein",
+  "Chrome and Edge: open Settings, System, switch on “Use graphics acceleration when available” and restart the browser.":
+    "Chrome und Edge: Öffne Einstellungen, System, schalte „Grafikbeschleunigung verwenden, falls verfügbar“ ein und starte den Browser neu.",
+  "Firefox: open Settings, General, Performance, tick “Use recommended performance settings” and restart the browser.":
+    "Firefox: Öffne Einstellungen, Allgemein, Leistung, setze den Haken bei „Empfohlene Leistungseinstellungen verwenden“ und starte den Browser neu.",
+  "If that does not help, a newer driver for the graphics card may. The builder works without it, too.":
+    "Hilft das nicht, dann vielleicht ein neuerer Treiber für die Grafikkarte. Der Schwertbauer funktioniert auch ohne.",
+  "Hide": "Ausblenden",
+  "Sword builder for Gothic 1 and Gothic II. Build swords or take finished ones, and download them together.":
+    "Schwertbauer für Gothic 1 und Gothic II. Baue Schwerter oder nimm fertige und lade alles zusammen herunter.",
+  "All swords": "Alle Schwerter",
+  "Your sword": "Dein Schwert",
+  "3D view of your sword": "3D-Ansicht deines Schwerts",
+  "High-res textures": "Hochauflösend",
+  "All textures in more detail. Without it they look like those of the games. Downloads have their own setting.":
+    "Alle Texturen mit mehr Details. Sonst sehen sie aus wie die der Spiele. Downloads haben eine eigene Einstellung.",
+  "The textures could not be loaded: {problem}": "Die Texturen ließen sich nicht laden: {problem}",
+  "Side view": "Seitenansicht",
+  "Hilt": "Griff",
+  "Start from": "Beginnen mit",
+  "Choose a sword": "Schwert auswählen",
+  "Surprise me": "Überrasch mich",
+  "Copy link to this sword": "Link zum Schwert kopieren",
+  "Download this sword": "Dieses Schwert herunterladen",
+  "Download is for": "Download zum",
+  "playing the game": "Spielen",
+  "making mods": "Modden",
+  "Textures in it": "Texturen darin",
+  "like the games": "wie im Spiel",
+  "high-res": "hochauflösend",
+  "Parts": "Teile",
+  "Blade": "Klinge",
+  "Guard": "Parierstange",
+  "Grip": "Heft",
+  "Pommel": "Knauf",
+  "Name and stats": "Name und Werte",
+  "Collection": "Sammlung",
+  "Length": "Länge",
+  "Original length": "Ursprüngliche Länge",
+  "Shape": "Form",
+  "Steel": "Stahl",
+  "Material": "Material",
+  "Wrapping": "Wicklung",
+  "Lower half": "Untere Hälfte",
+  "Ring between the halves": "Ring zwischen den Hälften",
+  "Name in the game": "Name im Spiel",
+  "File and script name:": "Name von Datei und Skript:",
+  "The numbers are suggestions taken from the sword you started from. Adjust them as you like.":
+    "Die Werte sind Vorschläge und stammen von dem Schwert, mit dem du begonnen hast. Ändere sie, wie du magst.",
+  "Your collection": "Deine Sammlung",
+  "Nothing here yet. Add the sword above, or finished ones from the list below.":
+    "Noch nichts hier. Füge das Schwert oben hinzu oder fertige aus der Liste unten.",
+  "Remove all": "Alle entfernen",
+  "Finished swords": "Fertige Schwerter",
+  "Add all to the collection": "Alle zur Sammlung hinzufügen",
+  "All shapes are our own. The materials under “As on the 25 swords” are based on textures of the games, which belong to THQ Nordic; all others are our own. This is a fan project and is not connected to Piranha Bytes or THQ Nordic.":
+    "Alle Formen sind von uns. Die Materialien unter „Wie bei den 25 Schwertern“ beruhen auf Texturen der Spiele, die THQ Nordic gehören; alle anderen sind von uns. Das ist ein Fanprojekt ohne Verbindung zu Piranha Bytes oder THQ Nordic.",
+
+  // filter
+  "Show": "Zeigen",
+  "All": "Alle",
+  "All styles": "Jeder Stil",
+  "One-handed": "Einhänder",
+  "Long and two-handed": "Lange und Zweihänder",
+  "Worn": "Abgenutzt",
+  "Plain": "Schlicht",
+  "Ornate": "Verziert",
+  "Dark": "Finster",
+  "Jharkendar": "Jharkendar",
+  "Horn and marsh": "Horn und Moor",
+  "Nothing fits both choices.": "Nichts passt zu beidem.",
+
+  // choices
+  "One hand": "Einhändig",
+  "Hand and a half": "Anderthalbhändig",
+  "Two hands": "Zweihändig",
+  "Straight": "Gerade",
+  "Bottle": "Flasche",
+  "Waisted": "Tailliert",
+  "Stick": "Stock",
+  "Its own texture": "Eigene Textur",
+  "Made for this shape": "Für diese Form gemacht",
+  "As on the 25 swords": "Wie bei den 25 Schwertern",
+  "From the new swords": "Von den neuen Schwertern",
+  "More materials": "Mehr Materialien",
+  "Grip in one piece": "Heft aus einem Stück",
+  "Two halves with a ring": "Zwei Hälften mit Ring",
+  "No ring": "Kein Ring",
+  "New": "Neu",
+  "New designs": "Neue Entwürfe",
+  "Scrap": "Schrott",
+  "Common": "Gewöhnlich",
+  "Fine": "Edel",
+  "Master": "Meisterwerk",
+  "Damage": "Schaden",
+  "Strength needed": "Benötigte Stärke",
+  "Value": "Wert",
+  "Range": "Reichweite",
+  "New sword": "Neues Schwert",
+  "{length} cm, {count} triangles": "{length} cm, {count} Dreiecke",
+
+  // collection
+  "Add to collection": "Zur Sammlung hinzufügen",
+  "Save changes in collection": "Änderungen in der Sammlung speichern",
+  "{name} is already in the collection.": "{name} ist schon in der Sammlung.",
+  "{name} is in the collection.": "{name} ist in der Sammlung.",
+  "{name} is in the collection as {newName}, because the name was taken.":
+    "{name} ist als {newName} in der Sammlung, weil der Name schon vergeben war.",
+  "Changes saved.": "Änderungen gespeichert.",
+  "Changes saved as {newName}, because the name was taken.":
+    "Änderungen als {newName} gespeichert, weil der Name schon vergeben war.",
+  "Remove all swords from the collection? Swords you built yourself will be gone.":
+    "Alle Schwerter aus der Sammlung entfernen? Selbst gebaute Schwerter sind dann weg.",
+  "Download collection ({count})": "Sammlung herunterladen ({count})",
+  "Collection ({count})": "Sammlung ({count})",
+  "Download all {count}": "Alle {count} herunterladen",
+  "Open and change it": "Öffnen und ändern",
+  "Look at it and use it as a start": "Ansehen und als Vorlage nehmen",
+  "Add": "Hinzufügen",
+  "Remove": "Entfernen",
+
+  // messages
+  "Link copied.": "Link kopiert.",
+  "The browser did not allow copying. The link is in the address bar.":
+    "Der Browser hat das Kopieren nicht erlaubt. Der Link steht in der Adresszeile.",
+  "Packing the files ...": "Die Dateien werden gepackt ...",
+  "{file} is ready. README.txt inside explains how to use it.": "{file} ist fertig. README.txt darin erklärt, wie es weitergeht.",
+  "{file} is ready. To play with it you also need the free mod loader Ninja. README.txt inside explains everything.":
+    "{file} ist fertig. Zum Spielen brauchst du noch den kostenlosen Mod-Lader Ninja. README.txt darin erklärt alles.",
+  "Get Ninja": "Ninja holen",
+  "The download did not work: {problem}": "Das Herunterladen hat nicht geklappt: {problem}",
+  "The builder could not start: {problem}": "Der Schwertbauer konnte nicht starten: {problem}",
+};
+
+// The German texts of the homepage, by their English ones. Names of parts and styles come from the builder.
+
+
+const HOMEPAGE_GERMAN = {
+  "Rohstahl: swords for Gothic 1 and Gothic II": "Rohstahl: Schwerter für Gothic 1 und Gothic II",
+  "Swords": "Schwerter",
+  "Sword builder": "Schwertbauer",
+  "Get them into your game": "Ab ins Spiel damit",
+  "What is our own": "Was von uns ist",
+  "{count} new swords for Gothic 1 and Gothic II. Take them as they are, or change them until they are yours.":
+    "{count} neue Schwerter für Gothic 1 und Gothic II. Nimm sie, wie sie sind, oder ändere sie, bis es deine sind.",
+  "See the swords": "Schwerter ansehen",
+  "Build your own": "Eigenes bauen",
+  "The swords": "Die Schwerter",
+  "All at the same scale. Click one for a closer look.": "Alle im selben Maßstab. Klick eins an, um es genauer anzusehen.",
+  "One blade, four swords": "Eine Klinge, vier Schwerter",
+  "The builder has {blades} blades, {guards} guards, {grips} grips and {pommels} pommels, and every part fits every other. Click one of these to change it further.":
+    "Der Schwertbauer hat {blades} Klingen, {guards} Parierstangen, {grips} Hefte und {pommels} Knäufe, und jedes Teil passt zu jedem anderen. Klick eins von diesen an, um es weiter zu ändern.",
+  "Open the sword builder": "Zum Schwertbauer",
+  "For playing": "Zum Spielen",
+  "Install the free mod loader": "Installiere den kostenlosen Mod-Lader",
+  "Ninja": "Ninja",
+  ".": ".",
+  "Download the swords you like, or all of them, and copy the file into the Data folder of your game.":
+    "Lade die Schwerter herunter, die dir gefallen, oder alle, und kopiere die Datei in den Data-Ordner deines Spiels.",
+  "Buy them from Fisk in the Old Camp (Gothic 1) or from Hakon in Khorinis (Gothic II). This works with your savegames, too.":
+    "Kaufe sie bei Fisk im Alten Lager (Gothic 1) oder bei Hakon in Khorinis (Gothic II). Das geht auch mit deinen Spielständen.",
+  "Choose swords to download": "Schwerter zum Herunterladen auswählen",
+  "For your own mod": "Für deine eigene Mod",
+  "The builder also gives you models, textures and item scripts for both games. The first 25 swords come as a pack with Blender files, too.":
+    "Der Schwertbauer gibt dir auch Modelle, Texturen und Item-Skripte für beide Spiele. Die ersten 25 Schwerter gibt es außerdem als Paket mit Blender-Dateien.",
+  "Pack and building kit on GitHub": "Paket und Baukasten auf GitHub",
+  "Black Briar in Gothic 1": "Dornenranke in Gothic 1",
+  "Black Briar in Gothic II": "Dornenranke in Gothic II",
+  "Our own work": "Eigene Arbeit",
+  "Derived from the games": "Von den Spielen abgeleitet",
+  "Taken from the games": "Aus den Spielen übernommen",
+  "Models": "Modelle",
+  "All blades, guards, grips and pommels were built from scratch. No model from the games was used.":
+    "Alle Klingen, Parierstangen, Hefte und Knäufe sind von Grund auf neu gebaut. Kein Modell aus den Spielen wurde verwendet.",
+  "Textures of the new designs": "Texturen der neuen Entwürfe",
+  "{names}: painted from scratch, one sheet for each sword. Nothing in them comes from the games.":
+    "{names}: von Grund auf neu gemalt, ein Bild für jedes Schwert. Nichts darin stammt aus den Spielen.",
+  "Blade textures of the other 25 swords": "Klingentexturen der anderen 25 Schwerter",
+  "Based on a texture of the games and reworked: sharper, with new scratches, pits and wear. The ornaments and the basic look are from the original.":
+    "Beruhen auf einer Textur der Spiele und sind überarbeitet: schärfer, mit neuen Kratzern, Scharten und Abnutzung. Die Ornamente und der Grundcharakter stammen vom Original.",
+  "Textures of the hilts": "Texturen der Griffe",
+  "The guards, grips and pommels of the other 25 swords are painted for this page and the builder. The pack for modders uses a texture that both games already have.":
+    "Die Parierstangen, Hefte und Knäufe der anderen 25 Schwerter sind für diese Seite und den Schwertbauer gemalt. Das Paket für Modder nutzt eine Textur, die beide Spiele schon haben.",
+  "The guards, grips and pommels of the other 25 swords show the games’ own texture ITMELEEREST, unchanged. Only the antler hilt of Poacher’s Bend is painted by us.":
+    "Die Parierstangen, Hefte und Knäufe der anderen 25 Schwerter zeigen die Textur ITMELEEREST aus den Spielen, unverändert. Nur der Geweihgriff der Wildererklinge ist von uns gemalt.",
+  "This is a fan project and is not connected to Piranha Bytes or THQ Nordic. The rights to all material from the games belong to THQ Nordic. The models and textures were made with the help of AI (Claude).":
+    "Das ist ein Fanprojekt ohne Verbindung zu Piranha Bytes oder THQ Nordic. Die Rechte an allem Material aus den Spielen liegen bei THQ Nordic. Die Modelle und Texturen sind mit Hilfe von KI (Claude) entstanden.",
+  "Close": "Schließen",
+  "Change it in the builder": "Im Schwertbauer ändern",
+  "Previous": "Voriges",
+  "Next": "Nächstes",
+  "{hands}, {length} cm": "{hands}, {length} cm",
+  "Original weapons": "Originalwaffen",
+  "Sword drafts": "Schwertentwürfe",
+  "Old homepage with your saved mixes": "Alte Startseite mit deinen gespeicherten Mischungen",
+};
+Object.assign(GERMAN, HOMEPAGE_GERMAN);
+
+// The German names of all shapes and surfaces. Links and scripts keep the English ones, so they work in both languages.
+
+const GERMAN_NAMES = {
+  // blades
+  "Scale-backed sabre": "Schuppensäbel",
+  "Winding blade": "Gewundene Klinge",
+  "Obsidian teeth": "Obsidianzähne",
+  "Grave blade": "Grabklinge",
+  "Marsh sabre": "Moorsäbel",
+  "Miner's blade": "Buddlerklinge",
+  "Slag blade": "Schlackeklinge",
+  "Straight horn": "Gerades Horn",
+  "Short claw blade": "Kurze Krallenklinge",
+  "Wrecked blade": "Strandgutklinge",
+  "Salt-eaten sabre": "Salzzerfressener Säbel",
+  "Hewing blade": "Hauklinge",
+  "Open blade": "Durchbrochene Klinge",
+  "Twin-slot blade": "Klinge mit zwei Schlitzen",
+  "Tall open blade": "Lange durchbrochene Klinge",
+  "Mended blade": "Geflickte Klinge",
+  "Stepped blade": "Abgesetzte Klinge",
+  "Snapped stub": "Abgebrochener Stumpf",
+  "Clipped knife": "Messerklinge",
+  "Hollow leaf": "Hohles Blatt",
+  "Golden spearhead": "Goldene Speerspitze",
+  "Sheet-iron slab": "Eisenblech",
+  "Falchion": "Falchion",
+  "Sabre": "Säbel",
+  "Blue ornament blade": "Blaue Ornamentklinge",
+  "Rusted wave": "Rostige Welle",
+  "Broad pale blade": "Breite helle Klinge",
+  "Waisted knotwork": "Taillierte Knotenklinge",
+  "Thorned gothic": "Dornenklinge",
+  "Hammered gate bar": "Gehämmerter Torriegel",
+  "War blade with lugs": "Kriegsklinge mit Parierhaken",
+  "Rune flame": "Runenflamme",
+  "Forked horror": "Gespaltenes Grauen",
+  "Notched old blade": "Schartige alte Klinge",
+  "Hooked ditch knife": "Hakenmesser",
+  "Plain greatblade": "Schlichte Großklinge",
+  "Broad round-tipped blade": "Breite Klinge mit runder Spitze",
+  "Great war knife": "Großes Kriegsmesser",
+  "Ornamented short blade": "Verzierte kurze Klinge",
+  "Stiff thrusting blade": "Steife Stichklinge",
+  "Blood-dark blade": "Blutdunkle Klinge",
+  "Gothic greatblade": "Finstere Großklinge",
+  "Rune short blade": "Kurze Runenklinge",
+  "Forward-bent blade": "Vorgebogene Klinge",
+  "Knotwork sabre": "Knotensäbel",
+
+  // guards
+  "Striking viper": "Zustoßende Viper",
+  "Stone viper": "Steinviper",
+  "Temple sleeve": "Tempelhülse",
+  "Skeleton hand": "Knochenhand",
+  "Marsh tendrils": "Moorranken",
+  "Crawler jaws": "Crawlerzangen",
+  "Bent-back iron bar": "Zurückgebogene Eisenstange",
+  "Horn socket": "Hornfassung",
+  "Lurker claws": "Lurkerkrallen",
+  "Rusted-off bar": "Abgerostete Stange",
+  "Rusty knuckle bow": "Rostiger Griffbügel",
+  "Leather collar": "Lederkragen",
+  "Long steel bar": "Lange Stahlstange",
+  "Drooping steel bar": "Hängende Stahlstange",
+  "Great steel bar": "Große Stahlstange",
+  "Mender's bar": "Flickschmiedstange",
+  "Wooden block": "Holzklotz",
+  "Bent iron bar": "Verbogene Eisenstange",
+  "Dark disc": "Dunkle Scheibe",
+  "Rusted cross": "Rostiges Kreuz",
+  "Riveted steel cross": "Genietetes Stahlkreuz",
+  "Drooping copper": "Hängendes Kupfer",
+  "Copper S-curve": "Kupfernes S",
+  "Eagle wings": "Adlerschwingen",
+  "Beast bar": "Bestienstange",
+  "Dark crescent": "Dunkler Halbmond",
+  "Golden horns": "Goldene Hörner",
+  "Long parrying cross": "Lange Parierstange",
+  "Silver claws": "Silberkrallen",
+  "Heavy iron cross": "Schweres Eisenkreuz",
+  "Dark horns": "Dunkle Hörner",
+  "Short iron bar": "Kurze Eisenstange",
+  "Copper plate": "Kupferplatte",
+  "Iron V": "Eisernes V",
+  "Back-curled steel": "Zurückgerollter Stahl",
+  "Carved copper cross": "Verziertes Kupferkreuz",
+  "Knuckle bow": "Griffbügel",
+  "Dark collar": "Dunkler Kragen",
+  "Broken cross": "Zerbrochenes Kreuz",
+
+  // grips
+  "Red temple leather": "Rotes Tempelleder",
+  "Dark temple leather II": "Dunkles Tempelleder II",
+  "Dark temple leather": "Dunkles Tempelleder",
+  "Spine": "Wirbelsäule",
+  "Marsh cord": "Moorschnur",
+  "Miner's cord": "Buddlerschnur",
+  "Brown strap": "Brauner Riemen",
+  "Worn cord": "Abgegriffene Schnur",
+  "Lurker hide": "Lurkerhaut",
+  "Sea rope": "Schiffstau",
+  "Salt-stained leather": "Salzfleckiges Leder",
+  "Broad strap": "Breiter Riemen",
+  "Wound antler": "Umwickeltes Geweih",
+  "Antler with strip": "Geweih mit Lederband",
+  "Riveted wood": "Genietetes Holz",
+  "Sewn leather": "Genähtes Leder",
+  "Laced leather": "Geschnürtes Leder",
+  "Sinew-bound wood": "Holz mit Sehnenwicklung",
+  "Blue-grey leather": "Blaugraues Leder",
+  "Dark red leather": "Dunkelrotes Leder",
+  "Banded dark leather": "Dunkles Leder mit Bändern",
+  "Dark slanted leather": "Dunkles schräges Leder",
+  "straight": "gerade",
+  "bottle": "Flasche",
+  "waisted": "tailliert",
+  "stick": "Stock",
+
+  // pommels
+  "Rattle": "Rassel",
+  "Stone tail": "Steinschwanz",
+  "Temple stone": "Tempelstein",
+  "Grave iron cap": "Grabeisenkappe",
+  "Marsh bud": "Moorknospe",
+  "Crawler tail": "Crawlerschwanz",
+  "Worn iron nut": "Abgenutzte Eisenmutter",
+  "Rusty iron nut": "Rostige Eisenmutter",
+  "Iron cone": "Eisenkegel",
+  "Salt-eaten nut": "Salzzerfressene Mutter",
+  "Salt-eaten cap": "Salzzerfressene Kappe",
+  "Plain iron ring": "Schlichter Eisenring",
+  "Steel wheel": "Stahlrad",
+  "Small steel wheel": "Kleines Stahlrad",
+  "Steel cone": "Stahlkegel",
+  "Iron pear": "Eisenbirne",
+  "Hammered cap": "Gehämmerte Kappe",
+  "Iron nut": "Eisenmutter",
+  "Silver disc": "Silberscheibe",
+  "Black wheel": "Schwarzes Rad",
+  "Fishtail": "Fischschwanz",
+  "Rusted ring": "Rostiger Ring",
+  "Skull-breaker spike": "Schädelbrecher",
+  "Violet gem": "Violetter Edelstein",
+  "Winged cap": "Flügelkappe",
+  "Gold disc": "Goldscheibe",
+  "Gilded knob": "Vergoldeter Knauf",
+  "Bronze disc": "Bronzescheibe",
+  "Horn claw": "Hornkralle",
+  "Lobed iron": "Gelapptes Eisen",
+  "Steel almond": "Stahlmandel",
+  "Iron ball": "Eisenkugel",
+  "Long dark knob": "Langer dunkler Knauf",
+  "Beaked steel": "Stahlschnabel",
+  "Copper drum": "Kupfertrommel",
+  "Bone claw": "Knochenkralle",
+  "Antler hook": "Geweihhaken",
+  "Riveted iron hook": "Genieteter Eisenhaken",
+  "Sewn leather hook": "Genähter Lederhaken",
+  "Laced leather hook": "Geschnürter Lederhaken",
+  "Wooden hook": "Holzhaken",
+
+  // steels
+  "broad-grooved steel": "Stahl mit breiter Rinne",
+  "grave steel": "Grabstahl",
+  "mossy steel": "bemooster Stahl",
+  "turquoise inlay": "Türkiseinlage",
+  "black glass": "schwarzes Glas",
+  "scale-backed steel": "Schuppenstahl",
+  "temple steel": "Tempelstahl",
+  "blue ornament": "blaues Ornament",
+  "rusted wave": "rostige Welle",
+  "light ornament": "helles Ornament",
+  "grey rune": "graue Runen",
+  "plain steel": "schlichter Stahl",
+  "knotwork": "Knotenmuster",
+  "rusty inscription": "rostige Inschrift",
+  "clean inscription": "klare Inschrift",
+  "stepped steel": "abgesetzter Stahl",
+  "worn steel": "abgenutzter Stahl",
+  "gothic carving": "finstere Schnitzerei",
+  "pale steel": "heller Stahl",
+  "blood-stained ornament": "blutbeflecktes Ornament",
+  "gold rings": "Goldringe",
+  "grey leaf": "graues Blatt",
+  "rusty plate": "rostiges Blech",
+  "steel plate": "Stahlplatte",
+  "fullered steel": "Stahl mit Hohlkehle",
+  "twin-fullered steel": "Stahl mit zwei Hohlkehlen",
+  "rusted steel": "rostiger Stahl",
+  "blackened steel": "geschwärzter Stahl",
+  "folded steel": "gefalteter Stahl",
+  "tempered steel": "angelassener Stahl",
+  "blued steel": "gebläuter Stahl",
+  "knotwork steel": "Stahl mit Knotenmuster",
+  "inscribed steel": "beschriebener Stahl",
+  "gold-inlaid steel": "Stahl mit Goldeinlage",
+  "engraved gold": "graviertes Gold",
+  "blood-stained steel": "blutbefleckter Stahl",
+  "bronze": "Bronze",
+  "ore steel": "Erzstahl",
+
+  // wrappings
+  "miner's cord": "Buddlerschnur",
+  "backbone": "Rückgrat",
+  "marsh cord": "Moorschnur",
+  "red temple leather": "rotes Tempelleder",
+  "dark temple leather": "dunkles Tempelleder",
+  "brown leather": "braunes Leder",
+  "black leather": "schwarzes Leder",
+  "tan spiral": "hellbraune Spirale",
+  "studded leather": "Nietenleder",
+  "red lattice": "rotes Gitter",
+  "black lattice": "schwarzes Gitter",
+  "bronze lacing": "Bronzeschnürung",
+  "ochre hide": "ockerfarbene Haut",
+  "grey fur": "graues Fell",
+  "dark wool": "dunkle Wolle",
+  "red cloth": "roter Stoff",
+  "green cloth": "grüner Stoff",
+  "ribbed cord": "gerippte Schnur",
+  "blue wrap": "blaue Wicklung",
+  "white cord": "weiße Schnur",
+  "hemp rope": "Hanfseil",
+  "golden braid": "goldenes Geflecht",
+  "steel wire": "Stahldraht",
+  "gold wire": "Golddraht",
+  "silver-green wire": "silbergrüner Draht",
+  "diamond bands": "Rautenbänder",
+  "bronze filigree": "Bronzefiligran",
+  "snake skin": "Schlangenhaut",
+  "lizard scales": "Echsenschuppen",
+  "bone plates": "Knochenplatten",
+  "dark wood": "dunkles Holz",
+  "red wood": "rotes Holz",
+  "pale wood": "helles Holz",
+  "riveted oak": "genietete Eiche",
+
+  // metals
+  "crawler chitin": "Crawlerpanzer",
+  "old bone": "alter Knochen",
+  "mossy bronze": "bemooste Bronze",
+  "old bronze": "alte Bronze",
+  "temple bronze": "Tempelbronze",
+  "temple stone": "Tempelstein",
+  "glass flakes": "Glassplitter",
+  "turquoise chips": "Türkissplitter",
+  "polished steel": "polierter Stahl",
+  "spotted iron": "fleckiges Eisen",
+  "black iron": "schwarzes Eisen",
+  "dark plate": "dunkles Blech",
+  "sooty steel": "rußiger Stahl",
+  "blued iron": "gebläutes Eisen",
+  "brass": "Messing",
+  "rusted copper": "rostiges Kupfer",
+  "verdigris": "Grünspan",
+  "carved copper": "verziertes Kupfer",
+  "copper scrollwork": "Kupferranken",
+  "black gold": "schwarzes Gold",
+  "knotted gold": "Knotengold",
+  "knotted silver": "Knotensilber",
+  "beast chrome": "Bestienmetall",
+  "engraved wings": "gravierte Schwingen",
+  "inscribed iron": "beschriebenes Eisen",
+  "light horn": "helles Horn",
+  "dark horn": "dunkles Horn",
+  "winged ornament": "Flügelornament",
+
+  // discs
+  "silver disc": "Silberscheibe",
+  "black disc": "schwarze Scheibe",
+  "bronze disc": "Bronzescheibe",
+  "gold disc": "Goldscheibe",
+  "rusted disc": "rostige Scheibe",
+  "sun disc": "Sonnenscheibe",
+  "steel star": "Stahlstern",
+  "inscribed disc": "beschriebene Scheibe",
+  "knot disc": "Knotenscheibe",
+  "quatrefoil disc": "Vierpassscheibe",
+  "violet gem": "violetter Edelstein",
+  "red gem": "roter Edelstein",
+  "green gem": "grüner Edelstein",
+  "blue gem": "blauer Edelstein",
+};
+
+// Shows the page in English or German. The English text is the key to the German one.
+
+
+const LANGUAGES = { en: "English", de: "Deutsch" };
+const TRANSLATED_ATTRIBUTES = ["aria-label", "title", "placeholder"];
+
+let language = "en";
+
+function currentLanguage() {
+  return language;
+}
+
+function useLanguage(wanted) {
+  language = Object.hasOwn(LANGUAGES, wanted) ? wanted : "en";
+}
+
+/** Fills in values: translate("{name} is ready.", { name: "Hewer.zip" }) */
+function translate(text, values = {}) {
+  const found = language === "de" ? (GERMAN[text] ?? text) : text;
+  return found.replace(/\{(\w+)\}/g, (placeholder, key) => values[key] ?? placeholder);
+}
+
+/** The name of a shape or surface. */
+function translateName(name) {
+  return language === "de" ? (GERMAN_NAMES[name] ?? name) : name;
+}
+
+/** Translates everything that stands in the page itself. */
+function translatePage(root) {
+  root.lang = language;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    if (["STYLE", "SCRIPT"].includes(node.parentNode.nodeName)) continue;
+    const text = node.textContent.trim();
+    if (text) node.textContent = node.textContent.replace(text, () => translate(text));
+  }
+  for (const name of TRANSLATED_ATTRIBUTES) {
+    for (const element of root.querySelectorAll(`[${name}]`)) element.setAttribute(name, translate(element.getAttribute(name)));
+  }
+}
+
+/** The language from the address, from the last visit or of the browser, in this order. */
+function preferredLanguage(address, storage, browserLanguage) {
+  const wanted = new URLSearchParams(address).get("lang") ?? readSetting(storage, "language");
+  if (wanted && Object.hasOwn(LANGUAGES, wanted)) return wanted;
+  return browserLanguage.startsWith("de") ? "de" : "en";
+}
+
+/** Loads the page again in the other language. The address has it, too, in case the browser saves no settings. */
+function switchLanguage(wanted, storage) {
+  saveSetting(storage, "language", wanted);
+  const place = new URLSearchParams(location.hash.slice(1));
+  place.set("lang", wanted);
+  history.replaceState(null, "", `#${place}`);
+  location.reload();
+}
+
+/** Settings are only a convenience: nothing is lost if the browser does not keep them. */
+// The names of the settings are older than the name of the project. Other ones would lose what people have saved.
+function readSetting(storage, name) {
+  try {
+    return storage.getItem(`new-blades-${name}`);
+  } catch {
+    return null;
+  }
+}
+
+function saveSetting(storage, name, value) {
+  try {
+    storage.setItem(`new-blades-${name}`, value);
+  } catch {
+    // Saving is switched off in this browser.
+  }
+}
+
+// Draws a sword like a plan: a ruler below it and lines from the names to the parts.
+//
+// The sizes in `measures` are in cm. They are made by kit/measure.mjs: `end`, `tip`, `above` and `below` say how far
+// the sword reaches from the middle of the guard, `labels` where the line of each name meets the sword.
+
+const WIDTH = 1160;
+const LARGEST_SCALE = 10; // pixels per cm, so that short swords are not blown up
+const MARGIN = 0.6; // cm around the sword in the picture, as in kit/build_pictures.py
+const SPACE_FOR_NAMES = 58;
+
+/** `names` has the title and the text for each part: { blade: ["Blade", "Hollow leaf"], ... } */
+function drawSword(measures, picture, names, description) {
+  const { end, tip, above, below, labels } = measures;
+  const length = end + tip;
+  const scale = Math.min(WIDTH / length, LARGEST_SCALE);
+  const left = (WIDTH - length * scale) / 2;
+  const middle = SPACE_FOR_NAMES + Math.max(above, 6) * scale;
+  const lowest = middle + Math.max(below, 6) * scale;
+  const ruler = lowest + SPACE_FOR_NAMES + 14;
+
+  const drawing = svg("svg", { viewBox: `0 0 ${WIDTH} ${Math.ceil(ruler + 44)}`, role: "img", "aria-label": description });
+  drawing.append(
+    svg("image", {
+      href: picture,
+      x: left - MARGIN * scale,
+      y: middle - (above + MARGIN) * scale,
+      width: (length + 2 * MARGIN) * scale,
+      height: (above + below + 2 * MARGIN) * scale,
+      preserveAspectRatio: "xMinYMin meet",
+    }),
+  );
+  for (const [part, { along, across }] of Object.entries(labels)) {
+    const x = left + along * scale;
+    const isAbove = across < 0;
+    const start = isAbove ? SPACE_FOR_NAMES - 16 : lowest + 40;
+    const stop = middle + across * scale + (isAbove ? -5 : 5);
+    drawing.append(svg("path", { class: "name", d: `M${x} ${start}V${stop}` }), ...nameOfPart(names[part], x, sideOf(part, isAbove, x), lowest));
+  }
+  drawing.append(...drawRuler(left, ruler, length, scale));
+  return drawing;
+}
+
+/** Names above stand over their line, names below next to it. The pommel's goes to the left if there is room. */
+function sideOf(part, isAbove, x) {
+  if (isAbove) return "above";
+  return part === "pommel" && x > 165 ? "left" : "right";
+}
+
+function nameOfPart([title, name], x, side, lowest) {
+  const anchor = { above: "middle", left: "end", right: "start" }[side];
+  const textX = x + { above: 0, left: -7, right: 7 }[side];
+  const top = side === "above" ? 13 : lowest + 22;
+  return [
+    svg("text", { class: "name title", x: textX, y: top, "text-anchor": anchor }, title),
+    svg("text", { class: "name", x: textX, y: top + 18, "text-anchor": anchor }, name),
+  ];
+}
+
+/** A line every 5 cm, a longer one every 10 cm and a number every 20 cm. */
+function drawRuler(left, top, length, scale) {
+  let lines = `M${left} ${top}H${left + length * scale}`;
+  const numbers = [];
+  for (let cm = 0; cm <= length; cm += 5) {
+    const x = left + cm * scale;
+    lines += `M${x} ${top}v${cm % 10 ? 5 : 10}`;
+    if (cm % 20 === 0) numbers.push(svg("text", { class: "number", x, y: top + 16, "text-anchor": "middle" }, cm ? cm : "0 cm"));
+  }
+  return [svg("path", { class: "ruler", d: lines }), ...numbers];
+}
+
+function svg(tag, attributes, text = "") {
+  const made = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [name, value] of Object.entries(attributes)) made.setAttribute(name, value);
+  made.append(text);
+  return made;
+}
+
+// Shows the wall of swords, the closer look at one of them and the examples from the builder.
+//
+// PAGE is put in by kit/build_homepage.mjs: { swords, variants, partCounts, pictures, builder }
+
+
+const $ = (id) => document.getElementById(id);
+const WALL_SCALE = 0.42; // of the pictures, which have 7 pixels per cm
+
+const STYLES = {
+  temple: "Jharkendar", wild: "Horn and marsh", dark: "Dark", ornate: "Ornate", worn: "Worn", plain: "Plain",
+};
+const HANDS = {
+  one: { label: "One-handed", gripLengths: ["one-hand"] },
+  long: { label: "Long and two-handed", gripLengths: ["hand-and-a-half", "two-hand"] },
+};
+const GRIP_LENGTHS = { "one-hand": "One hand", "hand-and-a-half": "Hand and a half", "two-hand": "Two hands" };
+
+const filter = { hand: "", style: "" }; // empty shows everything
+let storage = null;
+let shown = null; // the sword in the closer look
+
+function start() {
+  try {
+    storage = window.localStorage;
+  } catch {
+    // Switched off in this browser. The language is then not remembered.
+  }
+  useLanguage(preferredLanguage(location.hash.slice(1), storage, navigator.language));
+  document.title = translate(document.title);
+  translatePage(document.documentElement);
+
+  $("intro").textContent = translate(
+    "{count} new swords for Gothic 1 and Gothic II. Take them as they are, or change them until they are yours.",
+    { count: PAGE.swords.length },
+  );
+  $("parts").textContent = translate(
+    "The builder has {blades} blades, {guards} guards, {grips} grips and {pommels} pommels, and every part fits every other. Click one of these to change it further.",
+    PAGE.partCounts,
+  );
+  $("new-designs").textContent = translate(
+    "{names}: painted from scratch, one sheet for each sword. Nothing in them comes from the games.",
+    { names: PAGE.swords.filter((sword) => sword.isNew).map(nameOf).join(", ") },
+  );
+  drawFilter("hand-filter", "hand", { "": "All", one: HANDS.one.label, long: HANDS.long.label });
+  drawFilter("style-filter", "style", { "": "All styles", ...STYLES });
+  drawWall();
+  drawVariants();
+  connectLinks();
+  connectDetails();
+}
+
+function nameOf(entry) {
+  return currentLanguage() === "de" ? entry.german : entry.name;
+}
+
+function element(tag, properties = {}, ...children) {
+  const made = Object.assign(document.createElement(tag), properties);
+  made.append(...children);
+  return made;
+}
+
+/** The width and height keep the place free until the picture is there. */
+function pictureOf(entry, view, scale) {
+  const { width, height } = entry.sizes[view];
+  return Object.assign(new Image(), {
+    loading: "lazy",
+    width: Math.round(width * scale),
+    height: Math.round(height * scale),
+    src: `${PAGE.pictures}/${entry.file}-${view}.webp`,
+    alt: "",
+  });
+}
+
+// --- wall --------------------------------------------------------------------------------------
+
+function drawFilter(place, key, labels) {
+  for (const [value, label] of Object.entries(labels)) {
+    const button = element("button", { textContent: translate(label) });
+    button.setAttribute("aria-pressed", filter[key] === value);
+    button.addEventListener("click", () => {
+      filter[key] = value;
+      for (const other of $(place).children) other.setAttribute("aria-pressed", other === button);
+      drawWall();
+    });
+    $(place).append(button);
+  }
+}
+
+/** One rack for each style. A sword that has several styles hangs in the first one, unless another one was chosen. */
+function drawWall() {
+  const racks = [];
+  for (const [style, label] of Object.entries(STYLES)) {
+    if (filter.style && filter.style !== style) continue;
+    const swords = PAGE.swords.filter((sword) => fitsFilter(sword) && (filter.style || mainStyleOf(sword) === style));
+    if (!swords.length) continue;
+    const row = element("div", {}, ...swords.map(hangingSword));
+    racks.push(element("section", { className: "rack" }, element("h3", { textContent: translate(label) }), row));
+  }
+  $("wall").replaceChildren(...racks);
+  $("nothing").hidden = racks.length > 0;
+}
+
+function mainStyleOf(sword) {
+  return Object.keys(STYLES).find((style) => sword.styles.includes(style));
+}
+
+function fitsFilter(sword) {
+  const hasHand = !filter.hand || HANDS[filter.hand].gripLengths.includes(sword.design.gripLength);
+  return hasHand && (!filter.style || sword.styles.includes(filter.style));
+}
+
+function hangingSword(sword) {
+  const button = element("button", { className: "sword" }, pictureOf(sword, "wall", WALL_SCALE), element("b", { textContent: nameOf(sword) }));
+  button.addEventListener("click", () => showDetails(sword));
+  return button;
+}
+
+// --- closer look -------------------------------------------------------------------------------
+
+function showDetails(sword) {
+  shown = sword;
+  const { design } = sword;
+  $("sword-name").textContent = nameOf(sword);
+  $("sword-facts").textContent = translate("{hands}, {length} cm", {
+    hands: translate(GRIP_LENGTHS[design.gripLength]),
+    length: sword.length,
+  });
+
+  const describePart = (title, name) => [translate(title), capitalised(translateName(name))];
+  const parts = {
+    blade: describePart("Blade", design.blade),
+    guard: describePart("Guard", design.guard),
+    grip: describePart("Grip", gripOf(design)),
+    pommel: describePart("Pommel", design.pommel),
+  };
+  const picture = `${PAGE.pictures}/${sword.file}-side.webp`;
+  $("sword-drawing").replaceChildren(drawSword(sword.measures, picture, parts, nameOf(sword)));
+  // On small screens the names are in a list, because they would be too small in the drawing.
+  $("sword-parts").replaceChildren(
+    ...Object.values(parts).flatMap(([title, name]) => [element("dt", { textContent: title }), element("dd", { textContent: name })]),
+  );
+  $("sword-stats").replaceChildren(statsOf("Gothic 1", sword.gothic1), statsOf("Gothic II", sword.gothic2));
+  $("change").href = builderLink(sword);
+  history.replaceState(null, "", `#sword=${sword.file}`);
+  if (!$("details").open) $("details").showModal();
+}
+
+/** Some grips are named after their shape, such as "straight". Their wrapping says more. */
+function gripOf(design) {
+  return design.wrapping === "own" ? design.gripShape : design.wrapping.replace(/^original /, "");
+}
+
+function capitalised(text) {
+  return text[0].toUpperCase() + text.slice(1);
+}
+
+function statsOf(game, { damage, strength, value }) {
+  const numbers = Object.entries({ "Damage": damage, "Strength needed": strength, "Value": value });
+  const texts = numbers.map(([label, number]) => element("span", {}, `${translate(label)} `, element("i", { textContent: number })));
+  return element("p", {}, element("b", { textContent: game }), ...texts);
+}
+
+/** In the order of the wall. */
+function showNeighbour(step) {
+  const inOrder = Object.keys(STYLES).flatMap((style) =>
+    PAGE.swords.filter((sword) => fitsFilter(sword) && (filter.style ? style === filter.style : mainStyleOf(sword) === style)),
+  );
+  showDetails(inOrder[(inOrder.indexOf(shown) + step + inOrder.length) % inOrder.length]);
+}
+
+function connectDetails() {
+  $("close").addEventListener("click", () => $("details").close());
+  $("previous").addEventListener("click", () => showNeighbour(-1));
+  $("next").addEventListener("click", () => showNeighbour(1));
+  $("details").addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") showNeighbour(-1);
+    if (event.key === "ArrowRight") showNeighbour(1);
+  });
+  // A click on the dark area around the window hits the dialog itself.
+  $("details").addEventListener("click", (event) => {
+    const box = $("details").getBoundingClientRect();
+    const isInside = event.clientX > box.left && event.clientX < box.right && event.clientY > box.top && event.clientY < box.bottom;
+    if (event.target === $("details") && !isInside) $("details").close();
+  });
+  $("details").addEventListener("close", () => history.replaceState(null, "", location.pathname + location.search));
+
+  const wanted = new URLSearchParams(location.hash.slice(1)).get("sword");
+  const linked = PAGE.swords.find((sword) => sword.file === wanted);
+  if (linked) showDetails(linked);
+}
+
+// --- builder -----------------------------------------------------------------------------------
+
+function builderLink(entry) {
+  return `${PAGE.builder}#${entry.links[currentLanguage()]}&lang=${currentLanguage()}`;
+}
+
+function drawVariants() {
+  for (const variant of PAGE.variants) {
+    const { steel, guard, wrapping, pommel } = variant.design;
+    const parts = [steel, guard, wrapping, pommel].map((part) => capitalised(translateName(part))).join(", ");
+    const text = element("span", { textContent: parts });
+    const link = element("a", { href: builderLink(variant) }, pictureOf(variant, "side", 1), element("b", { textContent: nameOf(variant) }), text);
+    $("variants").append(link);
+  }
+}
+
+/** Links to the builder take the language along. The button names the other language. */
+function connectLinks() {
+  for (const link of document.querySelectorAll("[data-builder]")) {
+    link.href += `${link.href.includes("#") ? "&" : "#"}lang=${currentLanguage()}`;
+  }
+  const other = Object.keys(LANGUAGES).find((language) => language !== currentLanguage());
+  $("language").textContent = LANGUAGES[other];
+  $("language").lang = other;
+  $("language").addEventListener("click", () => switchLanguage(other, storage));
+}
+
+start();
+
+</script>
+</body>
+</html>

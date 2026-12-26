@@ -1,8 +1,11 @@
-# Neue Klingen: 25 Schwerter für Gothic-Modder
+# Rohstahl: 25 Schwerter für Gothic-Modder
 
-**[English version](README.md)** · **[Download](https://github.com/mtunix/gothic-new-blades/releases/latest)**
+**[English version](README.md)** · **[Startseite und Schwertbauer](https://mtunix.github.io/rohstahl/)** · **[Download](https://github.com/mtunix/rohstahl/releases/latest)**
 
-25 Nahkampfwaffen im Stil der Originalspiele, für **Gothic 1** und **Gothic II: Die Nacht des Raben**. Das ist keine spielbare Mod, sondern ein Paket mit Modellen für eure eigenen Projekte. Der Baukasten, aus dem sie entstanden sind, ist auch dabei.
+Schwerter im Stil der Originalspiele, für **Gothic 1** und **Gothic II: Die Nacht des Raben**:
+
+- **Zum Ansehen und Spielen:** Die [Startseite](https://mtunix.github.io/rohstahl/) zeigt alle 41 Schwerter. Der [Schwertbauer](https://mtunix.github.io/rohstahl/builder/) ändert sie und gibt euch eine Datei für den `Data`-Ordner eures Spiels; ein Händler verkauft die Schwerter dann. Dafür braucht ihr den kostenlosen Mod-Lader [Ninja](https://github.com/szapp/Ninja/releases/latest).
+- **Für eure eigene Mod:** das Paket unten mit den ersten 25 Schwertern und der Baukasten, aus dem sie entstanden sind.
 
 ![Alle 25 Schwerter](pack/Overview.png)
 
@@ -15,19 +18,19 @@
 | Ordner im Download | Inhalt |
 |---|---|
 | `Meshes` | 25 Modelle als `.3DS`, 106 bis 242 Dreiecke |
-| `Textures` | die Klingentextur, 1024 x 1024 |
+| `Textures` | die Klingen (1024 x 1024) und die Hakengriffe (512 x 256) |
 | `Scripts` | fertige Item-Instanzen für beide Spiele, deutsch und englisch |
-| `Compiled` | Modelle und Textur, vom jeweiligen Spiel umgewandelt (`.MRM`, `-C.TEX`) |
+| `Compiled` | Modelle und Texturen, fertig umgewandelt für jedes Spiel (`.MRM`, `-C.TEX`) |
 | `Blender` | alle Schwerter, dazu jede Klinge, jede Parierstange, jeder Griff und jeder Knauf einzeln |
 
-Griffe, Parierstangen und Knäufe benutzen die Originaltextur `ITMELEEREST.TGA`. Sie ist in beiden Spielen vorhanden und liegt deshalb nicht bei.
+Alle anderen Griffe, Parierstangen und Knäufe benutzen die Originaltextur `ITMELEEREST.TGA`. Sie ist in beiden Spielen vorhanden und liegt deshalb nicht bei.
 
 ## So kommen die Schwerter in eure Mod
 
-1. `Meshes/*.3DS` nach `_work/Data/Meshes/` und `Textures/NEWBLADES_BLADES.TGA` nach `_work/Data/Textures/` kopieren.
-2. **Eine** passende Datei aus `Scripts` zu euren Items legen, zum Beispiel `NB_Swords_G2_DE.d`, und in der `Gothic.src` bei den anderen Waffen eintragen.
-3. Scripte neu parsen. Das Spiel wandelt Modelle und Textur um, sobald es sie das erste Mal zeigt.
-4. Zum Testen in der Konsole `insert ItMw_NB_RedLeaf` eingeben.
+1. `Meshes/*.3DS` nach `_work/Data/Meshes/` und `Textures/*.TGA` nach `_work/Data/Textures/` kopieren.
+2. **Eine** passende Datei aus `Scripts` zu euren Items legen, zum Beispiel `Rohstahl_G2_DE.d`, und in der `Gothic.src` bei den anderen Waffen eintragen.
+3. Scripte neu parsen. Das Spiel wandelt Modelle und Texturen um, sobald es sie das erste Mal zeigt.
+4. Zum Testen in der Konsole `insert ItMw_RS_RedLeaf` eingeben.
 
 Wer nichts umwandeln lassen will, nimmt stattdessen die Dateien aus `Compiled`. Einzelheiten und eine Liste aller Schwerter stehen in der README im Download.
 
@@ -35,9 +38,9 @@ Schaden, Stärke, Wert und Reichweite sind nur Vorschläge und nicht im Kampf ge
 
 ## Eigene Schwerter bauen
 
-![Der Schwert-Builder](docs/builder.jpg)
+![Der Schwertbauer](docs/builder.jpg)
 
-**Im Browser:** dieses Repository herunterladen und [`builder/index.html`](builder) öffnen. Kombiniert 29 Klingen, 23 Parierstangen, 4 Griffformen und 20 Knäufe mit 77 Oberflächen und ladet das Schwert mit Texturen und Item-Scripten herunter. Der Builder (englisch) hat eigene Texturen und braucht nichts aus den Spielen.
+**Im Browser:** den [Schwertbauer](https://mtunix.github.io/rohstahl/builder/) öffnen. Er läuft auch offline: dieses Repository herunterladen und `builder/index.html` öffnen. Kombiniert 45 Klingen, 39 Parierstangen, 26 Griffe und 41 Knäufe mit 115 Oberflächen und ladet ein Schwert oder eine ganze Sammlung herunter: fertig zum Spielen oder als Modelle, Texturen und Item-Scripte für eine Mod. Die Seite gibt es auf Deutsch und Englisch. Die Klingen haben dieselbe Textur wie im Paket. Die Griffe haben eigene gemalte Texturen, weil die Originaltextur nicht enthalten ist; wie man sie anzeigt, steht in [builder/README.md](builder/README.md).
 
 ![Alle Teile des Baukastens](docs/parts.jpg)
 
@@ -54,15 +57,16 @@ Neue Teile, neue Schwerter und Korrekturen sind willkommen, als Issue oder Pull 
 | Ordner | Inhalt |
 |---|---|
 | [`pack`](pack) | genau das, was im Download ist |
-| [`builder`](builder) | der Schwert-Builder für den Browser |
-| [`kit`](kit) | der Baukasten, aus dem Paket und Builder entstehen |
-| [`tests`](tests) | Prüfungen für Baukasten und Builder |
+| [`index.html`](index.html), [`homepage`](homepage) | die Startseite mit allen Schwertern |
+| [`builder`](builder) | der Schwertbauer für den Browser |
+| [`kit`](kit) | der Baukasten, aus dem Paket, Schwertbauer und Startseite entstehen |
+| [`tests`](tests) | Prüfungen für alles |
 | [`docs`](docs) | Bilder für diese Seite |
 
 ## Nutzung
 
-- **Code in `kit`, `builder` und `tests`:** [MIT-Lizenz](LICENSE).
-- **Alles in `pack`, die Bilder, die Texturen des Builders und damit gebaute Schwerter:** frei für nichtkommerzielle Gothic-Mods, bitte nennt das Paket in den Credits. Siehe [LICENSE-ASSETS.md](LICENSE-ASSETS.md). Die Klingentextur des Pakets beruht auf Originaltexturen von Gothic, die Rechte daran liegen bei THQ Nordic.
+- **Code in `kit`, `builder`, `homepage` und `tests`:** [MIT-Lizenz](LICENSE).
+- **Alles in `pack`, die Bilder, die Texturen des Schwertbauers und damit gebaute Schwerter:** frei für nichtkommerzielle Gothic-Mods, bitte nennt das Paket in den Credits. Siehe [LICENSE-ASSETS.md](LICENSE-ASSETS.md). Die Klingentextur des Pakets beruht auf Originaltexturen von Gothic, die Rechte daran liegen bei THQ Nordic.
 
 Modelle, Texturen und Scripte sind mit Hilfe von KI (Claude) entstanden: Sie wurden per Script aus Einzelteilen gebaut und von Hand ausgewählt.
 

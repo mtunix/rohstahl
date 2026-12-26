@@ -1,14 +1,16 @@
 # The swords in the pack. To add one, copy a block and change it.
 #
-# name          English name. It also gives the file name: "Red Leaf" becomes ItMw_NB_RedLeaf.
+# name          English name. It also gives the file name: "Red Leaf" becomes ItMw_RS_RedLeaf.
 #               Do not change it after a release, because other mods rely on the file names.
 # german_name   name in the German item scripts
 # tier          scrap, common, fine or master
 # kind          short sword, one-hander, long sword or two-hander
 # blade, guard, grip, pommel
-#               names from kit/newblades/parts, see also docs/parts.jpg
+#               names from kit/rohstahl/parts, see also docs/parts.jpg
 # blade_length  optional: makes the blade longer or shorter (cm)
 # grip_length   one-hand, hand-and-a-half or two-hand
+# guard_surface, pommel_surface
+#               optional: another surface for this part, names from kit/rohstahl/textures.py
 # gothic1, gothic2
 #               suggested stats for each game; "strength" is the strength needed
 
@@ -216,7 +218,7 @@ tier = "common"
 kind = "two-hander"
 blade = "Plain greatblade"
 guard = "Back-curled steel"
-grip = "Studs over leather"
+grip = "Brown leather"
 grip_length = "two-hand"
 pommel = "Long dark knob"
 gothic1 = { damage = 68, strength = 38, value = 1800, range = 150 }
@@ -242,9 +244,9 @@ tier = "common"
 kind = "short sword"
 blade = "Forward-bent blade"
 guard = "Dark collar"
-grip = "Hide over wool"
+grip = "Wound antler"
 grip_length = "one-hand"
-pommel = "Beaked steel"
+pommel = "Antler hook"
 gothic1 = { damage = 19, strength = 9, value = 70, range = 70 }
 gothic2 = { damage = 35, strength = 20, value = 320, range = 50 }
 
@@ -256,7 +258,7 @@ kind = "long sword"
 blade = "Broad round-tipped blade"
 blade_length = 92
 guard = "Iron V"
-grip = "Wool over cord"
+grip = "Ribbed cord"
 grip_length = "hand-and-a-half"
 pommel = "Steel almond"
 gothic1 = { damage = 41, strength = 17, value = 650, range = 120 }
@@ -269,7 +271,7 @@ tier = "fine"
 kind = "one-hander"
 blade = "Knotwork sabre"
 guard = "Knuckle bow"
-grip = "Red lattice over wire"
+grip = "Silver-green wire"
 grip_length = "one-hand"
 pommel = "Beaked steel"
 gothic1 = { damage = 40, strength = 17, value = 450, range = 100 }
@@ -282,7 +284,7 @@ tier = "fine"
 kind = "short sword"
 blade = "Ornamented short blade"
 guard = "Copper plate"
-grip = "Diamonds over studs"
+grip = "Dark wool"
 grip_length = "one-hand"
 pommel = "Copper drum"
 gothic1 = { damage = 26, strength = 11, value = 240, range = 70 }
@@ -295,7 +297,7 @@ tier = "fine"
 kind = "two-hander"
 blade = "Great war knife"
 guard = "Carved copper cross"
-grip = "Red lattice over wire"
+grip = "Red lattice"
 grip_length = "two-hand"
 pommel = "Steel almond"
 gothic1 = { damage = 82, strength = 56, value = 2600, range = 150 }
@@ -308,6 +310,7 @@ tier = "master"
 kind = "one-hander"
 blade = "Blood-dark blade"
 guard = "Iron V"
+guard_surface = "sooty steel"
 grip = "Studded leather"
 grip_length = "one-hand"
 pommel = "Black wheel"
@@ -321,7 +324,7 @@ tier = "master"
 kind = "two-hander"
 blade = "Gothic greatblade"
 guard = "Dark crescent"
-grip = "Diamonds over studs"
+grip = "Dark wool"
 grip_length = "two-hand"
 pommel = "Skull-breaker spike"
 gothic1 = { damage = 94, strength = 70, value = 3700, range = 160 }

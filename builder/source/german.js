@@ -1,0 +1,141 @@
+// The German texts of the builder, by their English ones.
+
+export const GERMAN = {
+  // the page
+  "Rohstahl sword builder": "Rohstahl-Schwertbauer",
+  "Loading": "Wird geladen",
+  "This browser draws without 3D acceleration, so turning a sword can be slow.":
+    "Dieser Browser zeichnet ohne 3D-Beschleunigung, deshalb kann das Drehen langsam sein.",
+  "How to switch it on": "So schaltest du sie ein",
+  "Chrome and Edge: open Settings, System, switch on “Use graphics acceleration when available” and restart the browser.":
+    "Chrome und Edge: Öffne Einstellungen, System, schalte „Grafikbeschleunigung verwenden, falls verfügbar“ ein und starte den Browser neu.",
+  "Firefox: open Settings, General, Performance, tick “Use recommended performance settings” and restart the browser.":
+    "Firefox: Öffne Einstellungen, Allgemein, Leistung, setze den Haken bei „Empfohlene Leistungseinstellungen verwenden“ und starte den Browser neu.",
+  "If that does not help, a newer driver for the graphics card may. The builder works without it, too.":
+    "Hilft das nicht, dann vielleicht ein neuerer Treiber für die Grafikkarte. Der Schwertbauer funktioniert auch ohne.",
+  "Hide": "Ausblenden",
+  "Sword builder for Gothic 1 and Gothic II. Build swords or take finished ones, and download them together.":
+    "Schwertbauer für Gothic 1 und Gothic II. Baue Schwerter oder nimm fertige und lade alles zusammen herunter.",
+  "All swords": "Alle Schwerter",
+  "Your sword": "Dein Schwert",
+  "3D view of your sword": "3D-Ansicht deines Schwerts",
+  "High-res textures": "Hochauflösend",
+  "All textures in more detail. Without it they look like those of the games. Downloads have their own setting.":
+    "Alle Texturen mit mehr Details. Sonst sehen sie aus wie die der Spiele. Downloads haben eine eigene Einstellung.",
+  "The textures could not be loaded: {problem}": "Die Texturen ließen sich nicht laden: {problem}",
+  "Side view": "Seitenansicht",
+  "Hilt": "Griff",
+  "Start from": "Beginnen mit",
+  "Choose a sword": "Schwert auswählen",
+  "Surprise me": "Überrasch mich",
+  "Copy link to this sword": "Link zum Schwert kopieren",
+  "Download this sword": "Dieses Schwert herunterladen",
+  "Download is for": "Download zum",
+  "playing the game": "Spielen",
+  "making mods": "Modden",
+  "Textures in it": "Texturen darin",
+  "like the games": "wie im Spiel",
+  "high-res": "hochauflösend",
+  "Parts": "Teile",
+  "Blade": "Klinge",
+  "Guard": "Parierstange",
+  "Grip": "Heft",
+  "Pommel": "Knauf",
+  "Name and stats": "Name und Werte",
+  "Collection": "Sammlung",
+  "Length": "Länge",
+  "Original length": "Ursprüngliche Länge",
+  "Shape": "Form",
+  "Steel": "Stahl",
+  "Material": "Material",
+  "Wrapping": "Wicklung",
+  "Lower half": "Untere Hälfte",
+  "Ring between the halves": "Ring zwischen den Hälften",
+  "Name in the game": "Name im Spiel",
+  "File and script name:": "Name von Datei und Skript:",
+  "The numbers are suggestions taken from the sword you started from. Adjust them as you like.":
+    "Die Werte sind Vorschläge und stammen von dem Schwert, mit dem du begonnen hast. Ändere sie, wie du magst.",
+  "Your collection": "Deine Sammlung",
+  "Nothing here yet. Add the sword above, or finished ones from the list below.":
+    "Noch nichts hier. Füge das Schwert oben hinzu oder fertige aus der Liste unten.",
+  "Remove all": "Alle entfernen",
+  "Finished swords": "Fertige Schwerter",
+  "Add all to the collection": "Alle zur Sammlung hinzufügen",
+  "All shapes are our own. The materials under “As on the 25 swords” are based on textures of the games, which belong to THQ Nordic; all others are our own. This is a fan project and is not connected to Piranha Bytes or THQ Nordic.":
+    "Alle Formen sind von uns. Die Materialien unter „Wie bei den 25 Schwertern“ beruhen auf Texturen der Spiele, die THQ Nordic gehören; alle anderen sind von uns. Das ist ein Fanprojekt ohne Verbindung zu Piranha Bytes oder THQ Nordic.",
+
+  // filter
+  "Show": "Zeigen",
+  "All": "Alle",
+  "All styles": "Jeder Stil",
+  "One-handed": "Einhänder",
+  "Long and two-handed": "Lange und Zweihänder",
+  "Worn": "Abgenutzt",
+  "Plain": "Schlicht",
+  "Ornate": "Verziert",
+  "Dark": "Finster",
+  "Jharkendar": "Jharkendar",
+  "Horn and marsh": "Horn und Moor",
+  "Nothing fits both choices.": "Nichts passt zu beidem.",
+
+  // choices
+  "One hand": "Einhändig",
+  "Hand and a half": "Anderthalbhändig",
+  "Two hands": "Zweihändig",
+  "Straight": "Gerade",
+  "Bottle": "Flasche",
+  "Waisted": "Tailliert",
+  "Stick": "Stock",
+  "Its own texture": "Eigene Textur",
+  "Made for this shape": "Für diese Form gemacht",
+  "As on the 25 swords": "Wie bei den 25 Schwertern",
+  "From the new swords": "Von den neuen Schwertern",
+  "More materials": "Mehr Materialien",
+  "Grip in one piece": "Heft aus einem Stück",
+  "Two halves with a ring": "Zwei Hälften mit Ring",
+  "No ring": "Kein Ring",
+  "New": "Neu",
+  "New designs": "Neue Entwürfe",
+  "Scrap": "Schrott",
+  "Common": "Gewöhnlich",
+  "Fine": "Edel",
+  "Master": "Meisterwerk",
+  "Damage": "Schaden",
+  "Strength needed": "Benötigte Stärke",
+  "Value": "Wert",
+  "Range": "Reichweite",
+  "New sword": "Neues Schwert",
+  "{length} cm, {count} triangles": "{length} cm, {count} Dreiecke",
+
+  // collection
+  "Add to collection": "Zur Sammlung hinzufügen",
+  "Save changes in collection": "Änderungen in der Sammlung speichern",
+  "{name} is already in the collection.": "{name} ist schon in der Sammlung.",
+  "{name} is in the collection.": "{name} ist in der Sammlung.",
+  "{name} is in the collection as {newName}, because the name was taken.":
+    "{name} ist als {newName} in der Sammlung, weil der Name schon vergeben war.",
+  "Changes saved.": "Änderungen gespeichert.",
+  "Changes saved as {newName}, because the name was taken.":
+    "Änderungen als {newName} gespeichert, weil der Name schon vergeben war.",
+  "Remove all swords from the collection? Swords you built yourself will be gone.":
+    "Alle Schwerter aus der Sammlung entfernen? Selbst gebaute Schwerter sind dann weg.",
+  "Download collection ({count})": "Sammlung herunterladen ({count})",
+  "Collection ({count})": "Sammlung ({count})",
+  "Download all {count}": "Alle {count} herunterladen",
+  "Open and change it": "Öffnen und ändern",
+  "Look at it and use it as a start": "Ansehen und als Vorlage nehmen",
+  "Add": "Hinzufügen",
+  "Remove": "Entfernen",
+
+  // messages
+  "Link copied.": "Link kopiert.",
+  "The browser did not allow copying. The link is in the address bar.":
+    "Der Browser hat das Kopieren nicht erlaubt. Der Link steht in der Adresszeile.",
+  "Packing the files ...": "Die Dateien werden gepackt ...",
+  "{file} is ready. README.txt inside explains how to use it.": "{file} ist fertig. README.txt darin erklärt, wie es weitergeht.",
+  "{file} is ready. To play with it you also need the free mod loader Ninja. README.txt inside explains everything.":
+    "{file} ist fertig. Zum Spielen brauchst du noch den kostenlosen Mod-Lader Ninja. README.txt darin erklärt alles.",
+  "Get Ninja": "Ninja holen",
+  "The download did not work: {problem}": "Das Herunterladen hat nicht geklappt: {problem}",
+  "The builder could not start: {problem}": "Der Schwertbauer konnte nicht starten: {problem}",
+};

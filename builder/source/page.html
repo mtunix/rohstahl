@@ -3,14 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>New Blades sword builder</title>
-<meta name="description" content="Build your own sword for Gothic 1 and Gothic II mods and download it as a model with item scripts.">
+<title>Rohstahl sword builder</title>
+<meta name="description" content="Build your own sword for Gothic 1 and Gothic II and download it, ready to play or as files for your mod.">
+<link rel="icon" type="image/png" href="ICON">
+<!-- The preview that forums and chats show for a link. It needs the full address of the page on the web. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rohstahl sword builder">
+<meta property="og:description" content="Build your own sword for Gothic 1 and Gothic II and download it, ready to play or as files for your mod.">
+<meta property="og:url" content="https://mtunix.github.io/rohstahl/builder/">
+<meta property="og:image" content="https://mtunix.github.io/rohstahl/homepage/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>/* STYLE */</style>
 </head>
-<body>
+<body class="is-loading">
+<div id="loading" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100">
+  <img class="dark" src="LOADING_PICTURE" alt="">
+  <img class="bright" src="LOADING_PICTURE" alt="">
+</div>
+<script>/* LOADING */</script>
 <header>
-  <h1>Sword builder</h1>
-  <p>Build a sword for your Gothic 1 or Gothic II mod and download it, ready to use.</p>
+  <h1>Rohstahl</h1>
+  <p>Sword builder for Gothic 1 and Gothic II. Build swords or take finished ones, and download them together.</p>
+  <nav id="links">
+    <a id="home" href="HOMEPAGE">All swords</a>
+    <button id="language"></button>
+  </nav>
 </header>
 
 <main>
@@ -18,10 +37,24 @@
     <canvas id="picture" role="img" aria-label="3D view of your sword"></canvas>
     <p id="facts"></p>
     <div id="views">
+      <button id="high-res" aria-pressed="false" title="All textures in more detail. Without it they look like those of the games. Downloads have their own setting.">High-res textures</button>
       <button id="side-view">Side view</button>
       <button id="hilt-view">Hilt</button>
     </div>
   </section>
+
+  <div id="acceleration" hidden>
+    <p>This browser draws without 3D acceleration, so turning a sword can be slow.</p>
+    <details>
+      <summary>How to switch it on</summary>
+      <ul>
+        <li>Chrome and Edge: open Settings, System, switch on “Use graphics acceleration when available” and restart the browser.</li>
+        <li>Firefox: open Settings, General, Performance, tick “Use recommended performance settings” and restart the browser.</li>
+        <li>If that does not help, a newer driver for the graphics card may. The builder works without it, too.</li>
+      </ul>
+    </details>
+    <button id="hide-acceleration">Hide</button>
+  </div>
 
   <div id="actions">
     <label>Start from
@@ -29,7 +62,20 @@
     </label>
     <button id="surprise">Surprise me</button>
     <button id="copy-link">Copy link to this sword</button>
-    <button id="download" class="main">Download</button>
+    <button id="add" class="main">Add to collection</button>
+    <button id="download">Download this sword</button>
+    <label>Download is for
+      <select id="purpose">
+        <option value="play">playing the game</option>
+        <option value="mod">making mods</option>
+      </select>
+    </label>
+    <label>Textures in it
+      <select id="download-textures">
+        <option value="classic">like the games</option>
+        <option value="high-res">high-res</option>
+      </select>
+    </label>
     <p id="message" role="status"></p>
   </div>
 
@@ -39,7 +85,13 @@
     <button role="tab" id="tab-grip" aria-controls="grip">Grip</button>
     <button role="tab" id="tab-pommel" aria-controls="pommel">Pommel</button>
     <button role="tab" id="tab-details" aria-controls="details">Name and stats</button>
+    <button role="tab" id="tab-collection" aria-controls="collection">Collection</button>
   </nav>
+
+  <div id="filter" role="group" aria-label="Show">
+    <div class="choices" id="hand-filter"></div>
+    <div class="choices" id="style-filter"></div>
+  </div>
 
   <section role="tabpanel" id="blade" aria-labelledby="tab-blade">
     <div class="setting">
@@ -50,6 +102,7 @@
     </div>
     <h2>Shape</h2>
     <div class="shapes long" id="blade-shapes"></div>
+    <p class="nothing" hidden>Nothing fits both choices.</p>
     <h2>Steel</h2>
     <div class="surfaces" id="blade-surfaces"></div>
   </section>
@@ -57,6 +110,7 @@
   <section role="tabpanel" id="guard" aria-labelledby="tab-guard" hidden>
     <h2>Shape</h2>
     <div class="shapes" id="guard-shapes"></div>
+    <p class="nothing" hidden>Nothing fits both choices.</p>
     <h2>Material</h2>
     <div class="surfaces wide" id="guard-surfaces"></div>
   </section>
@@ -66,8 +120,10 @@
     <div class="choices" id="grip-lengths"></div>
     <h2>Shape</h2>
     <div class="shapes long" id="grip-shapes"></div>
+    <p class="nothing" hidden>Nothing fits both choices.</p>
     <h2>Wrapping</h2>
     <div class="surfaces" id="grip-surfaces"></div>
+    <div id="halves">
     <h2>Lower half</h2>
     <div class="choices" id="grip-halves"></div>
     <div id="lower-half">
@@ -76,11 +132,13 @@
       <div class="choices" id="no-ring"></div>
       <div class="surfaces wide" id="ring-surfaces"></div>
     </div>
+    </div>
   </section>
 
   <section role="tabpanel" id="pommel" aria-labelledby="tab-pommel" hidden>
     <h2>Shape</h2>
     <div class="shapes" id="pommel-shapes"></div>
+    <p class="nothing" hidden>Nothing fits both choices.</p>
     <h2>Material</h2>
     <div class="surfaces wide" id="pommel-surfaces"></div>
   </section>
@@ -95,12 +153,29 @@
       <thead><tr><th></th><th>Damage</th><th>Strength needed</th><th>Value</th><th>Range</th></tr></thead>
       <tbody id="stats"></tbody>
     </table>
-    <p>The numbers are suggestions taken from the sword you started from. Adjust them to your mod.</p>
+    <p>The numbers are suggestions taken from the sword you started from. Adjust them as you like.</p>
+  </section>
+
+  <section role="tabpanel" id="collection" aria-labelledby="tab-collection" hidden>
+    <h2>Your collection</h2>
+    <p id="empty">Nothing here yet. Add the sword above, or finished ones from the list below.</p>
+    <div class="choices" id="collection-actions">
+      <button id="download-collection" class="main"></button>
+      <button id="clear">Remove all</button>
+    </div>
+    <div class="swords" id="collected"></div>
+    <h2>Finished swords</h2>
+    <div class="choices">
+      <button id="download-all"></button>
+      <button id="add-all">Add all to the collection</button>
+    </div>
+    <div class="swords" id="finished"></div>
+    <p class="nothing" hidden>Nothing fits both choices.</p>
   </section>
 </main>
 
 <footer>
-  <p>Shapes and textures are our own and contain nothing from the games. This is a fan project and is not connected to Piranha Bytes or THQ Nordic.</p>
+  <p>All shapes are our own. The materials under “As on the 25 swords” are based on textures of the games, which belong to THQ Nordic; all others are our own. This is a fan project and is not connected to Piranha Bytes or THQ Nordic.</p>
 </footer>
 <script>
 "use strict";

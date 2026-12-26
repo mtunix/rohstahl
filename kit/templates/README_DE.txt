@@ -1,7 +1,7 @@
 NEUE KLINGEN - Schwerter für Modder
 Version {VERSION}, für Gothic 1 und Gothic II: Die Nacht des Raben
 Von: mtunix
-https://github.com/mtunix/gothic-new-blades
+https://github.com/mtunix/rohstahl
 
 25 Nahkampfwaffen im Stil der Originalspiele, von rostigem Schrott bis zu
 Meisterklingen. Das ist keine spielbare Mod, sondern ein Paket mit Modellen
@@ -11,10 +11,11 @@ für eure eigenen Projekte.
 INHALT
 
   Meshes\      25 Modelle als .3DS
-  Textures\    NEWBLADES_BLADES.TGA, die Klingentextur (1024 x 1024)
+  Textures\    ROHSTAHL_BLADES.TGA, die Klingen (1024 x 1024)
+               ROHSTAHL_HILTS.TGA, die Hakengriffe (512 x 256)
   Scripts\     fertige Item-Instanzen für Gothic 1 (G1) und Gothic II (G2),
                mit deutschen (DE) oder englischen (EN) Namen
-  Compiled\    dieselben Modelle und die Textur, von den Spielen umgewandelt
+  Compiled\    dieselben Modelle und Texturen, von den Spielen umgewandelt
                (.MRM und -C.TEX), getrennt nach Gothic 1 und Gothic II
   Blender\     Swords.blend: alle 25 Schwerter, nach Qualität sortiert
                Parts.blend: alle Klingen, Parierstangen, Griffe und Knäufe
@@ -24,13 +25,13 @@ INHALT
 SO KOMMEN DIE SCHWERTER IN EURE MOD
 
   1. Meshes\*.3DS nach _work\Data\Meshes\ kopieren (Unterordner sind erlaubt).
-  2. Textures\NEWBLADES_BLADES.TGA nach _work\Data\Textures\ kopieren.
+  2. Textures\*.TGA nach _work\Data\Textures\ kopieren.
   3. EINE passende Datei aus Scripts\ zu euren Items legen, zum Beispiel
-     NB_Swords_G2_DE.d, und in der Gothic.src eintragen. Sie muss nach den
+     Rohstahl_G2_DE.d, und in der Gothic.src eintragen. Sie muss nach den
      Konstanten und Klassen stehen, am besten bei den anderen Waffen.
-  4. Scripte neu parsen. Das Spiel wandelt Modelle und Textur um, sobald es
+  4. Scripte neu parsen. Das Spiel wandelt Modelle und Texturen um, sobald es
      sie das erste Mal zeigt.
-  5. Zum Testen in der Konsole:  insert ItMw_NB_RedLeaf
+  5. Zum Testen in der Konsole:  insert ItMw_RS_RedLeaf
 
 Wer nichts umwandeln lassen will, nimmt stattdessen die Dateien aus Compiled\:
 .MRM nach _work\Data\Meshes\_compiled\ und .TEX nach
@@ -39,7 +40,7 @@ _work\Data\Textures\_compiled\.
 
 GUT ZU WISSEN
 
-  - Griffe, Parierstangen und Knäufe benutzen die Originaltextur
+  - Alle anderen Griffe, Parierstangen und Knäufe benutzen die Originaltextur
     ITMELEEREST.TGA. Sie ist in beiden Spielen vorhanden und liegt deshalb
     nicht bei. Damit sie auch in Blender zu sehen ist, legt sie in den Ordner
     Textures\ dieses Pakets.

@@ -1,0 +1,106 @@
+# The style of every shape and surface. The builder uses it for its filter and for "Surprise me", which stays within
+# one style. A shape can have several; it needs at least one. Surfaces without a style are never picked by chance.
+# A surface from the games has the styles of our own one with the same name.
+# The pages call "temple" Jharkendar and "wild" Horn and marsh.
+
+[worn]
+blades = [
+    "Slag blade", "Wrecked blade", "Salt-eaten sabre", "Hewing blade", "Mended blade", "Snapped stub",
+    "Sheet-iron slab", "Rusted wave", "Hammered gate bar", "Notched old blade", "Hooked ditch knife", "Clipped knife",
+]
+guards = [
+    "Rusted-off bar", "Rusty knuckle bow", "Leather collar", "Mender's bar", "Bent-back iron bar", "Wooden block",
+    "Bent iron bar", "Rusted cross", "Broken cross", "Short iron bar",
+]
+grips = ["Riveted wood", "Sewn leather", "Sinew-bound wood", "Miner's cord", "Brown strap", "Worn cord", "Sea rope", "Salt-stained leather", "Broad strap", "Dark slanted leather", "straight", "stick"]
+pommels = ["Riveted iron hook", "Sewn leather hook", "Wooden hook", "Worn iron nut", "Rusty iron nut", "Salt-eaten nut", "Salt-eaten cap", "Plain iron ring", "Hammered cap", "Iron nut", "Rusted ring"]
+surfaces = [
+    "original rusted wave", "original rusty inscription", "original worn steel", "original rusty plate",
+    "worn steel", "rusted steel",
+    "brown leather", "hemp rope", "ribbed cord", "dark wood", "pale wood", "ochre hide", "miner's cord",
+    "spotted iron", "rusted copper", "verdigris",
+    "rusted disc",
+]
+
+[plain]
+blades = [
+    "Hewing blade", "Open blade", "Twin-slot blade", "Tall open blade", "Mended blade", "Stepped blade", "Clipped knife",
+    "Hollow leaf", "Falchion", "Sabre", "Broad pale blade", "War blade with lugs", "Plain greatblade",
+    "Broad round-tipped blade", "Great war knife", "Stiff thrusting blade", "Forward-bent blade",
+]
+guards = [
+    "Leather collar", "Long steel bar", "Drooping steel bar", "Great steel bar", "Mender's bar", "Bent iron bar",
+    "Riveted steel cross", "Long parrying cross", "Heavy iron cross", "Short iron bar", "Iron V", "Back-curled steel",
+    "Knuckle bow", "Dark collar", "Dark disc",
+]
+grips = ["Riveted wood", "Brown strap", "Broad strap", "Blue-grey leather", "Dark red leather", "Banded dark leather", "Dark slanted leather", "straight", "bottle", "waisted", "stick"]
+pommels = [
+    "Riveted iron hook",
+    "Plain iron ring", "Steel wheel", "Small steel wheel", "Steel cone", "Iron pear", "Iron cone", "Hammered cap",
+    "Iron nut", "Silver disc", "Fishtail", "Lobed iron", "Steel almond", "Iron ball", "Beaked steel",
+]
+surfaces = [
+    "original plain steel", "original stepped steel", "original worn steel", "original pale steel",
+    "original steel plate", "original grey leaf",
+    "plain steel", "fullered steel", "twin-fullered steel", "worn steel", "folded steel",
+    "brown leather", "black leather", "tan spiral", "studded leather", "red cloth", "blue wrap", "dark wool",
+    "polished steel", "spotted iron", "dark plate", "original sooty steel",
+    "silver disc", "black disc",
+]
+
+[ornate]
+blades = [
+    "Golden spearhead", "Blue ornament blade", "Waisted knotwork", "Rune flame", "Plain greatblade",
+    "Ornamented short blade", "Rune short blade", "Knotwork sabre",
+]
+guards = [
+    "Drooping copper", "Copper S-curve", "Eagle wings", "Golden horns", "Silver claws", "Copper plate",
+    "Carved copper cross", "Beast bar", "Riveted steel cross",
+]
+grips = ["Blue-grey leather", "Dark red leather", "bottle", "waisted"]
+pommels = ["Silver disc", "Violet gem", "Winged cap", "Gold disc", "Gilded knob", "Bronze disc", "Copper drum", "Fishtail"]
+surfaces = [
+    "original blue ornament", "original light ornament", "original grey rune", "original knotwork",
+    "original clean inscription", "knotwork steel", "inscribed steel", "gold-inlaid steel",
+    "red lattice", "black lattice", "golden braid", "gold wire", "silver-green wire", "bronze filigree", "diamond bands",
+    "copper scrollwork", "carved copper", "knotted silver", "engraved wings", "inscribed iron",
+    "silver disc", "gold disc", "bronze disc", "knot disc", "quatrefoil disc", "violet gem", "blue gem",
+]
+
+[dark]
+blades = ["Grave blade", "Slag blade", "Thorned gothic", "Forked horror", "Blood-dark blade", "Gothic greatblade"]
+guards = [
+    "Skeleton hand", "Bent-back iron bar", "Dark disc", "Dark crescent", "Dark horns", "Silver claws", "Beast bar",
+    "Dark collar", "Great steel bar",
+]
+grips = ["Laced leather", "Wound antler", "Dark temple leather II", "Dark temple leather", "Spine", "Banded dark leather", "Dark slanted leather", "Dark red leather", "bottle", "waisted"]
+pommels = ["Laced leather hook", "Grave iron cap", "Worn iron nut", "Iron nut", "Black wheel", "Skull-breaker spike", "Long dark knob", "Horn claw"]
+surfaces = [
+    "original gothic carving", "original blood-stained ornament", "blackened steel", "grave steel",
+    "black leather", "black lattice", "bone plates", "backbone", "dark wool",
+    "black iron", "dark plate", "original sooty steel", "beast chrome", "dark horn",
+    "black disc", "steel star",
+]
+
+[temple]
+blades = ["Scale-backed sabre", "Winding blade", "Obsidian teeth"]
+guards = ["Striking viper", "Stone viper", "Temple sleeve"]
+grips = ["Red temple leather", "Dark temple leather II", "Dark temple leather"]
+pommels = ["Rattle", "Stone tail", "Temple stone"]
+surfaces = [
+    "temple steel", "scale-backed steel", "turquoise inlay", "black glass",
+    "red temple leather", "dark temple leather", "snake skin", "bronze lacing",
+    "temple stone", "temple bronze", "old bronze", "turquoise chips", "glass flakes",
+    "sun disc", "green gem",
+]
+
+[wild]
+blades = ["Marsh sabre", "Miner's blade", "Straight horn", "Short claw blade"]
+guards = ["Marsh tendrils", "Crawler jaws", "Horn socket", "Lurker claws", "Dark horns"]
+grips = ["Wound antler", "Antler with strip", "Sinew-bound wood", "Marsh cord", "Miner's cord", "Worn cord", "Lurker hide", "Spine"]
+pommels = ["Antler hook", "Wooden hook", "Marsh bud", "Crawler tail", "Horn claw", "Bone claw", "Rusty iron nut", "Iron cone"]
+surfaces = [
+    "mossy steel", "broad-grooved steel",
+    "marsh cord", "miner's cord", "lizard scales", "hemp rope", "ochre hide", "grey fur", "backbone",
+    "mossy bronze", "crawler chitin", "old bone", "light horn", "dark horn",
+]

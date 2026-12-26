@@ -2,6 +2,8 @@
 //
 // A .3DS file is made of nested blocks: a number that says what it is, its length, its content.
 
+import { floats, integers, shorts, text } from "./bytes.js";
+
 const MAIN = 0x4d4d;
 const FILE_VERSION = 0x0002;
 const EDITOR = 0x3d3d;
@@ -43,10 +45,10 @@ export function writeModelFile(name, triangles) {
   return new Uint8Array(
     block(
       MAIN,
-      block(FILE_VERSION, integer(3)),
+      block(FILE_VERSION, integers([3])),
       block(
         EDITOR,
-        block(MESH_VERSION, integer(3)),
+        block(MESH_VERSION, integers([3])),
         ...materials,
         block(UNIT_SIZE, floats([1])),
         block(
@@ -93,21 +95,5 @@ function shareCorners(triangles) {
 
 function block(type, ...contents) {
   const content = contents.flat();
-  return [...shorts([type]), ...integer(content.length + 6), ...content];
-}
-
-function text(value) {
-  return [...value].map((letter) => letter.charCodeAt(0)).concat(0);
-}
-
-function shorts(values) {
-  return [...new Uint8Array(new Uint16Array(values).buffer)];
-}
-
-function integer(value) {
-  return [...new Uint8Array(new Uint32Array([value]).buffer)];
-}
-
-function floats(values) {
-  return [...new Uint8Array(new Float32Array(values).buffer)];
+  return [...shorts([type]), ...integers([content.length + 6]), ...content];
 }
