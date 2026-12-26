@@ -1,24 +1,25 @@
 ﻿ROHSTAHL - swords for modders
-Version 1.1, for Gothic 1 and Gothic II: Night of the Raven
+Version 1.2, for Gothic 1 and Gothic II: Night of the Raven
 By: mtunix
 https://github.com/mtunix/rohstahl
 
-41 melee weapons in the style of the original games, from rusty scrap to
+42 melee weapons in the style of the original games, from rusty scrap to
 master blades. This is not a playable mod but a pack of models for your own
 projects.
 
 
 CONTENTS
 
-  Meshes\      41 models as .3DS
+  Meshes\      42 models as .3DS
   Textures\    ROHSTAHL_BLADES.TGA, the blades (1024 x 1024)
                ROHSTAHL_HILTS.TGA, the hooked hilts (512 x 256)
-               16 more, one for each of the newer swords (512 x 256)
+               17 more, one for each of the newer swords, and one for the
+               blade of Gate Iron (512 x 64 to 512 x 256)
   Scripts\     ready-made item instances for Gothic 1 (G1) and Gothic II (G2),
                with German (DE) or English (EN) names
   Compiled\    the same models and textures as converted by the games
                (.MRM and -C.TEX), separate for Gothic 1 and Gothic II
-  Blender\     Swords.blend: all 41 swords, sorted by quality
+  Blender\     Swords.blend: all 42 swords, sorted by quality
                Parts.blend: every blade, guard, grip and pommel of the first
                25 on its own, with names, for building your own swords
 
@@ -54,8 +55,8 @@ GOOD TO KNOW
     location to 0, 0, 0 and they fit together. Red Leaf, Grave Find and
     Lakeside Longsword have lengthened blades found only in Swords.blend.
   - The Blender files were saved with Blender 5.2 and 5.3. The first 25
-    .3DS files were exported with the KrxImpExp add-on, the others written
-    by my own script.
+    .3DS files except Gate Iron were exported with the KrxImpExp add-on, the
+    others written by my own script.
 
 
 THE SWORDS
@@ -64,7 +65,7 @@ Name (EN)           Name (DE)            File                        cm  Triangl
 Sellsword           Mietklinge           ItMw_RS_Sellsword           96        122
 Snapped Blade       Abgebrochene Klinge  ItMw_RS_SnappedBlade        63        164
 Rust Tongue         Rostzunge            ItMw_RS_RustTongue         112        198
-Gate Iron           Toreisen             ItMw_RS_GateIron           132        144
+Gate Iron           Toreisen             ItMw_RS_GateIron           132        142
 Skinner's Blade     Abdeckerklinge       ItMw_RS_SkinnersBlade       73        138
 Digger's Falchion   Buddlerhauer         ItMw_RS_DiggersFalchion     92        142
 Marsh Longsword     Sumpfklinge          ItMw_RS_MarshLongsword     119        130
@@ -94,6 +95,7 @@ Marsh Tendril       Moorranke            ItMw_RS_MarshTendril       101        4
 Crawler's Bite      Crawlerbiss          ItMw_RS_CrawlersBite        93        370
 Cold Slag           Kalte Schlacke       ItMw_RS_ColdSlag            86        262
 Shadow Horn         Schattenhorn         ItMw_RS_ShadowHorn          82        256
+Wolf Fang           Wolfsfang            ItMw_RS_WolfFang           104        228
 Lurker Claw         Lurkerkralle         ItMw_RS_LurkerClaw          69        254
 Wreckage            Strandgut            ItMw_RS_Wreckage           109        334
 Salt Sabre          Salzsäbel            ItMw_RS_SaltSabre           83        240
@@ -101,7 +103,7 @@ Hewer               Hauklinge            ItMw_RS_Hewer               76        1
 Old Vow             Altes Gelübde        ItMw_RS_OldVow             115        226
 Second Vow          Zweites Gelübde      ItMw_RS_SecondVow          104        246
 Heavy Vow           Schweres Gelübde     ItMw_RS_HeavyVow           131        260
-Mended Blade        Geflickte Klinge     ItMw_RS_MendedBlade         87        222
+Mended Blade        Geflickte Klinge     ItMw_RS_MendedBlade         87        214
 
 
 USE

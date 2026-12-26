@@ -65,14 +65,17 @@ test("item scripts are the same as in the pack", () => {
   }
 });
 
+// These have a blade of their own and a hilt made of parts of other new swords.
+const BORROWED_HILT = ["Wolf Fang"];
+
 test("the new swords can be built with their own textures", () => {
   const swords = data.swords.filter((sword) => sword.new);
   assert.ok(swords.length >= 6);
   for (const sword of swords) {
     checkTexture(sword.design);
     const sheets = new Set(buildSword(sword.design, data).map((triangle) => triangle.sheet));
-    assert.equal(sheets.size, 1, `${sword.name} needs only one texture`);
-    assert.ok(data.sheets.includes([...sheets][0]));
+    if (!BORROWED_HILT.includes(sword.name)) assert.equal(sheets.size, 1, `${sword.name} needs only one texture`);
+    for (const sheet of sheets) assert.ok(data.sheets.includes(sheet), `${sheet} of ${sword.name}`);
   }
 });
 
@@ -89,7 +92,7 @@ test("no side of a new part shows only a stretched line of its texture", () => {
   };
   const hooks = data.pommels.filter((pommel) => pommel.own?.sheet === "ROHSTAHL_HILTS");
   const withHooks = hooks.map(({ name }) => ({ name, design: { ...data.swords[0].design, pommel: name, pommelSurface: "own" } }));
-  for (const { name, design } of [...data.swords.filter((sword) => sword.new), ...withHooks]) {
+  for (const { name, design } of [...data.swords.filter((sword) => sword.new || sword.design.steel === "own"), ...withHooks]) {
     for (const [part, build] of Object.entries(parts)) {
       const stretched = build(design).filter(({ points, texture }) => areaOf(points) > 0.05 && areaOf(texture) < 1e-7);
       assert.equal(stretched.length, 0, `${part} of ${name}`);

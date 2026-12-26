@@ -24,15 +24,37 @@ class Triangle:
         return [SURFACES[self.surface].on_sheet(across, along) for across, along in self.on_surface]
 
 
+@dataclass(frozen=True)
+class PaintedTriangle:
+    """Like `Triangle`, but with positions on the whole sheet instead of on a named surface."""
+
+    points: list[Point]
+    sheet: str
+    texture_points: list[TexturePoint]
+
+
 class Mesh:
     def __init__(self):
-        self.triangles: list[Triangle] = []
+        self.triangles: list[Triangle | PaintedTriangle] = []
 
     @property
     def length(self) -> float:
         """Length along the sword in cm."""
         xs = [point[0] for triangle in self.triangles for point in triangle.points]
         return max(xs) - min(xs)
+
+    def add_painted(self, shape: dict, start: float = 0, stretch: Point = (1, 1, 1)):
+        """Adds a finished shape from builder/forged/parts.json, `start` cm further along the sword."""
+        corners, own = shape["corners"], shape["own"]
+        points = [
+            tuple(value * scale for value, scale in zip(corners[i : i + 3], stretch))
+            for i in range(0, len(corners), 5)
+        ]
+        on_sheet = list(zip(own["texture"][::2], own["texture"][1::2]))
+        for i in range(0, len(shape["faces"]), 3):
+            face = shape["faces"][i : i + 3]
+            moved = [(points[n][0] + start, *points[n][1:]) for n in face]
+            self.triangles.append(PaintedTriangle(moved, own["sheet"], [on_sheet[n] for n in face]))
 
     def add_polygon(self, surface: str, points: list[Point], texture: list[TexturePoint], facing: Point):
         """Adds a flat polygon. `facing` is any direction on the side it should be visible from."""

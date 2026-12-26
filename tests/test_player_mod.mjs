@@ -21,9 +21,10 @@ const convertedByTheGames = (sword, game) => {
   const name = `ITMW_NB_${sword.replace(/[^A-Za-z]/g, "")}`.toUpperCase();
   return readFileSync(new URL(`converted_by_the_games/Gothic${game}/${name}.MRM`, import.meta.url));
 };
-// These got another grip or another rim on the pommel after the games had converted them.
+// These got another blade, another grip or another rim on the pommel after the games had converted them.
 const CHANGED = [
   "Eagle's Oath", "Stonecleft", "Poacher's Bend", "Tollman's Sabre", "Lakeside Longsword", "Night Watch", "Black Briar",
+  "Gate Iron",
 ];
 
 /** Reads the triangles back from a .MRM: material number and three corners of position, texture and direction. */
@@ -90,7 +91,7 @@ test("the converted models in the pack are up to date", () => {
 });
 
 test("the converted textures in the pack are up to date", () => {
-  assert.equal(Object.keys(ownTextures).length, 1 + data.swords.filter((sword) => sword.new).length);
+  assert.equal(Object.keys(ownTextures).length, 1 + data.blades.filter((blade) => blade.own).length); // 1 for the hooked hilts
   for (const [sheet, picture] of Object.entries(ownTextures)) {
     const expected = Buffer.from(writeConvertedTexture(picture));
     for (const game of [1, 2]) assert.deepEqual(pack(`Compiled/Gothic${game}/${sheet}-C.TEX`), expected, `run kit/convert_pack.mjs: ${sheet}`);

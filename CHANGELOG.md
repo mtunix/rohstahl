@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2
+
+- **New sword: Wolf Fang,** a black forged blade that holds a long steel point. Its hilt is made of parts of the Vow swords. That makes 42 swords and 46 blades.
+- **New blade for Mended Blade:** three fragments of three different swords, welded together.
+- **New blade for Gate Iron.** It no longer gets thin at the guard, and it has a texture of its own. Copy `ROHSTAHL_GATEIRON.TGA`, too, if you already use the pack.
+
 ## 1.1
 
 - **The pack has all 41 swords.** The 16 newer ones come with a texture each, item scripts, converted files and a place in `Swords.blend`. The files of the first 25 models have not changed.

@@ -1,4 +1,4 @@
-// Rohstahl: 41 swords for Gothic 1
+// Rohstahl: 42 swords for Gothic 1
 
 // Common one-hander: Stepped blade / Riveted steel cross / Brown leather / Bronze disc
 instance ItMw_RS_Sellsword (C_Item)
@@ -686,6 +686,27 @@ instance ItMw_RS_ShadowHorn (C_Item)
 	cond_atr[2]		= ATR_STRENGTH;
 	cond_value[2]		= 18;
 	visual			= "ItMw_RS_ShadowHorn.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Fine long sword: Steel-fanged blade / Drooping steel bar / Banded dark leather / Steel cone
+instance ItMw_RS_WolfFang (C_Item)
+{
+	name			= "Wolf Fang";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 1010;
+	damageTotal		= 50;
+	damagetype		= DAM_EDGE;
+	range			= 110;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 22;
+	visual			= "ItMw_RS_WolfFang.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
 	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];

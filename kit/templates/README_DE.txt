@@ -3,22 +3,23 @@ Version {VERSION}, für Gothic 1 und Gothic II: Die Nacht des Raben
 Von: mtunix
 https://github.com/mtunix/rohstahl
 
-41 Nahkampfwaffen im Stil der Originalspiele, von rostigem Schrott bis zu
+42 Nahkampfwaffen im Stil der Originalspiele, von rostigem Schrott bis zu
 Meisterklingen. Das ist keine spielbare Mod, sondern ein Paket mit Modellen
 für eure eigenen Projekte.
 
 
 INHALT
 
-  Meshes\      41 Modelle als .3DS
+  Meshes\      42 Modelle als .3DS
   Textures\    ROHSTAHL_BLADES.TGA, die Klingen (1024 x 1024)
                ROHSTAHL_HILTS.TGA, die Hakengriffe (512 x 256)
-               16 weitere, je eine für die neueren Schwerter (512 x 256)
+               17 weitere, je eine für die neueren Schwerter, und eine
+               für die Klinge von Toreisen (512 x 64 bis 512 x 256)
   Scripts\     fertige Item-Instanzen für Gothic 1 (G1) und Gothic II (G2),
                mit deutschen (DE) oder englischen (EN) Namen
   Compiled\    dieselben Modelle und Texturen, von den Spielen umgewandelt
                (.MRM und -C.TEX), getrennt nach Gothic 1 und Gothic II
-  Blender\     Swords.blend: alle 41 Schwerter, nach Qualität sortiert
+  Blender\     Swords.blend: alle 42 Schwerter, nach Qualität sortiert
                Parts.blend: alle Klingen, Parierstangen, Griffe und Knäufe
                der ersten 25 einzeln und beschriftet, zum Selberbauen
 
@@ -55,8 +56,8 @@ GUT ZU WISSEN
     Position auf 0, 0, 0, passen sie zusammen. Rotlaub, Grabfund und
     Uferklinge haben verlängerte Klingen, die es nur in Swords.blend gibt.
   - Die Blender-Dateien wurden mit Blender 5.2 und 5.3 gespeichert. Die
-    ersten 25 .3DS wurden mit dem Add-on KrxImpExp exportiert, die anderen
-    schreibt mein eigenes Script.
+    ersten 25 .3DS außer Toreisen wurden mit dem Add-on KrxImpExp exportiert,
+    die anderen schreibt mein eigenes Script.
 
 
 DIE SCHWERTER

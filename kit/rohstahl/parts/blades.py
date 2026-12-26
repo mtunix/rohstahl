@@ -3,6 +3,7 @@
 import math
 
 from ..shapes.blade import Blade, Station, Thorn
+from ..shapes.painted_blade import PaintedBlade
 
 
 def symmetric(distance, half_width, half_thickness, texture=0.5, offset=0):
@@ -42,7 +43,6 @@ def whole_strip(length, start=0.98, end=0.02):
 
 
 WHOLE_STRIP = (0, 0.45, 1)  # back, ridge and edge of a single-edged blade, using the full width
-HAMMERED = (0.02, 0.55, 0.02)  # the same dark border on both edges
 
 BLADES = {
     "Stepped blade": Blade(
@@ -219,22 +219,7 @@ BLADES = {
             Thorn(59, 65, -2.35, 70, -3.8),
         ],
     ),
-    "Hammered gate bar": Blade(
-        surface="rusty plate",
-        texture_along=whole_strip(104),
-        stations=[
-            Station(0, (-2.2, 0, 2.2), 0.9, HAMMERED),
-            Station(7, (-3.9, 0, 3.6), 0.85, HAMMERED),
-            Station(30, (-3.9, 0, 4), 0.8, HAMMERED),
-            Station(33, (-2.9, 0, 4), 0.8, HAMMERED),
-            Station(37, (-4, 0, 3.9), 0.8, HAMMERED),
-            Station(62, (-4.1, 0, 3.7), 0.75, HAMMERED),
-            Station(65, (-4.1, 0, 2.6), 0.75, HAMMERED),
-            Station(69, (-3.9, 0, 3.9), 0.7, HAMMERED),
-            Station(90, (-3.7, 0, 3.4), 0.6, HAMMERED),
-            Station((96, 104, 99), (-2.3, 0, 1.9), 0.45, HAMMERED),
-        ],
-    ),
+    "Hammered gate bar": PaintedBlade("Hammered gate bar"),
     "War blade with lugs": Blade(
         surface="worn steel",
         texture_along=whole_strip(113),

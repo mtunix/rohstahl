@@ -10,6 +10,7 @@ export const GERMAN_NAMES = {
   "Miner's blade": "Buddlerklinge",
   "Slag blade": "Schlackeklinge",
   "Straight horn": "Gerades Horn",
+  "Steel-fanged blade": "Klinge mit Stahlzahn",
   "Short claw blade": "Kurze Krallenklinge",
   "Wrecked blade": "Strandgutklinge",
   "Salt-eaten sabre": "Salzzerfressener Säbel",

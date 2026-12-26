@@ -5,7 +5,7 @@ Run it with Blender. The add-on KrxImpExp must be switched on, it writes the .3D
     blender --background --python kit/build_pack.py
 
 Without the add-on, `-- --keep-models` at the end leaves the .3DS files as they are and builds the rest.
-The .3DS files of the newer swords come from convert_pack.mjs.
+The .3DS files of the newer swords and of those with a painted blade come from convert_pack.mjs.
 """
 
 import sys
@@ -16,7 +16,7 @@ sys.dont_write_bytecode = True
 
 from rohstahl import blender_scene as scene
 from rohstahl import paths
-from rohstahl.forged_swords import load_all_swords, load_forged_swords
+from rohstahl.forged_swords import load_all_swords, written_by_the_converter
 from rohstahl.item_scripts import GAMES, script_name, write_script
 from rohstahl.mesh import Mesh
 from rohstahl.parts import BLADES, GRIPS, GUARDS, POMMELS
@@ -45,7 +45,7 @@ def write_item_scripts(swords: list[Sword]):
 def build_swords_file(swords: list[Sword], keep_models: bool):
     """Swords.blend: all swords, with one column for each tier. Also exports the models."""
     paths.MESHES.mkdir(parents=True, exist_ok=True)
-    not_from_here = {sword.item_name for sword in load_forged_swords()}
+    not_from_here = {sword.item_name for sword in swords if written_by_the_converter(sword)}
     if not keep_models:
         for old_file in paths.MESHES.glob("*.3DS"):
             if old_file.stem not in not_from_here:

@@ -1,15 +1,15 @@
-# Rohstahl: 41 Schwerter für Gothic-Modder
+# Rohstahl: 42 Schwerter für Gothic-Modder
 
 **[English version](README.md)** · **[Startseite und Schwertbauer](https://mtunix.github.io/rohstahl/)** · **[Download](https://github.com/mtunix/rohstahl/releases/latest)**
 
 Schwerter im Stil der Originalspiele, für **Gothic 1** und **Gothic II: Die Nacht des Raben**:
 
-- **Zum Ansehen und Spielen:** Die [Startseite](https://mtunix.github.io/rohstahl/) zeigt alle 41 Schwerter. Der [Schwertbauer](https://mtunix.github.io/rohstahl/builder/) ändert sie und gibt euch eine Datei für den `Data`-Ordner eures Spiels; ein Händler verkauft die Schwerter dann. Dafür braucht ihr den kostenlosen Mod-Lader [Ninja](https://github.com/szapp/Ninja/releases/latest).
-- **Für eure eigene Mod:** das Paket unten mit allen 41 Schwertern und der Baukasten, aus dem sie entstanden sind.
+- **Zum Ansehen und Spielen:** Die [Startseite](https://mtunix.github.io/rohstahl/) zeigt alle 42 Schwerter. Der [Schwertbauer](https://mtunix.github.io/rohstahl/builder/) ändert sie und gibt euch eine Datei für den `Data`-Ordner eures Spiels; ein Händler verkauft die Schwerter dann. Dafür braucht ihr den kostenlosen Mod-Lader [Ninja](https://github.com/szapp/Ninja/releases/latest).
+- **Für eure eigene Mod:** das Paket unten mit allen 42 Schwertern und der Baukasten, aus dem sie entstanden sind.
 
 ![Die ersten 25 Schwerter](pack/Overview.png)
 
-![Die 16 neueren Schwerter](pack/Overview_New.png)
+![Die 17 neueren Schwerter](pack/Overview_New.png)
 
 | Gothic 1 | Gothic II |
 |---|---|
@@ -19,8 +19,8 @@ Schwerter im Stil der Originalspiele, für **Gothic 1** und **Gothic II: Die Nac
 
 | Ordner im Download | Inhalt |
 |---|---|
-| `Meshes` | 41 Modelle als `.3DS`: 25 mit 106 bis 242 Dreiecken, 16 feinere mit 196 bis 482 |
-| `Textures` | die Klingen (1024 x 1024), die Hakengriffe und je eine Textur für die 16 neueren Schwerter (512 x 256) |
+| `Meshes` | 42 Modelle als `.3DS`: 25 mit 106 bis 242 Dreiecken, 17 feinere mit 196 bis 482 |
+| `Textures` | die Klingen (1024 x 1024), die Hakengriffe, je eine Textur für die 17 neueren Schwerter und eine für die Klinge von Toreisen (512 x 64 bis 512 x 256) |
 | `Scripts` | fertige Item-Instanzen für beide Spiele, deutsch und englisch |
 | `Compiled` | Modelle und Texturen, fertig umgewandelt für jedes Spiel (`.MRM`, `-C.TEX`) |
 | `Blender` | alle Schwerter, dazu jede Klinge, jede Parierstange, jeder Griff und jeder Knauf der ersten 25 einzeln |
@@ -42,7 +42,7 @@ Schaden, Stärke und Wert richten sich nach den Originalwaffen des jeweiligen Sp
 
 ![Der Schwertbauer](docs/builder.jpg)
 
-**Im Browser:** den [Schwertbauer](https://mtunix.github.io/rohstahl/builder/) öffnen. Er läuft auch offline: dieses Repository herunterladen und `builder/index.html` öffnen. Kombiniert 45 Klingen, 39 Parierstangen, 26 Griffe und 41 Knäufe mit 115 Oberflächen und ladet ein Schwert oder eine ganze Sammlung herunter: fertig zum Spielen oder als Modelle, Texturen und Item-Scripte für eine Mod. Die Seite gibt es auf Deutsch und Englisch. Die Klingen haben dieselbe Textur wie im Paket. Die Griffe haben eigene gemalte Texturen, weil die Originaltextur nicht enthalten ist; wie man sie anzeigt, steht in [builder/README.md](builder/README.md).
+**Im Browser:** den [Schwertbauer](https://mtunix.github.io/rohstahl/builder/) öffnen. Er läuft auch offline: dieses Repository herunterladen und `builder/index.html` öffnen. Kombiniert 46 Klingen, 39 Parierstangen, 26 Griffe und 41 Knäufe mit 115 Oberflächen und ladet ein Schwert oder eine ganze Sammlung herunter: fertig zum Spielen oder als Modelle, Texturen und Item-Scripte für eine Mod. Die Seite gibt es auf Deutsch und Englisch. Die Klingen haben dieselbe Textur wie im Paket. Die Griffe haben eigene gemalte Texturen, weil die Originaltextur nicht enthalten ist; wie man sie anzeigt, steht in [builder/README.md](builder/README.md).
 
 ![Alle Teile des Baukastens](docs/parts.jpg)
 

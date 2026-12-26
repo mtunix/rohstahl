@@ -15,14 +15,14 @@ This folder builds the swords in [`pack`](../pack). Swords are put together from
 | `rohstahl/pictures.py` | Reads and writes `.TGA`, `.PNG` and `.WebP` for the pack and the builder |
 | `rohstahl/builder_data.py` | Collects parts, surfaces and swords for the builder |
 | `rohstahl/swords.py` | Reads `swords.toml` |
-| `rohstahl/forged_swords.py` | Reads the 16 newer swords from `builder/forged/parts.json`. They are finished shapes with a texture each. |
+| `rohstahl/forged_swords.py` | Reads the 17 newer swords from `builder/forged/parts.json`. They are finished shapes with a texture each. Wolf Fang has a hilt made of parts of the others. |
 | `rohstahl/mesh.py` | A simple triangle mesh |
 | `rohstahl/item_scripts.py` | Writes the item scripts for the games |
 | `rohstahl/blender_scene.py` | Everything that talks to Blender |
 | `templates/` | The README files of the download |
 | `build_pack.py` | Builds models, item scripts and Blender files |
-| `build_pack_textures.py` | Writes the textures of the hooked hilts and the newer swords into the pack |
-| `convert_pack.mjs` | Writes the models of the newer swords and converts everything for both games, so that the games do not have to do it (`pack/Compiled`). Run it after `build_pack.py` and `build_builder.py` |
+| `build_pack_textures.py` | Writes the textures of the hooked hilts, the newer swords and the painted blades into the pack |
+| `convert_pack.mjs` | Writes the models of the newer swords and of Gate Iron, whose blade is painted, too. Then it converts everything for both games, so that the games do not have to do it (`pack/Compiled`). Run it after `build_pack.py` and `build_builder.py` |
 | `read_model.mjs` | Reads a `.3DS` file, for `convert_pack.mjs` and the tests |
 | `build_release.py` | Checks the pack and zips it |
 | `build_blade_texture.py` | Draws the blade texture of the pack. Only needed to change the texture itself. |

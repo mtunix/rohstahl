@@ -39,7 +39,7 @@ Do not edit `index.html` by hand. It is put together from these files:
 | `textures/upscaled` | The blade texture of the pack with twice the resolution, sharp strokes and rough steel, for the high-res mode |
 | `forged/parts.json` | The new swords that have a texture painted just for them, already as finished shapes |
 
-The first 25 swords of the pack and their parts come straight from the [kit](../kit), so a new part or sword appears in the builder by itself. Most of the newer parts come from `forged/parts.json` and are not in the kit or the pack. Only the hilts with a hook are.
+The first 25 swords of the pack and their parts come straight from the [kit](../kit), so a new part or sword appears in the builder by itself. Most of the newer parts come from `forged/parts.json` and are not in the kit or the pack. Only the hilts with a hook and the blade of Gate Iron are.
 
 ## Changing something
 

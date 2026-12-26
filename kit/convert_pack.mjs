@@ -4,11 +4,12 @@
 //
 // It uses the same code as the sword builder. The tests compare it with files that the games converted themselves.
 
+import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { writeConvertedModel } from "../builder/source/converted_model.js";
 import { averageColour, writeConvertedTexture } from "../builder/source/converted_texture.js";
 import { toGameDirection, writeModelFile } from "../builder/source/model_file.js";
-import { buildSword } from "../builder/source/sword.js";
 import { readModel } from "./read_model.mjs";
 import { readTexture } from "./read_texture.mjs";
 
@@ -47,18 +48,16 @@ export function convert(modelFile, game) {
 /** The same name as in the item scripts of the kit, for example ItMw_RS_VipersBite. */
 export const itemNameInPack = (name) => "ItMw_RS_" + name.replace(/[^A-Za-z]/g, "");
 
-/** The newer swords are finished shapes, so their models do not need Blender. */
-function writeNewerModels() {
-  const page = readFileSync(new URL("../builder/index.html", import.meta.url), "utf-8");
-  const data = JSON.parse(page.match(/^const DATA = (.*);$/m)[1]);
-  for (const { name, design } of data.swords.filter((sword) => sword.new)) {
-    const itemName = itemNameInPack(name);
-    writeFileSync(new URL(`${itemName}.3DS`, MESHES), writeModelFile(itemName, buildSword(design, data)));
+/** The newer swords and the painted blades are finished shapes, so these models do not need Blender. */
+function writeFinishedModels() {
+  const printed = execFileSync("python3", [fileURLToPath(new URL("print_models.py", import.meta.url))], { maxBuffer: 1e9 });
+  for (const [itemName, triangles] of Object.entries(JSON.parse(printed))) {
+    writeFileSync(new URL(`${itemName}.3DS`, MESHES), writeModelFile(itemName, triangles));
   }
 }
 
 function convertPack() {
-  writeNewerModels();
+  writeFinishedModels();
   const names = readdirSync(MESHES).filter((name) => name.endsWith(".3DS"));
   for (const game of [1, 2]) {
     const folder = new URL(`../pack/Compiled/Gothic${game}/`, import.meta.url);

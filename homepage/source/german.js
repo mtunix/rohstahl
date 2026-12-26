@@ -29,8 +29,8 @@ const HOMEPAGE_GERMAN = {
     "Kaufe sie bei Fisk im Alten Lager (Gothic 1) oder bei Hakon in Khorinis (Gothic II). Das geht auch mit deinen Spielständen.",
   "Choose swords to download": "Schwerter zum Herunterladen auswählen",
   "For your own mod": "Für deine eigene Mod",
-  "The builder also gives you models, textures and item scripts for both games. All 41 swords also come as a pack with Blender files.":
-    "Der Schwertbauer gibt dir auch Modelle, Texturen und Item-Skripte für beide Spiele. Alle 41 Schwerter gibt es außerdem als Paket mit Blender-Dateien.",
+  "The builder also gives you models, textures and item scripts for both games. All 42 swords also come as a pack with Blender files.":
+    "Der Schwertbauer gibt dir auch Modelle, Texturen und Item-Skripte für beide Spiele. Alle 42 Schwerter gibt es außerdem als Paket mit Blender-Dateien.",
   "Pack and building kit on GitHub": "Paket und Baukasten auf GitHub",
   "Black Briar in Gothic 1": "Dornenranke in Gothic 1",
   "Black Briar in Gothic II": "Dornenranke in Gothic II",
@@ -44,8 +44,8 @@ const HOMEPAGE_GERMAN = {
   "{names}: painted from scratch, one sheet for each sword. Nothing in them comes from the games.":
     "{names}: von Grund auf neu gemalt, ein Bild für jedes Schwert. Nichts darin stammt aus den Spielen.",
   "Blade textures of the other 25 swords": "Klingentexturen der anderen 25 Schwerter",
-  "Based on a texture of the games and reworked: sharper, with new scratches, pits and wear. The ornaments and the basic look are from the original.":
-    "Beruhen auf einer Textur der Spiele und sind überarbeitet: schärfer, mit neuen Kratzern, Scharten und Abnutzung. Die Ornamente und der Grundcharakter stammen vom Original.",
+  "Based on a texture of the games and reworked: sharper, with new scratches, pits and wear. The ornaments and the basic look are from the original. Only the blade of Gate Iron is painted by me from scratch.":
+    "Beruhen auf einer Textur der Spiele und sind überarbeitet: schärfer, mit neuen Kratzern, Scharten und Abnutzung. Die Ornamente und der Grundcharakter stammen vom Original. Nur die Klinge von Toreisen ist von mir und von Grund auf neu gemalt.",
   "Textures of the hilts": "Texturen der Griffe",
   "The guards, grips and pommels of the other 25 swords are painted for this page and the builder. The pack for modders uses a texture that both games already have.":
     "Die Parierstangen, Hefte und Knäufe der anderen 25 Schwerter sind für diese Seite und den Schwertbauer gemalt. Das Paket für Modder nutzt eine Textur, die beide Spiele schon haben.",

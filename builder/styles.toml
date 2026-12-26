@@ -24,7 +24,7 @@ surfaces = [
 
 [plain]
 blades = [
-    "Hewing blade", "Open blade", "Twin-slot blade", "Tall open blade", "Mended blade", "Stepped blade", "Clipped knife",
+    "Hewing blade", "Open blade", "Twin-slot blade", "Tall open blade", "Steel-fanged blade", "Mended blade", "Stepped blade", "Clipped knife",
     "Hollow leaf", "Falchion", "Sabre", "Broad pale blade", "War blade with lugs", "Plain greatblade",
     "Broad round-tipped blade", "Great war knife", "Stiff thrusting blade", "Forward-bent blade",
 ]
@@ -68,7 +68,7 @@ surfaces = [
 ]
 
 [dark]
-blades = ["Grave blade", "Slag blade", "Thorned gothic", "Forked horror", "Blood-dark blade", "Gothic greatblade"]
+blades = ["Grave blade", "Slag blade", "Steel-fanged blade", "Thorned gothic", "Forked horror", "Blood-dark blade", "Gothic greatblade"]
 guards = [
     "Skeleton hand", "Bent-back iron bar", "Dark disc", "Dark crescent", "Dark horns", "Silver claws", "Beast bar",
     "Dark collar", "Great steel bar",

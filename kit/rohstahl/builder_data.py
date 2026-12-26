@@ -10,6 +10,7 @@ from .parts import BLADES, GRIPS, GUARDS, POMMELS
 from .shapes.grip import GRIP_LENGTHS, PROFILES, Grip
 from .shapes.guard import KnuckleBowGuard
 from .shapes.hooked_hilt import HookedGrip, HookedPommel
+from .shapes.painted_blade import PaintedBlade
 from .swords import load_swords
 from .textures import BLADES_SHEET, FITTINGS_FROM_BLADES, FITTINGS_SHEET, HILTS_SHEET, SURFACES
 from .textures import SHEET_SIZE as SETTLED_SHEET_SIZE
@@ -86,6 +87,7 @@ def _kit_parts(settled_sheets: list[str]) -> dict:
         "blades": [
             {"name": name, "length": blade.length, "surface": look(blade.surface), "mesh": _mesh_of(blade)}
             for name, blade in BLADES.items()
+            if not isinstance(blade, PaintedBlade)  # these come with the forged parts
         ],
         "guards": [_guard(name, guard, look) for name, guard in GUARDS.items()],
         "grips": {
@@ -254,7 +256,7 @@ def _sword(sword, look) -> dict:
         "design": {
             "blade": sword.blade,
             "bladeLength": sword.blade_length or blade.length,
-            "steel": look(blade.surface),
+            "steel": OWN if isinstance(blade, PaintedBlade) else look(blade.surface),
             "guard": sword.guard,
             "guardSurface": look(sword.guard_part.surface),
             **_grip_design(sword, grip, look),

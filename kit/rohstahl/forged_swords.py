@@ -8,18 +8,11 @@ import json
 from dataclasses import dataclass
 
 from . import paths
-from .mesh import Mesh, Point, TexturePoint
+from .mesh import Mesh
+from .parts import BLADES
 from .shapes.grip import GRIP_LENGTHS
+from .shapes.painted_blade import PaintedBlade
 from .swords import KINDS, TIERS, Stats, Sword, item_name, load_swords
-
-
-@dataclass(frozen=True)
-class PaintedTriangle:
-    """Like `Triangle`, but with positions on the whole sheet instead of on a named surface."""
-
-    points: list[Point]
-    sheet: str
-    texture_points: list[TexturePoint]
 
 
 @dataclass(frozen=True)
@@ -51,19 +44,14 @@ class ForgedSword:
         return tuple(self.design[part] for part in ("blade", "guard", "gripShape", "pommel"))
 
     @property
-    def sheet(self) -> str:
-        """All parts of a sword share one texture."""
-        return self.shapes[0][0]["own"]["sheet"]
+    def sheets(self) -> set[str]:
+        """The textures of its parts. Most swords have one of their own for all parts."""
+        return {shape["own"]["sheet"] for shape, _ in self.shapes}
 
     def build(self) -> Mesh:
         mesh = Mesh()
         for shape, start in self.shapes:
-            corners, texture = shape["corners"], shape["own"]["texture"]
-            for i in range(0, len(shape["faces"]), 3):
-                face = shape["faces"][i : i + 3]
-                points = [(corners[n * 5] + start, corners[n * 5 + 1], corners[n * 5 + 2]) for n in face]
-                on_sheet = [(texture[n * 2], texture[n * 2 + 1]) for n in face]
-                mesh.triangles.append(PaintedTriangle(points, shape["own"]["sheet"], on_sheet))
+            mesh.add_painted(shape, start)
         return mesh
 
 
@@ -99,3 +87,8 @@ def load_forged_swords() -> list[ForgedSword]:
 def load_all_swords() -> list[Sword | ForgedSword]:
     """Everything that is in the pack: the swords from swords.toml first, then the newer ones."""
     return [*load_swords(), *load_forged_swords()]
+
+
+def written_by_the_converter(sword: Sword | ForgedSword) -> bool:
+    """Whether convert_pack.mjs writes the .3DS file of a sword, and not Blender."""
+    return isinstance(sword, ForgedSword) or isinstance(BLADES[sword.blade], PaintedBlade)
