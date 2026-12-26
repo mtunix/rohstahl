@@ -5,8 +5,7 @@
     python3 kit/build_classic_textures.py
 
 reads the high-res sheets in builder/textures and writes smaller ones with the same names to
-builder/textures/classic. Run it whenever a high-res sheet has changed. The one with the hooked hilts also
-goes into the pack, as .TGA.
+builder/textures/classic. Run it whenever a high-res sheet has changed, and build_pack_textures.py after it.
 """
 
 import json
@@ -20,8 +19,7 @@ sys.dont_write_bytecode = True
 from rohstahl import paths
 from rohstahl.own_textures import GROUPS
 from rohstahl.painting.classic import make_classic
-from rohstahl.pictures import save_tga, save_webp
-from rohstahl.textures import HILTS_SHEET
+from rohstahl.pictures import save_webp
 
 
 def main():
@@ -35,8 +33,6 @@ def main():
         target = paths.BUILDER_CLASSIC_TEXTURES / file.name
         pixels = (classic * 255 + 0.5).astype(np.uint8)
         save_webp(pixels, target)
-        if file.stem == HILTS_SHEET:
-            save_tga(pixels, paths.TEXTURES / f"{HILTS_SHEET}.TGA")
         print(f"Done: {target} ({target.stat().st_size // 1024} KB)")
 
 

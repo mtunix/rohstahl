@@ -24,8 +24,8 @@ guard = "Riveted steel cross"
 grip = "Brown leather"
 grip_length = "one-hand"
 pommel = "Bronze disc"
-gothic1 = { damage = 37, strength = 15, value = 260, range = 110 }
-gothic2 = { damage = 45, strength = 35, value = 400, range = 80 }
+gothic1 = { damage = 37, strength = 16, value = 555, range = 110 }
+gothic2 = { damage = 55, strength = 55, value = 550, range = 80 }
 
 [[sword]]
 name = "Snapped Blade"
@@ -37,8 +37,8 @@ guard = "Bent iron bar"
 grip = "Red rag"
 grip_length = "one-hand"
 pommel = "Rusted ring"
-gothic1 = { damage = 9, strength = 5, value = 10, range = 70 }
-gothic2 = { damage = 10, strength = 5, value = 5, range = 40 }
+gothic1 = { damage = 9, strength = 5, value = 8, range = 70 }
+gothic2 = { damage = 10, strength = 10, value = 5, range = 40 }
 
 [[sword]]
 name = "Rust Tongue"
@@ -50,8 +50,8 @@ guard = "Rusted cross"
 grip = "Ribbed cord"
 grip_length = "hand-and-a-half"
 pommel = "Iron nut"
-gothic1 = { damage = 30, strength = 14, value = 90, range = 120 }
-gothic2 = { damage = 35, strength = 35, value = 30, range = 90 }
+gothic1 = { damage = 30, strength = 24, value = 140, range = 120 }
+gothic2 = { damage = 35, strength = 35, value = 35, range = 90 }
 
 [[sword]]
 name = "Gate Iron"
@@ -76,8 +76,8 @@ guard = "Dark disc"
 grip = "Studded leather"
 grip_length = "one-hand"
 pommel = "Bronze disc"
-gothic1 = { damage = 17, strength = 8, value = 60, range = 70 }
-gothic2 = { damage = 30, strength = 15, value = 300, range = 50 }
+gothic1 = { damage = 17, strength = 9, value = 105, range = 70 }
+gothic2 = { damage = 30, strength = 15, value = 375, range = 50 }
 
 [[sword]]
 name = "Digger's Falchion"
@@ -89,8 +89,8 @@ guard = "Drooping copper"
 grip = "Dark wool"
 grip_length = "one-hand"
 pommel = "Fishtail"
-gothic1 = { damage = 28, strength = 12, value = 100, range = 100 }
-gothic2 = { damage = 45, strength = 40, value = 350, range = 70 }
+gothic1 = { damage = 28, strength = 12, value = 92, range = 100 }
+gothic2 = { damage = 45, strength = 45, value = 450, range = 70 }
 
 [[sword]]
 name = "Marsh Longsword"
@@ -102,8 +102,8 @@ guard = "Riveted steel cross"
 grip = "Ochre hide"
 grip_length = "hand-and-a-half"
 pommel = "Silver disc"
-gothic1 = { damage = 43, strength = 18, value = 700, range = 120 }
-gothic2 = { damage = 65, strength = 65, value = 600, range = 90 }
+gothic1 = { damage = 43, strength = 18, value = 740, range = 120 }
+gothic2 = { damage = 70, strength = 70, value = 700, range = 90 }
 
 [[sword]]
 name = "Leafblade"
@@ -115,8 +115,8 @@ guard = "Copper S-curve"
 grip = "Bronze filigree"
 grip_length = "one-hand"
 pommel = "Bronze disc"
-gothic1 = { damage = 24, strength = 10, value = 220, range = 70 }
-gothic2 = { damage = 55, strength = 28, value = 800, range = 50 }
+gothic1 = { damage = 24, strength = 11, value = 240, range = 70 }
+gothic2 = { damage = 45, strength = 22, value = 550, range = 50 }
 
 [[sword]]
 name = "Baron's Sabre"
@@ -128,8 +128,8 @@ guard = "Beast bar"
 grip = "Golden braid"
 grip_length = "one-hand"
 pommel = "Gilded knob"
-gothic1 = { damage = 38, strength = 16, value = 420, range = 100 }
-gothic2 = { damage = 75, strength = 65, value = 900, range = 75 }
+gothic1 = { damage = 38, strength = 16, value = 585, range = 100 }
+gothic2 = { damage = 75, strength = 65, value = 850, range = 75 }
 
 [[sword]]
 name = "Eagle's Oath"
@@ -141,8 +141,8 @@ guard = "Eagle wings"
 grip = "Diamond bands"
 grip_length = "hand-and-a-half"
 pommel = "Winged cap"
-gothic1 = { damage = 52, strength = 23, value = 1100, range = 120 }
-gothic2 = { damage = 95, strength = 85, value = 1200, range = 95 }
+gothic1 = { damage = 52, strength = 24, value = 1100, range = 120 }
+gothic2 = { damage = 100, strength = 90, value = 1200, range = 95 }
 
 [[sword]]
 name = "Rune Flame"
@@ -154,8 +154,8 @@ guard = "Long parrying cross"
 grip = "Blue-wrapped wood"
 grip_length = "two-hand"
 pommel = "Silver disc"
-gothic1 = { damage = 78, strength = 52, value = 2400, range = 150 }
-gothic2 = { damage = 110, strength = 105, value = 1400, range = 120 }
+gothic1 = { damage = 74, strength = 48, value = 2200, range = 150 }
+gothic2 = { damage = 100, strength = 90, value = 1200, range = 120 }
 
 [[sword]]
 name = "Blackthorn"
@@ -167,8 +167,8 @@ guard = "Dark crescent"
 grip = "Red lattice"
 grip_length = "hand-and-a-half"
 pommel = "Skull-breaker spike"
-gothic1 = { damage = 72, strength = 34, value = 2200, range = 130 }
-gothic2 = { damage = 130, strength = 115, value = 2200, range = 100 }
+gothic1 = { damage = 66, strength = 35, value = 1760, range = 130 }
+gothic2 = { damage = 140, strength = 120, value = 2800, range = 100 }
 
 [[sword]]
 name = "Red Leaf"
@@ -181,8 +181,8 @@ guard = "Heavy iron cross"
 grip = "Red lattice"
 grip_length = "two-hand"
 pommel = "Silver disc"
-gothic1 = { damage = 80, strength = 54, value = 2500, range = 150 }
-gothic2 = { damage = 115, strength = 110, value = 1450, range = 115 }
+gothic1 = { damage = 78, strength = 53, value = 2420, range = 150 }
+gothic2 = { damage = 110, strength = 100, value = 1250, range = 115 }
 
 [[sword]]
 name = "Notched Veteran"
@@ -194,8 +194,8 @@ guard = "Broken cross"
 grip = "Wool over cord"
 grip_length = "one-hand"
 pommel = "Iron ball"
-gothic1 = { damage = 18, strength = 10, value = 30, range = 100 }
-gothic2 = { damage = 28, strength = 25, value = 20, range = 70 }
+gothic1 = { damage = 18, strength = 17, value = 80, range = 100 }
+gothic2 = { damage = 25, strength = 25, value = 20, range = 70 }
 
 [[sword]]
 name = "Grave Find"
@@ -209,7 +209,7 @@ grip = "Dark wool"
 grip_length = "two-hand"
 pommel = "Iron nut"
 gothic1 = { damage = 50, strength = 30, value = 220, range = 150 }
-gothic2 = { damage = 50, strength = 55, value = 50, range = 110 }
+gothic2 = { damage = 55, strength = 60, value = 55, range = 110 }
 
 [[sword]]
 name = "Road Warden"
@@ -221,7 +221,7 @@ guard = "Back-curled steel"
 grip = "Brown leather"
 grip_length = "two-hand"
 pommel = "Long dark knob"
-gothic1 = { damage = 68, strength = 38, value = 1800, range = 150 }
+gothic1 = { damage = 68, strength = 38, value = 1840, range = 150 }
 gothic2 = { damage = 80, strength = 80, value = 800, range = 115 }
 
 [[sword]]
@@ -234,8 +234,8 @@ guard = "Short iron bar"
 grip = "Studded leather"
 grip_length = "one-hand"
 pommel = "Lobed iron"
-gothic1 = { damage = 30, strength = 13, value = 110, range = 100 }
-gothic2 = { damage = 50, strength = 45, value = 400, range = 70 }
+gothic1 = { damage = 30, strength = 12, value = 97, range = 100 }
+gothic2 = { damage = 50, strength = 50, value = 500, range = 70 }
 
 [[sword]]
 name = "Poacher's Bend"
@@ -247,8 +247,8 @@ guard = "Dark collar"
 grip = "Wound antler"
 grip_length = "one-hand"
 pommel = "Antler hook"
-gothic1 = { damage = 19, strength = 9, value = 70, range = 70 }
-gothic2 = { damage = 35, strength = 20, value = 320, range = 50 }
+gothic1 = { damage = 19, strength = 10, value = 140, range = 70 }
+gothic2 = { damage = 35, strength = 18, value = 440, range = 50 }
 
 [[sword]]
 name = "Lakeside Longsword"
@@ -261,8 +261,8 @@ guard = "Iron V"
 grip = "Ribbed cord"
 grip_length = "hand-and-a-half"
 pommel = "Steel almond"
-gothic1 = { damage = 41, strength = 17, value = 650, range = 120 }
-gothic2 = { damage = 60, strength = 60, value = 550, range = 90 }
+gothic1 = { damage = 41, strength = 18, value = 660, range = 120 }
+gothic2 = { damage = 65, strength = 65, value = 650, range = 90 }
 
 [[sword]]
 name = "Tollman's Sabre"
@@ -274,8 +274,8 @@ guard = "Knuckle bow"
 grip = "Silver-green wire"
 grip_length = "one-hand"
 pommel = "Beaked steel"
-gothic1 = { damage = 40, strength = 17, value = 450, range = 100 }
-gothic2 = { damage = 80, strength = 70, value = 950, range = 75 }
+gothic1 = { damage = 40, strength = 17, value = 640, range = 100 }
+gothic2 = { damage = 80, strength = 70, value = 900, range = 75 }
 
 [[sword]]
 name = "Night Watch"
@@ -287,8 +287,8 @@ guard = "Copper plate"
 grip = "Dark wool"
 grip_length = "one-hand"
 pommel = "Copper drum"
-gothic1 = { damage = 26, strength = 11, value = 240, range = 70 }
-gothic2 = { damage = 60, strength = 32, value = 850, range = 50 }
+gothic1 = { damage = 26, strength = 11, value = 290, range = 70 }
+gothic2 = { damage = 50, strength = 25, value = 750, range = 50 }
 
 [[sword]]
 name = "Harvest Due"
@@ -300,8 +300,8 @@ guard = "Carved copper cross"
 grip = "Red lattice"
 grip_length = "two-hand"
 pommel = "Steel almond"
-gothic1 = { damage = 82, strength = 56, value = 2600, range = 150 }
-gothic2 = { damage = 120, strength = 115, value = 1500, range = 115 }
+gothic1 = { damage = 82, strength = 59, value = 2680, range = 150 }
+gothic2 = { damage = 120, strength = 110, value = 1300, range = 115 }
 
 [[sword]]
 name = "Old Blood"
@@ -314,8 +314,8 @@ guard_surface = "sooty steel"
 grip = "Studded leather"
 grip_length = "one-hand"
 pommel = "Black wheel"
-gothic1 = { damage = 58, strength = 24, value = 1600, range = 100 }
-gothic2 = { damage = 115, strength = 95, value = 2000, range = 80 }
+gothic1 = { damage = 64, strength = 32, value = 1660, range = 100 }
+gothic2 = { damage = 130, strength = 110, value = 2600, range = 80 }
 
 [[sword]]
 name = "Black Briar"
@@ -327,8 +327,8 @@ guard = "Dark crescent"
 grip = "Dark wool"
 grip_length = "two-hand"
 pommel = "Skull-breaker spike"
-gothic1 = { damage = 94, strength = 70, value = 3700, range = 160 }
-gothic2 = { damage = 150, strength = 135, value = 2600, range = 130 }
+gothic1 = { damage = 94, strength = 72, value = 3660, range = 160 }
+gothic2 = { damage = 150, strength = 130, value = 3000, range = 130 }
 
 [[sword]]
 name = "Whisper"
@@ -340,5 +340,5 @@ guard = "Carved copper cross"
 grip = "Silver-green wire"
 grip_length = "one-hand"
 pommel = "Bone claw"
-gothic1 = { damage = 36, strength = 15, value = 750, range = 70 }
-gothic2 = { damage = 85, strength = 50, value = 1700, range = 50 }
+gothic1 = { damage = 36, strength = 15, value = 530, range = 70 }
+gothic2 = { damage = 65, strength = 35, value = 1300, range = 50 }

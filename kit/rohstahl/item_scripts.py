@@ -43,7 +43,7 @@ def _item(sword: Sword, game: int, language: str) -> str:
     return ITEM.format(
         tier=sword.tier.capitalize(),
         kind=sword.kind,
-        parts=" / ".join((sword.blade, sword.guard, sword.grip, sword.pommel)),
+        parts=" / ".join(sword.part_names),
         item_name=sword.item_name,
         name=sword.german_name if language == "DE" else sword.name,
         flags="ITEM_2HD_SWD" if sword.is_two_handed else "ITEM_SWD",

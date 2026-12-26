@@ -15,7 +15,8 @@ sys.dont_write_bytecode = True
 
 from rohstahl import paths
 from rohstahl.item_scripts import GAMES
-from rohstahl.swords import Sword, load_swords
+from rohstahl.forged_swords import load_all_swords
+from rohstahl.swords import Sword
 
 IGNORED = ("ITMELEEREST.TGA", ".blend1")  # an original texture you may have added, and backups
 PRIVATE_FOLDER = re.compile(rb"/home/|/Users/|[A-Z]:\\Users\\")
@@ -23,7 +24,7 @@ PRIVATE_FOLDER = re.compile(rb"/home/|/Users/|[A-Z]:\\Users\\")
 
 def main():
     version = paths.VERSION_FILE.read_text().strip()
-    swords = load_swords()
+    swords = load_all_swords()
     write_readmes(swords, version)
 
     files = sorted(file for file in paths.PACK.rglob("*") if file.is_file() and not file.name.endswith(IGNORED))
@@ -65,6 +66,11 @@ def format_table(rows: list[tuple[str, ...]]) -> str:
 def find_problems(swords: list[Sword], files: list[Path]) -> list[str]:
     problems = []
     names = {sword.item_name.upper() for sword in swords}
+
+    textures = {f"{triangle.sheet}.TGA" for sword in swords for triangle in sword.build().triangles}
+    found = {file.name for file in paths.TEXTURES.glob("*.TGA")}
+    problems += [f"Textures: {name} is missing" for name in sorted(textures - found - set(IGNORED))]
+    problems += [f"Textures: {name} is not on any sword" for name in sorted(found - textures)]
 
     folders = [(paths.MESHES, "*.3DS")] + [(paths.COMPILED / f"Gothic{game}", "*.MRM") for game in GAMES]
     for folder, pattern in folders:

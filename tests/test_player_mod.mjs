@@ -10,8 +10,7 @@ import { toItemName } from "../builder/source/item_script.js";
 import { startFrom } from "../builder/source/link.js";
 import { MOD_NAME, collectPlayerFiles } from "../builder/source/player_mod.js";
 import { buildSword } from "../builder/source/sword.js";
-import { convert } from "../kit/convert_pack.mjs";
-import { readTexture } from "../kit/read_texture.mjs";
+import { convert, itemNameInPack, ownTextures } from "../kit/convert_pack.mjs";
 
 const page = readFileSync(process.env.BUILDER_PAGE ?? new URL("../builder/index.html", import.meta.url), "utf-8");
 const data = JSON.parse(page.match(/^const DATA = (.*);$/m)[1]);
@@ -80,19 +79,22 @@ test("models are the same as those converted by the games", () => {
 });
 
 test("the converted models in the pack are up to date", () => {
-  for (const { name } of data.swords.filter((entry) => !entry.new)) {
-    const itemName = `ItMw_RS_${name.replace(/[^A-Za-z]/g, "")}`;
+  for (const { name, new: isNew } of data.swords) {
+    const itemName = itemNameInPack(name);
     for (const game of [1, 2]) {
       const inPack = pack(`Compiled/Gothic${game}/${itemName.toUpperCase()}.MRM`);
       assert.deepEqual(inPack, Buffer.from(convert(pack(`Meshes/${itemName}.3DS`), game)), `run kit/convert_pack.mjs: ${name}`);
-      if (!CHANGED.includes(name)) assertSameModel(inPack, convertedByTheGames(name, game), `${name} in Gothic ${game}`);
+      if (!isNew && !CHANGED.includes(name)) assertSameModel(inPack, convertedByTheGames(name, game), `${name} in Gothic ${game}`);
     }
   }
 });
 
-test("the converted texture of the hilts in the pack is up to date", () => {
-  const expected = Buffer.from(writeConvertedTexture(readTexture(pack("Textures/ROHSTAHL_HILTS.TGA"))));
-  for (const game of [1, 2]) assert.deepEqual(pack(`Compiled/Gothic${game}/ROHSTAHL_HILTS-C.TEX`), expected, "run kit/convert_pack.mjs");
+test("the converted textures in the pack are up to date", () => {
+  assert.equal(Object.keys(ownTextures).length, 1 + data.swords.filter((sword) => sword.new).length);
+  for (const [sheet, picture] of Object.entries(ownTextures)) {
+    const expected = Buffer.from(writeConvertedTexture(picture));
+    for (const game of [1, 2]) assert.deepEqual(pack(`Compiled/Gothic${game}/${sheet}-C.TEX`), expected, `run kit/convert_pack.mjs: ${sheet}`);
+  }
 });
 
 test("the start and the materials of a model have the form the games write", () => {

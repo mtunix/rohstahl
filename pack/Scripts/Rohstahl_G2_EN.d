@@ -1,4 +1,4 @@
-// Rohstahl: 25 swords for Gothic II
+// Rohstahl: 41 swords for Gothic II
 
 // Common one-hander: Stepped blade / Riveted steel cross / Brown leather / Bronze disc
 instance ItMw_RS_Sellsword (C_Item)
@@ -7,12 +7,12 @@ instance ItMw_RS_Sellsword (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 400;
-	damageTotal		= 45;
+	value			= 550;
+	damageTotal		= 55;
 	damagetype		= DAM_EDGE;
 	range			= 80;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 35;
+	cond_value[2]		= 55;
 	visual			= "ItMw_RS_Sellsword.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -33,7 +33,7 @@ instance ItMw_RS_SnappedBlade (C_Item)
 	damagetype		= DAM_EDGE;
 	range			= 40;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 5;
+	cond_value[2]		= 10;
 	visual			= "ItMw_RS_SnappedBlade.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -49,7 +49,7 @@ instance ItMw_RS_RustTongue (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 30;
+	value			= 35;
 	damageTotal		= 35;
 	damagetype		= DAM_EDGE;
 	range			= 90;
@@ -91,7 +91,7 @@ instance ItMw_RS_SkinnersBlade (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 300;
+	value			= 375;
 	damageTotal		= 30;
 	damagetype		= DAM_EDGE;
 	range			= 50;
@@ -112,12 +112,12 @@ instance ItMw_RS_DiggersFalchion (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 350;
+	value			= 450;
 	damageTotal		= 45;
 	damagetype		= DAM_EDGE;
 	range			= 70;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 40;
+	cond_value[2]		= 45;
 	visual			= "ItMw_RS_DiggersFalchion.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -133,12 +133,12 @@ instance ItMw_RS_MarshLongsword (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 600;
-	damageTotal		= 65;
+	value			= 700;
+	damageTotal		= 70;
 	damagetype		= DAM_EDGE;
 	range			= 90;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 65;
+	cond_value[2]		= 70;
 	visual			= "ItMw_RS_MarshLongsword.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -154,12 +154,12 @@ instance ItMw_RS_Leafblade (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 800;
-	damageTotal		= 55;
+	value			= 550;
+	damageTotal		= 45;
 	damagetype		= DAM_EDGE;
 	range			= 50;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 28;
+	cond_value[2]		= 22;
 	visual			= "ItMw_RS_Leafblade.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -175,7 +175,7 @@ instance ItMw_RS_BaronsSabre (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 900;
+	value			= 850;
 	damageTotal		= 75;
 	damagetype		= DAM_EDGE;
 	range			= 75;
@@ -197,11 +197,11 @@ instance ItMw_RS_EaglesOath (C_Item)
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
 	value			= 1200;
-	damageTotal		= 95;
+	damageTotal		= 100;
 	damagetype		= DAM_EDGE;
 	range			= 95;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 85;
+	cond_value[2]		= 90;
 	visual			= "ItMw_RS_EaglesOath.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -217,12 +217,12 @@ instance ItMw_RS_RuneFlame (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_2HD_SWD;
 	material		= MAT_METAL;
-	value			= 1400;
-	damageTotal		= 110;
+	value			= 1200;
+	damageTotal		= 100;
 	damagetype		= DAM_EDGE;
 	range			= 120;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 105;
+	cond_value[2]		= 90;
 	visual			= "ItMw_RS_RuneFlame.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -238,12 +238,12 @@ instance ItMw_RS_Blackthorn (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 2200;
-	damageTotal		= 130;
+	value			= 2800;
+	damageTotal		= 140;
 	damagetype		= DAM_EDGE;
 	range			= 100;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 115;
+	cond_value[2]		= 120;
 	visual			= "ItMw_RS_Blackthorn.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -259,12 +259,12 @@ instance ItMw_RS_RedLeaf (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_2HD_SWD;
 	material		= MAT_METAL;
-	value			= 1450;
-	damageTotal		= 115;
+	value			= 1250;
+	damageTotal		= 110;
 	damagetype		= DAM_EDGE;
 	range			= 115;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 110;
+	cond_value[2]		= 100;
 	visual			= "ItMw_RS_RedLeaf.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -281,7 +281,7 @@ instance ItMw_RS_NotchedVeteran (C_Item)
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
 	value			= 20;
-	damageTotal		= 28;
+	damageTotal		= 25;
 	damagetype		= DAM_EDGE;
 	range			= 70;
 	cond_atr[2]		= ATR_STRENGTH;
@@ -301,12 +301,12 @@ instance ItMw_RS_GraveFind (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_2HD_SWD;
 	material		= MAT_METAL;
-	value			= 50;
-	damageTotal		= 50;
+	value			= 55;
+	damageTotal		= 55;
 	damagetype		= DAM_EDGE;
 	range			= 110;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 55;
+	cond_value[2]		= 60;
 	visual			= "ItMw_RS_GraveFind.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -343,12 +343,12 @@ instance ItMw_RS_Stonecleft (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 400;
+	value			= 500;
 	damageTotal		= 50;
 	damagetype		= DAM_EDGE;
 	range			= 70;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 45;
+	cond_value[2]		= 50;
 	visual			= "ItMw_RS_Stonecleft.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -364,12 +364,12 @@ instance ItMw_RS_PoachersBend (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 320;
+	value			= 440;
 	damageTotal		= 35;
 	damagetype		= DAM_EDGE;
 	range			= 50;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 20;
+	cond_value[2]		= 18;
 	visual			= "ItMw_RS_PoachersBend.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -385,12 +385,12 @@ instance ItMw_RS_LakesideLongsword (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 550;
-	damageTotal		= 60;
+	value			= 650;
+	damageTotal		= 65;
 	damagetype		= DAM_EDGE;
 	range			= 90;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 60;
+	cond_value[2]		= 65;
 	visual			= "ItMw_RS_LakesideLongsword.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -406,7 +406,7 @@ instance ItMw_RS_TollmansSabre (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 950;
+	value			= 900;
 	damageTotal		= 80;
 	damagetype		= DAM_EDGE;
 	range			= 75;
@@ -427,12 +427,12 @@ instance ItMw_RS_NightWatch (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 850;
-	damageTotal		= 60;
+	value			= 750;
+	damageTotal		= 50;
 	damagetype		= DAM_EDGE;
 	range			= 50;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 32;
+	cond_value[2]		= 25;
 	visual			= "ItMw_RS_NightWatch.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -448,12 +448,12 @@ instance ItMw_RS_HarvestDue (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_2HD_SWD;
 	material		= MAT_METAL;
-	value			= 1500;
+	value			= 1300;
 	damageTotal		= 120;
 	damagetype		= DAM_EDGE;
 	range			= 115;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 115;
+	cond_value[2]		= 110;
 	visual			= "ItMw_RS_HarvestDue.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -469,12 +469,12 @@ instance ItMw_RS_OldBlood (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 2000;
-	damageTotal		= 115;
+	value			= 2600;
+	damageTotal		= 130;
 	damagetype		= DAM_EDGE;
 	range			= 80;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 95;
+	cond_value[2]		= 110;
 	visual			= "ItMw_RS_OldBlood.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -490,12 +490,12 @@ instance ItMw_RS_BlackBriar (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_2HD_SWD;
 	material		= MAT_METAL;
-	value			= 2600;
+	value			= 3000;
 	damageTotal		= 150;
 	damagetype		= DAM_EDGE;
 	range			= 130;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 135;
+	cond_value[2]		= 130;
 	visual			= "ItMw_RS_BlackBriar.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
@@ -511,13 +511,349 @@ instance ItMw_RS_Whisper (C_Item)
 	mainflag		= ITEM_KAT_NF;
 	flags			= ITEM_SWD;
 	material		= MAT_METAL;
-	value			= 1700;
-	damageTotal		= 85;
+	value			= 1300;
+	damageTotal		= 65;
 	damagetype		= DAM_EDGE;
 	range			= 50;
 	cond_atr[2]		= ATR_STRENGTH;
-	cond_value[2]		= 50;
+	cond_value[2]		= 35;
 	visual			= "ItMw_RS_Whisper.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Master one-hander: Scale-backed sabre / Striking viper / Red temple leather / Rattle
+instance ItMw_RS_VipersBite (C_Item)
+{
+	name			= "Viper's Bite";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 2200;
+	damageTotal		= 110;
+	damagetype		= DAM_EDGE;
+	range			= 75;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 90;
+	visual			= "ItMw_RS_VipersBite.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Master one-hander: Winding blade / Stone viper / Dark temple leather II / Stone tail
+instance ItMw_RS_StoneSerpent (C_Item)
+{
+	name			= "Stone Serpent";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 2300;
+	damageTotal		= 115;
+	damagetype		= DAM_EDGE;
+	range			= 70;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 95;
+	visual			= "ItMw_RS_StoneSerpent.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Master one-hander: Obsidian teeth / Temple sleeve / Dark temple leather / Temple stone
+instance ItMw_RS_ObsidianTooth (C_Item)
+{
+	name			= "Obsidian Tooth";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 2500;
+	damageTotal		= 125;
+	damagetype		= DAM_EDGE;
+	range			= 65;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 105;
+	visual			= "ItMw_RS_ObsidianTooth.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Master long sword: Grave blade / Skeleton hand / Spine / Grave iron cap
+instance ItMw_RS_DeadMansHand (C_Item)
+{
+	name			= "Dead Man's Hand";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 2400;
+	damageTotal		= 120;
+	damagetype		= DAM_EDGE;
+	range			= 90;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 100;
+	visual			= "ItMw_RS_DeadMansHand.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Fine one-hander: Marsh sabre / Marsh tendrils / Marsh cord / Marsh bud
+instance ItMw_RS_MarshTendril (C_Item)
+{
+	name			= "Marsh Tendril";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 1125;
+	damageTotal		= 95;
+	damagetype		= DAM_EDGE;
+	range			= 80;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 85;
+	visual			= "ItMw_RS_MarshTendril.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Fine one-hander: Miner's blade / Crawler jaws / Miner's cord / Crawler tail
+instance ItMw_RS_CrawlersBite (C_Item)
+{
+	name			= "Crawler's Bite";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 1050;
+	damageTotal		= 90;
+	damagetype		= DAM_EDGE;
+	range			= 75;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 80;
+	visual			= "ItMw_RS_CrawlersBite.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Common one-hander: Slag blade / Bent-back iron bar / Brown strap / Worn iron nut
+instance ItMw_RS_ColdSlag (C_Item)
+{
+	name			= "Cold Slag";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 750;
+	damageTotal		= 75;
+	damagetype		= DAM_EDGE;
+	range			= 70;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 75;
+	visual			= "ItMw_RS_ColdSlag.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Fine one-hander: Straight horn / Horn socket / Worn cord / Rusty iron nut
+instance ItMw_RS_ShadowHorn (C_Item)
+{
+	name			= "Shadow Horn";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 975;
+	damageTotal		= 85;
+	damagetype		= DAM_EDGE;
+	range			= 70;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 75;
+	visual			= "ItMw_RS_ShadowHorn.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Fine short sword: Short claw blade / Lurker claws / Lurker hide / Iron cone
+instance ItMw_RS_LurkerClaw (C_Item)
+{
+	name			= "Lurker Claw";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 900;
+	damageTotal		= 55;
+	damagetype		= DAM_EDGE;
+	range			= 50;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 28;
+	visual			= "ItMw_RS_LurkerClaw.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Scrap long sword: Wrecked blade / Rusted-off bar / Sea rope / Salt-eaten nut
+instance ItMw_RS_Wreckage (C_Item)
+{
+	name			= "Wreckage";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 50;
+	damageTotal		= 40;
+	damagetype		= DAM_EDGE;
+	range			= 90;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 40;
+	visual			= "ItMw_RS_Wreckage.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Scrap one-hander: Salt-eaten sabre / Rusty knuckle bow / Salt-stained leather / Salt-eaten cap
+instance ItMw_RS_SaltSabre (C_Item)
+{
+	name			= "Salt Sabre";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 30;
+	damageTotal		= 30;
+	damagetype		= DAM_EDGE;
+	range			= 70;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 30;
+	visual			= "ItMw_RS_SaltSabre.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Common one-hander: Hewing blade / Leather collar / Broad strap / Plain iron ring
+instance ItMw_RS_Hewer (C_Item)
+{
+	name			= "Hewer";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 600;
+	damageTotal		= 60;
+	damagetype		= DAM_EDGE;
+	range			= 60;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 60;
+	visual			= "ItMw_RS_Hewer.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Fine long sword: Open blade / Long steel bar / Blue-grey leather / Steel wheel
+instance ItMw_RS_OldVow (C_Item)
+{
+	name			= "Old Vow";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 1250;
+	damageTotal		= 110;
+	damagetype		= DAM_EDGE;
+	range			= 95;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 100;
+	visual			= "ItMw_RS_OldVow.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Fine long sword: Twin-slot blade / Drooping steel bar / Dark red leather / Small steel wheel
+instance ItMw_RS_SecondVow (C_Item)
+{
+	name			= "Second Vow";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 1225;
+	damageTotal		= 105;
+	damagetype		= DAM_EDGE;
+	range			= 90;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 95;
+	visual			= "ItMw_RS_SecondVow.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_OneHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Fine two-hander: Tall open blade / Great steel bar / Banded dark leather / Steel cone
+instance ItMw_RS_HeavyVow (C_Item)
+{
+	name			= "Heavy Vow";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_2HD_SWD;
+	material		= MAT_METAL;
+	value			= 1400;
+	damageTotal		= 130;
+	damagetype		= DAM_EDGE;
+	range			= 105;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 120;
+	visual			= "ItMw_RS_HeavyVow.3DS";
+	description		= name;
+	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
+	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];
+	TEXT[4]			= NAME_TwoHanded;
+	TEXT[5]			= NAME_Value;		COUNT[5] = value;
+};
+
+// Common one-hander: Mended blade / Mender's bar / Dark slanted leather / Iron pear
+instance ItMw_RS_MendedBlade (C_Item)
+{
+	name			= "Mended Blade";
+	mainflag		= ITEM_KAT_NF;
+	flags			= ITEM_SWD;
+	material		= MAT_METAL;
+	value			= 400;
+	damageTotal		= 40;
+	damagetype		= DAM_EDGE;
+	range			= 65;
+	cond_atr[2]		= ATR_STRENGTH;
+	cond_value[2]		= 40;
+	visual			= "ItMw_RS_MendedBlade.3DS";
 	description		= name;
 	TEXT[2]			= NAME_Damage;		COUNT[2] = damageTotal;
 	TEXT[3]			= NAME_Str_needed;	COUNT[3] = cond_value[2];

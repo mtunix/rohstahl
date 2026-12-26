@@ -28,8 +28,8 @@ const HOMEPAGE_GERMAN = {
     "Kaufe sie bei Fisk im Alten Lager (Gothic 1) oder bei Hakon in Khorinis (Gothic II). Das geht auch mit deinen Spielständen.",
   "Choose swords to download": "Schwerter zum Herunterladen auswählen",
   "For your own mod": "Für deine eigene Mod",
-  "The builder also gives you models, textures and item scripts for both games. The first 25 swords come as a pack with Blender files, too.":
-    "Der Schwertbauer gibt dir auch Modelle, Texturen und Item-Skripte für beide Spiele. Die ersten 25 Schwerter gibt es außerdem als Paket mit Blender-Dateien.",
+  "The builder also gives you models, textures and item scripts for both games. All 41 swords also come as a pack with Blender files.":
+    "Der Schwertbauer gibt dir auch Modelle, Texturen und Item-Skripte für beide Spiele. Alle 41 Schwerter gibt es außerdem als Paket mit Blender-Dateien.",
   "Pack and building kit on GitHub": "Paket und Baukasten auf GitHub",
   "Black Briar in Gothic 1": "Dornenranke in Gothic 1",
   "Black Briar in Gothic II": "Dornenranke in Gothic II",

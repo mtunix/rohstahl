@@ -1,25 +1,26 @@
-NEUE KLINGEN - Schwerter für Modder
+ROHSTAHL - Schwerter für Modder
 Version {VERSION}, für Gothic 1 und Gothic II: Die Nacht des Raben
 Von: mtunix
 https://github.com/mtunix/rohstahl
 
-25 Nahkampfwaffen im Stil der Originalspiele, von rostigem Schrott bis zu
+41 Nahkampfwaffen im Stil der Originalspiele, von rostigem Schrott bis zu
 Meisterklingen. Das ist keine spielbare Mod, sondern ein Paket mit Modellen
 für eure eigenen Projekte.
 
 
 INHALT
 
-  Meshes\      25 Modelle als .3DS
+  Meshes\      41 Modelle als .3DS
   Textures\    ROHSTAHL_BLADES.TGA, die Klingen (1024 x 1024)
                ROHSTAHL_HILTS.TGA, die Hakengriffe (512 x 256)
+               16 weitere, je eine für die neueren Schwerter (512 x 256)
   Scripts\     fertige Item-Instanzen für Gothic 1 (G1) und Gothic II (G2),
                mit deutschen (DE) oder englischen (EN) Namen
   Compiled\    dieselben Modelle und Texturen, von den Spielen umgewandelt
                (.MRM und -C.TEX), getrennt nach Gothic 1 und Gothic II
-  Blender\     Swords.blend: alle 25 Schwerter, nach Qualität sortiert
+  Blender\     Swords.blend: alle 41 Schwerter, nach Qualität sortiert
                Parts.blend: alle Klingen, Parierstangen, Griffe und Knäufe
-               einzeln und beschriftet, zum Selberbauen
+               der ersten 25 einzeln und beschriftet, zum Selberbauen
 
 
 SO KOMMEN DIE SCHWERTER IN EURE MOD
@@ -40,19 +41,22 @@ _work\Data\Textures\_compiled\.
 
 GUT ZU WISSEN
 
-  - Alle anderen Griffe, Parierstangen und Knäufe benutzen die Originaltextur
-    ITMELEEREST.TGA. Sie ist in beiden Spielen vorhanden und liegt deshalb
-    nicht bei. Damit sie auch in Blender zu sehen ist, legt sie in den Ordner
-    Textures\ dieses Pakets.
-  - Schaden, Stärke, Wert und Reichweite sind nur Vorschläge und nicht im
-    Kampf getestet. Passt sie an eure Mod an.
+  - Alle anderen Griffe, Parierstangen und Knäufe der ersten 25 Schwerter (in
+    der Liste bis Flüstern) benutzen die Originaltextur ITMELEEREST.TGA. Sie
+    ist in beiden Spielen vorhanden und liegt deshalb nicht bei. Damit sie
+    auch in Blender zu sehen ist, legt sie in den Ordner Textures\ dieses
+    Pakets.
+  - Schaden, Stärke und Wert richten sich nach den Originalwaffen des
+    jeweiligen Spiels. Sie sind Vorschläge und nicht im Kampf getestet. Passt
+    sie an eure Mod an.
   - Der Ursprung der Modelle liegt an der Parierstange, wie bei den
     Originalwaffen. Bei einschneidigen Klingen zeigt die Schneide nach vorn.
   - In Parts.blend sind die Teile nur zur Übersicht verschoben. Setzt man ihre
     Position auf 0, 0, 0, passen sie zusammen. Rotlaub, Grabfund und
     Uferklinge haben verlängerte Klingen, die es nur in Swords.blend gibt.
-  - Die Blender-Dateien wurden mit Blender 5.3 gespeichert, die .3DS mit dem
-    Add-on KrxImpExp exportiert.
+  - Die Blender-Dateien wurden mit Blender 5.2 und 5.3 gespeichert. Die
+    ersten 25 .3DS wurden mit dem Add-on KrxImpExp exportiert, die anderen
+    schreibt unser eigenes Script.
 
 
 DIE SCHWERTER

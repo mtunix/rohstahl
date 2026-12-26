@@ -63,12 +63,15 @@ class Sword:
 
     @property
     def item_name(self) -> str:
-        """Name of the script instance and the model file, for example ItMw_RS_RedLeaf."""
-        return ITEM_PREFIX + "".join(letter for letter in self.name if letter.isalpha())
+        return item_name(self.name)
 
     @property
     def is_two_handed(self) -> bool:
         return self.kind == "two-hander"
+
+    @property
+    def part_names(self) -> tuple[str, ...]:
+        return self.blade, self.guard, self.grip, self.pommel
 
     @property
     def guard_part(self):
@@ -90,6 +93,11 @@ class Sword:
         GRIPS[self.grip].add_to(mesh, self.grip_length)
         self.pommel_part.add_to(mesh, grip_length)
         return mesh
+
+
+def item_name(sword_name: str) -> str:
+    """Name of the script instance and the model file, for example ItMw_RS_RedLeaf."""
+    return ITEM_PREFIX + "".join(letter for letter in sword_name if letter.isalpha())
 
 
 def _with_surface(part, surface: str | None):

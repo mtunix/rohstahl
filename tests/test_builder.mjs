@@ -9,6 +9,7 @@ import { Collection } from "../builder/source/collection.js";
 import { readLink, startFrom, toLink } from "../builder/source/link.js";
 import { collectFiles } from "../builder/source/package.js";
 import { toItemName, toWindowsText, writeItemScript } from "../builder/source/item_script.js";
+import { itemNameInPack } from "../kit/convert_pack.mjs";
 import { readModel } from "../kit/read_model.mjs";
 
 // Another page can be checked with:  BUILDER_PAGE=/path/to/page.html node --test tests/test_builder.mjs
@@ -16,7 +17,6 @@ const page = readFileSync(process.env.BUILDER_PAGE ?? new URL("../builder/index.
 const data = JSON.parse(page.match(/^const DATA = (.*);$/m)[1]);
 const imagesIn = (name) => Object.fromEntries([...page.matchAll(new RegExp(`^${name}\\["(\\w+)"\\] = "(.*)";$`, "gm"))].map((match) => match.slice(1)));
 const pack = (path) => readFileSync(new URL(`../pack/${path}`, import.meta.url));
-const itemNameInPack = (name) => "ItMw_RS_" + name.replace(/[^A-Za-z]/g, "");
 
 /**
  * Number of triangles in `model` that have no partner in `other` with the same corners in the same direction.
@@ -33,9 +33,7 @@ function countMissing(model, other, sheet) {
   return triangles(model).filter((triangle) => !candidates.some((candidate) => isSame(triangle, candidate))).length;
 }
 
-const swordsInPack = data.swords.filter((sword) => !sword.new);
-
-for (const sword of swordsInPack) {
+for (const sword of data.swords) {
   test(`${sword.name} looks the same as in the pack`, () => {
     const itemName = itemNameInPack(sword.name);
     const built = readModel(Buffer.from(writeModelFile(itemName, buildSword(sword.design, data))));
@@ -56,7 +54,7 @@ for (const sword of swordsInPack) {
 test("item scripts are the same as in the pack", () => {
   for (const game of [1, 2]) {
     const script = pack(`Scripts/Rohstahl_G${game}_EN.d`).toString("latin1");
-    for (const sword of swordsInPack) {
+    for (const sword of data.swords) {
       const itemName = itemNameInPack(sword.name);
       const twoHanded = sword.design.gripLength === "two-hand";
       const stats = sword[`gothic${game}`];

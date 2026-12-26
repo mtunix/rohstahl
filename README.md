@@ -1,13 +1,15 @@
-# Rohstahl: 25 swords for Gothic modders
+# Rohstahl: 41 swords for Gothic modders
 
 **[Deutsche Fassung](README.de.md)** · **[Homepage and sword builder](https://mtunix.github.io/rohstahl/)** · **[Download](https://github.com/mtunix/rohstahl/releases/latest)**
 
 Swords in the style of the original games, for **Gothic 1** and **Gothic II: Night of the Raven**:
 
 - **To look at and to play with:** the [homepage](https://mtunix.github.io/rohstahl/) shows all 41 swords. The [sword builder](https://mtunix.github.io/rohstahl/builder/) changes them and gives you a file for the `Data` folder of your game; a trader then sells the swords. This needs the free mod loader [Ninja](https://github.com/szapp/Ninja/releases/latest).
-- **For your own mod:** the pack below with the first 25 swords, plus the building kit they were made with.
+- **For your own mod:** the pack below with all 41 swords, plus the building kit they were made with.
 
-![All 25 swords](pack/Overview.png)
+![The first 25 swords](pack/Overview.png)
+
+![The 16 newer swords](pack/Overview_New.png)
 
 | Gothic 1 | Gothic II |
 |---|---|
@@ -17,13 +19,13 @@ Swords in the style of the original games, for **Gothic 1** and **Gothic II: Nig
 
 | Folder in the download | Contents |
 |---|---|
-| `Meshes` | 25 models as `.3DS`, 106 to 242 triangles |
-| `Textures` | the blades (1024 x 1024) and the hooked hilts (512 x 256) |
+| `Meshes` | 41 models as `.3DS`: 25 with 106 to 242 triangles, 16 more detailed ones with 196 to 482 |
+| `Textures` | the blades (1024 x 1024), the hooked hilts and one texture for each of the 16 newer swords (512 x 256) |
 | `Scripts` | ready-made item instances for both games, German and English |
 | `Compiled` | models and textures already converted for each game (`.MRM`, `-C.TEX`) |
-| `Blender` | all swords, and every blade, guard, grip and pommel on its own |
+| `Blender` | all swords, and every blade, guard, grip and pommel of the first 25 on its own |
 
-All other grips, guards and pommels use the original texture `ITMELEEREST.TGA`. Both games already have it, so it is not included.
+All other grips, guards and pommels of the first 25 swords use the original texture `ITMELEEREST.TGA`. Both games already have it, so it is not included.
 
 ## Using the swords in your mod
 
@@ -34,7 +36,7 @@ All other grips, guards and pommels use the original texture `ITMELEEREST.TGA`. 
 
 If you do not want the game to convert anything, use the files from `Compiled` instead. The README in the download has the details and a list of all swords.
 
-Damage, strength, value and range are only suggestions and have not been tested in fights.
+Damage, strength and value follow the original weapons of each game ([how](kit/README.md#choosing-the-stats)). They are suggestions and have not been tested in fights.
 
 ## Building your own swords
 

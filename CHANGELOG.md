@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1
+
+- **The pack has all 41 swords.** The 16 newer ones come with a texture each, item scripts, converted files and a place in `Swords.blend`. The files of the first 25 models have not changed.
+- **New damage, strength and value for the swords,** in the pack, the builder and on the homepage. They now fit in with the original weapons of each game: no sword asks for much less strength than an original one that hits as hard.
+- The German README of the pack had an old name in its title.
+
 ## 1.0
 
 First release, for Gothic 1 and Gothic II: Night of the Raven.

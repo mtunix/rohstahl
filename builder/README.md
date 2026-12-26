@@ -38,7 +38,7 @@ Do not edit `index.html` by hand. It is put together from these files:
 | `textures/upscaled` | The blade texture of the pack with twice the resolution, sharp strokes and rough steel, for the high-res mode |
 | `forged/parts.json` | The new swords that have a texture painted just for them, already as finished shapes |
 
-The 25 swords of the pack and their parts come straight from the [kit](../kit), so a new part or sword appears in the builder by itself. Most parts marked "New" come from `forged/parts.json` and are not in the kit or the pack. Only the hilts with a hook are.
+The first 25 swords of the pack and their parts come straight from the [kit](../kit), so a new part or sword appears in the builder by itself. Most parts marked "New" come from `forged/parts.json` and are not in the kit or the pack. Only the hilts with a hook are.
 
 ## Changing something
 
@@ -49,7 +49,7 @@ python3 kit/build_builder.py
 node --test tests/test_builder.mjs tests/test_player_mod.mjs tests/test_texts.mjs
 ```
 
-The tests compare the 25 swords from the builder with the models in `pack`, and the finished files for players with those that the games converted themselves. They need Node.js 22 or newer.
+The tests compare the swords from the builder with the models in `pack`, and the finished files for players with those that the games converted themselves. They need Node.js 22 or newer.
 
 ## Showing the hilts as in the pack
 

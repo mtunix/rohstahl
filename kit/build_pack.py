@@ -3,6 +3,9 @@
 Run it with Blender. The add-on KrxImpExp must be switched on, it writes the .3DS files.
 
     blender --background --python kit/build_pack.py
+
+Without the add-on, `-- --keep-models` at the end leaves the .3DS files as they are and builds the rest.
+The .3DS files of the newer swords come from convert_pack.mjs.
 """
 
 import sys
@@ -13,18 +16,19 @@ sys.dont_write_bytecode = True
 
 from rohstahl import blender_scene as scene
 from rohstahl import paths
+from rohstahl.forged_swords import load_all_swords, load_forged_swords
 from rohstahl.item_scripts import GAMES, script_name, write_script
 from rohstahl.mesh import Mesh
 from rohstahl.parts import BLADES, GRIPS, GUARDS, POMMELS
 from rohstahl.shapes.grip import GRIP_LENGTHS
 from rohstahl.shapes.guard import KnuckleBowGuard
-from rohstahl.swords import TIERS, Sword, load_swords
+from rohstahl.swords import TIERS, Sword
 
 
 def main():
-    swords = load_swords()
+    swords = load_all_swords()
     write_item_scripts(swords)
-    build_swords_file(swords)
+    build_swords_file(swords, keep_models="--keep-models" in sys.argv)
     build_parts_file()
     print(f"Done: {len(swords)} swords in {paths.PACK}")
 
@@ -38,11 +42,14 @@ def write_item_scripts(swords: list[Sword]):
             file.write_text(write_script(swords, game, language), encoding="cp1252", newline="\r\n")
 
 
-def build_swords_file(swords: list[Sword]):
+def build_swords_file(swords: list[Sword], keep_models: bool):
     """Swords.blend: all swords, with one column for each tier. Also exports the models."""
     paths.MESHES.mkdir(parents=True, exist_ok=True)
-    for old_file in paths.MESHES.glob("*.3DS"):
-        old_file.unlink()
+    not_from_here = {sword.item_name for sword in load_forged_swords()}
+    if not keep_models:
+        for old_file in paths.MESHES.glob("*.3DS"):
+            if old_file.stem not in not_from_here:
+                old_file.unlink()
 
     scene.clear()
     for column, tier in enumerate(TIERS):
@@ -53,7 +60,8 @@ def build_swords_file(swords: list[Sword]):
             y = -0.4 * row
             mesh = sword.build()
             sword_object = scene.add_object(sword.item_name, mesh, collection)
-            scene.export_3ds(sword_object, paths.MESHES / f"{sword.item_name}.3DS")
+            if not keep_models and sword.item_name not in not_from_here:
+                scene.export_3ds(sword_object, paths.MESHES / f"{sword.item_name}.3DS")
             sword_object.location = (x, y, 0)
             scene.add_label(sword.name, x + 0.4, y + 0.04, size=0.08)
             scene.add_label(f"{sword.german_name}, {mesh.length:.0f} cm", x + 0.4, y - 0.05, size=0.06)
