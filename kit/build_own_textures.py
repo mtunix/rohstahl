@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Paints our own texture sheets for the builder. Needs numpy and Pillow.
+"""Paints my own texture sheets for the builder. Needs numpy and Pillow.
 
     pip install numpy pillow
     python3 kit/build_own_textures.py

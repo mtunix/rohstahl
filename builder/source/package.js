@@ -9,7 +9,7 @@ import { OWN, buildSword } from "./sword.js";
  * Returns paths and contents (Uint8Array).
  *
  * `title` names the script files. `writeTexture` gives the .TGA file of a sheet. `sharperSheets` lists textures
- * of the games that we have in a sharper version. `address` is where the builder is on the web, if it is there.
+ * of the games that there is in a sharper version. `address` is where the builder is on the web, if it is there.
  */
 export function collectFiles(swords, { data, title, writeTexture, sharperSheets = [], address = null, language = "en" }) {
   const files = {};

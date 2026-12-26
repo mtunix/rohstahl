@@ -1,6 +1,6 @@
 """Makes a texture of the games twice as large, with sharp detail that is taken from the texture itself.
 
-Enlarging a picture makes it blurry. For every small patch of the blurry picture we look for patches of the
+Enlarging a picture makes it blurry. For every small patch of the blurry picture the code looks for patches of the
 original that look the same when blurred, and add the fine detail that those have. So weaves, rivets and
 scratches get sharper, but nothing appears that the texture does not already contain.
 """

@@ -4,7 +4,7 @@
     pip install numpy pillow
     python3 kit/build_upscaled_textures.py ITMELEEBLADES.TGA ITMELEEREST.TGA --output <folder>
 
-writes the high-res version of our blade texture (2048 x 2048 pixels) to builder/textures/upscaled, and an
+writes the high-res version of my blade texture (2048 x 2048 pixels) to builder/textures/upscaled, and an
 ITMELEEREST.TGA with 2048 x 2048 pixels to the folder. That one belongs to the games, so the folder must not be in this repository.
 Take ITMELEEBLADES from Gothic 1, like the blade texture of the pack, and ITMELEEREST from Gothic II: it has
 everything of the one from Gothic 1 and a little more.

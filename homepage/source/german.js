@@ -8,7 +8,7 @@ const HOMEPAGE_GERMAN = {
   "Show": "Zeigen",
   "Sword builder": "Schwertbauer",
   "Get them into your game": "Ab ins Spiel damit",
-  "What is our own": "Was von uns ist",
+  "What is mine": "Was von mir ist",
   "{count} new swords for Gothic 1 and Gothic II. Take them as they are, or change them until they are yours.":
     "{count} neue Schwerter für Gothic 1 und Gothic II. Nimm sie, wie sie sind, oder ändere sie, bis es deine sind.",
   "See the swords": "Schwerter ansehen",
@@ -34,7 +34,7 @@ const HOMEPAGE_GERMAN = {
   "Pack and building kit on GitHub": "Paket und Baukasten auf GitHub",
   "Black Briar in Gothic 1": "Dornenranke in Gothic 1",
   "Black Briar in Gothic II": "Dornenranke in Gothic II",
-  "Our own work": "Eigene Arbeit",
+  "My own work": "Eigene Arbeit",
   "Derived from the games": "Von den Spielen abgeleitet",
   "Taken from the games": "Aus den Spielen übernommen",
   "Models": "Modelle",
@@ -49,8 +49,8 @@ const HOMEPAGE_GERMAN = {
   "Textures of the hilts": "Texturen der Griffe",
   "The guards, grips and pommels of the other 25 swords are painted for this page and the builder. The pack for modders uses a texture that both games already have.":
     "Die Parierstangen, Hefte und Knäufe der anderen 25 Schwerter sind für diese Seite und den Schwertbauer gemalt. Das Paket für Modder nutzt eine Textur, die beide Spiele schon haben.",
-  "The guards, grips and pommels of the other 25 swords show the games’ own texture ITMELEEREST, unchanged. Only the antler hilt of Poacher’s Bend is painted by us.":
-    "Die Parierstangen, Hefte und Knäufe der anderen 25 Schwerter zeigen die Textur ITMELEEREST aus den Spielen, unverändert. Nur der Geweihgriff der Wildererklinge ist von uns gemalt.",
+  "The guards, grips and pommels of the other 25 swords show the games’ own texture ITMELEEREST, unchanged. Only the antler hilt of Poacher’s Bend is painted by me.":
+    "Die Parierstangen, Hefte und Knäufe der anderen 25 Schwerter zeigen die Textur ITMELEEREST aus den Spielen, unverändert. Nur der Geweihgriff der Wildererklinge ist von mir gemalt.",
   "This is a fan project and is not connected to Piranha Bytes or THQ Nordic. The rights to all material from the games belong to THQ Nordic. The models and textures were made with the help of AI (Claude).":
     "Das ist ein Fanprojekt ohne Verbindung zu Piranha Bytes oder THQ Nordic. Die Rechte an allem Material aus den Spielen liegen bei THQ Nordic. Die Modelle und Texturen sind mit Hilfe von KI (Claude) entstanden.",
   "Close": "Schließen",

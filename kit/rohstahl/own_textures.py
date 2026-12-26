@@ -1,4 +1,4 @@
-"""Our own texture sheets, painted from scratch by `painting`. The builder uses them.
+"""My own texture sheets, painted from scratch by `painting`. The builder uses them.
 
 This file only says where each surface is. The names are the ones used in `painting`.
 Every name may exist only once, also across the kinds.
@@ -56,7 +56,7 @@ GROUPS = {
     "steel": Group(STEELS_SHEET, STEELS, top=0, width=64, height=1024),
 }
 
-# Which of our own surfaces takes the place of a surface used in the part lists.
+# Which of my own surfaces takes the place of a surface used in the part lists.
 # Names that are missing here are the same in both.
 REPLACEMENTS = {
     "winged ornament": "engraved wings",

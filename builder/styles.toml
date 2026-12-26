@@ -1,6 +1,6 @@
 # The style of every shape and surface. The builder uses it for its filter and for "Surprise me", which stays within
 # one style. A shape can have several; it needs at least one. Surfaces without a style are never picked by chance.
-# A surface from the games has the styles of our own one with the same name.
+# A surface from the games has the styles of mine with the same name.
 # The pages call "temple" Jharkendar and "wild" Horn and marsh.
 
 [worn]

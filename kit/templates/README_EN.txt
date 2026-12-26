@@ -55,7 +55,7 @@ GOOD TO KNOW
     Lakeside Longsword have lengthened blades found only in Swords.blend.
   - The Blender files were saved with Blender 5.2 and 5.3. The first 25
     .3DS files were exported with the KrxImpExp add-on, the others written
-    by our own script.
+    by my own script.
 
 
 THE SWORDS

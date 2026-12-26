@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes our own textures into the pack, as .TGA. Needs numpy and Pillow.
+"""Writes my own textures into the pack, as .TGA. Needs numpy and Pillow.
 
     pip install numpy pillow
     python3 kit/build_pack_textures.py

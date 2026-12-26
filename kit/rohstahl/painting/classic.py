@@ -1,4 +1,4 @@
-"""Takes our high-res textures back to the look of the games: fewer pixels, fewer colours, a little grain.
+"""Takes my high-res textures back to the look of the games: fewer pixels, fewer colours, a little grain.
 
 The high-res sheets have about 13 pixels per cm. The games have about 9 on grips and 1 to 4.5 on blades.
 Classic sheets keep the detail of about 6 pixels per cm, on a sheet half as wide and half as high.

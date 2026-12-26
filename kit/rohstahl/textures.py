@@ -1,7 +1,7 @@
 """Named surfaces: which part of which texture sheet looks like what.
 
 Fittings (guards, grips and pommels) use ITMELEEREST, an original texture of both games.
-Blades use ROHSTAHL_BLADES, our own sheet. It has one strip per surface, from left to right,
+Blades use ROHSTAHL_BLADES, my own sheet. It has one strip per surface, from left to right,
 with the tip at the top. `build_blade_texture.py` draws it from the original blade sheet.
 
 Hilts in one piece use ROHSTAHL_HILTS, with one picture for each of them.
@@ -14,7 +14,7 @@ BLADES_SHEET = "ROHSTAHL_BLADES"
 HILTS_SHEET = "ROHSTAHL_HILTS"
 
 SHEET_SIZE = 512  # all positions below are given for a sheet of 512 x 512 pixels
-STRIP_WIDTH = 30  # width of one strip on our blade sheet
+STRIP_WIDTH = 30  # width of one strip on my blade sheet
 
 
 @dataclass(frozen=True)
@@ -39,7 +39,7 @@ class Region:
 
 
 # Where each blade surface comes from on the original sheet ITMELEEBLADES: left, top, right, bottom.
-# The order is the order of the strips on our own sheet.
+# The order is the order of the strips on my own sheet.
 ORIGINAL_BLADE_REGIONS = {
     "blue ornament": (0, 0, 45, 256),
     "rusted wave": (45, 0, 89.5, 256),

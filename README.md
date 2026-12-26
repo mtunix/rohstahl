@@ -42,7 +42,7 @@ Damage, strength and value follow the original weapons of each game ([how](kit/R
 
 ![The sword builder](docs/builder.jpg)
 
-**In the browser:** open the [sword builder](https://mtunix.github.io/rohstahl/builder/). It also works offline: download this repository and open `builder/index.html`. Combine 45 blades, 39 guards, 26 grips and 41 pommels with 115 surfaces, and download one sword or a whole collection: ready to play, or as models, textures and item scripts for a mod. It is in English and German. The blades have the same texture as in the pack. The hilts use painted textures of our own, because the original one is not included; [builder/README.md](builder/README.md) explains how to show it.
+**In the browser:** open the [sword builder](https://mtunix.github.io/rohstahl/builder/). It also works offline: download this repository and open `builder/index.html`. Combine 45 blades, 39 guards, 26 grips and 41 pommels with 115 surfaces, and download one sword or a whole collection: ready to play, or as models, textures and item scripts for a mod. It is in English and German. The blades have the same texture as in the pack. The hilts use painted textures of my own, because the original one is not included; [builder/README.md](builder/README.md) explains how to show it.
 
 ![All parts of the kit](docs/parts.jpg)
 

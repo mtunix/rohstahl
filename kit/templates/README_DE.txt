@@ -56,7 +56,7 @@ GUT ZU WISSEN
     Uferklinge haben verlängerte Klingen, die es nur in Swords.blend gibt.
   - Die Blender-Dateien wurden mit Blender 5.2 und 5.3 gespeichert. Die
     ersten 25 .3DS wurden mit dem Add-on KrxImpExp exportiert, die anderen
-    schreibt unser eigenes Script.
+    schreibt mein eigenes Script.
 
 
 DIE SCHWERTER

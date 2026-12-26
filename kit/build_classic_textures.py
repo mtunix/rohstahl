@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes the classic versions of our own textures, which look like those of the games. Needs numpy and Pillow.
+"""Makes the classic versions of my own textures, which look like those of the games. Needs numpy and Pillow.
 
     pip install numpy pillow
     python3 kit/build_classic_textures.py

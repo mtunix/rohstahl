@@ -66,8 +66,8 @@ export const GERMAN = {
   "For making mods": "Zum Modden",
   "Models, textures and item scripts as single files.": "Modelle, Texturen und Item-Skripte als einzelne Dateien.",
   "High-res textures (otherwise like those of the games)": "Hochauflösende Texturen (sonst wie in den Spielen)",
-  "All shapes are our own. The materials under “As on the 25 swords” are based on textures of the games, which belong to THQ Nordic; all others are our own. This is a fan project and is not connected to Piranha Bytes or THQ Nordic.":
-    "Alle Formen sind von uns. Die Materialien unter „Wie bei den 25 Schwertern“ beruhen auf Texturen der Spiele, die THQ Nordic gehören; alle anderen sind von uns. Das ist ein Fanprojekt ohne Verbindung zu Piranha Bytes oder THQ Nordic.",
+  "All shapes are my own. The materials under “As on the 25 swords” are based on textures of the games, which belong to THQ Nordic; all others are my own. This is a fan project and is not connected to Piranha Bytes or THQ Nordic.":
+    "Alle Formen sind von mir. Die Materialien unter „Wie bei den 25 Schwertern“ beruhen auf Texturen der Spiele, die THQ Nordic gehören; alle anderen sind von mir. Das ist ein Fanprojekt ohne Verbindung zu Piranha Bytes oder THQ Nordic.",
 
   // filter
   "Filter": "Filter",

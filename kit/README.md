@@ -10,8 +10,8 @@ This folder builds the swords in [`pack`](../pack). Swords are put together from
 | `rohstahl/parts/` | **The parts:** lists of all blades, guards, grips and pommels with their sizes |
 | `rohstahl/shapes/` | How each kind of part is turned into triangles |
 | `rohstahl/textures.py` | Named surfaces such as "red lattice", and where they are on the texture sheets |
-| `rohstahl/own_textures.py` | The same for our own sheets, which the builder uses |
-| `rohstahl/painting/` | Paints our own surfaces from scratch |
+| `rohstahl/own_textures.py` | The same for my own sheets, which the builder uses |
+| `rohstahl/painting/` | Paints my own surfaces from scratch |
 | `rohstahl/pictures.py` | Reads and writes `.TGA`, `.PNG` and `.WebP` for the pack and the builder |
 | `rohstahl/builder_data.py` | Collects parts, surfaces and swords for the builder |
 | `rohstahl/swords.py` | Reads `swords.toml` |

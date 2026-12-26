@@ -33,8 +33,8 @@ Do not edit `index.html` by hand. It is put together from these files:
 | `source/textures.js` | Loads the classic and the high-res textures |
 | `source/zip_file.js` | Packs everything into a zip |
 | `source/icon.png` | The picture in the tab of the browser, also for the homepage |
-| `source/font` | The heading font: Cinzel by Natanael Gama, reduced to the letters we need ([licence](source/font/OFL.txt)) |
-| `textures` | Our own texture sheets in high resolution |
+| `source/font` | The heading font: Cinzel by Natanael Gama, reduced to the letters that are needed ([licence](source/font/OFL.txt)) |
+| `textures` | My own texture sheets in high resolution |
 | `textures/classic` | The same sheets with less detail, like the textures of the games. They arrive first, and downloads use them. |
 | `textures/upscaled` | The blade texture of the pack with twice the resolution, sharp strokes and rough steel, for the high-res mode |
 | `forged/parts.json` | The new swords that have a texture painted just for them, already as finished shapes |
@@ -75,7 +75,7 @@ Keep the page and the texture to yourself: they contain work that belongs to THQ
 
 There are two versions of every texture. The high-res one is what the page shows. The classic one is about as coarse as the textures of the games, so that a sword does not stand out among their weapons; "High-res textures" in the menu at the top (three dots) switches to it. Downloads have the classic textures unless you choose the others in the dialog for the download. The file names are the same.
 
-The blade texture of the pack, `pack/Textures/ROHSTAHL_BLADES.TGA`, is based on one from the games. Everything else in the page is our own: `ROHSTAHL_FITTINGS.webp` and `ROHSTAHL_STEELS.webp` are painted by the code in `kit/rohstahl/painting`. `ROHSTAHL_HILTS.webp` has the hilts with a hooked end, one picture for each; their shape is in `kit/rohstahl/shapes/hooked_hilt.py`, and the pack uses them, too. The other sheets belong to `forged/parts.json`. To add a surface to the first two:
+The blade texture of the pack, `pack/Textures/ROHSTAHL_BLADES.TGA`, is based on one from the games. Everything else in the page is my own: `ROHSTAHL_FITTINGS.webp` and `ROHSTAHL_STEELS.webp` are painted by the code in `kit/rohstahl/painting`. `ROHSTAHL_HILTS.webp` has the hilts with a hooked end, one picture for each; their shape is in `kit/rohstahl/shapes/hooked_hilt.py`, and the pack uses them, too. The other sheets belong to `forged/parts.json`. To add a surface to the first two:
 
 1. Write a function in `wrappings.py`, `metals.py`, `discs.py` or `blades.py` and add it to the list at the end of the file.
 2. Add its name to the matching list in `kit/rohstahl/own_textures.py`. Add new names at the end: swords that people have already made rely on the positions.

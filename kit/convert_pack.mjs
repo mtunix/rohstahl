@@ -1,4 +1,4 @@
-// Writes the models of the newer swords, then converts all models and our own textures of the pack for both games,
+// Writes the models of the newer swords, then converts all models and my own textures of the pack for both games,
 // so that the games do not have to do it. Run from the main folder, after build_pack.py, build_pack_textures.py
 // and build_builder.py:  node kit/convert_pack.mjs
 //
@@ -15,7 +15,7 @@ import { readTexture } from "./read_texture.mjs";
 const TEXTURES = new URL("../pack/Textures/", import.meta.url);
 const MESHES = new URL("../pack/Meshes/", import.meta.url);
 
-/** Our own textures. The converted blade texture comes from the games themselves. */
+/** My own textures. The converted blade texture comes from the games themselves. */
 export const ownTextures = Object.fromEntries(
   readdirSync(TEXTURES)
     .filter((name) => /^ROHSTAHL_.*\.TGA$/.test(name) && name !== "ROHSTAHL_BLADES.TGA")
