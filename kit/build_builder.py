@@ -29,7 +29,7 @@ from rohstahl.textures import BLADES_SHEET, FITTINGS_SHEET
 MODULES = [
     "german.js", "german_names.js", "language.js", "bytes.js", "sword.js", "model_file.js", "item_script.js",
     "zip_file.js", "texture_file.js", "link.js", "collection.js", "readme.js", "package.js", "converted_model.js",
-    "converted_texture.js", "game_archive.js", "player_mod.js",
+    "converted_texture.js", "game_archive.js", "player_mod.js", "panels.js",
     "textures.js", "viewer.js", "webgl_painter.js", "software_painter.js", "acceleration.js", "main.js",
 ]
 TEXTURES_LOADED = 0.6  # how far the loading screen is after the classic textures

@@ -5,6 +5,7 @@ import { GERMAN } from "../../builder/source/german.js";
 const HOMEPAGE_GERMAN = {
   "Rohstahl: swords for Gothic 1 and Gothic II": "Rohstahl: Schwerter für Gothic 1 und Gothic II",
   "Swords": "Schwerter",
+  "Show": "Zeigen",
   "Sword builder": "Schwertbauer",
   "Get them into your game": "Ab ins Spiel damit",
   "What is our own": "Was von uns ist",

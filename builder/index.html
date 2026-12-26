@@ -23,43 +23,44 @@
 :root {
   color-scheme: dark;
   --background: #131110;
+  --stage: #181513;
   --card: #1c1917;
+  --raised: #1f1b18;
   --text: #ece6da;
   --quiet: #aca294;
   --line: #36302a;
+  --chosen: #33261a;
   --ember: #e39a45;
   --heading: "Rohstahl Heading", Georgia, serif;
+  --side: clamp(16px, 2.8vw, 40px);
+  --top: 68px; /* height of the bar at the top */
 }
 
 * { box-sizing: border-box; }
-[hidden] { display: none !important; }
+[hidden],
+[data-view="gallery"] .in-work,
+[data-view="work"] .in-gallery { display: none !important; }
+
+html {
+  scroll-padding-top: calc(var(--top) + 76px); /* keeps what has the focus below the bars */
+  scrollbar-gutter: stable; /* so that nothing moves when the loading screen goes */
+}
 
 body {
   margin: 0;
   background: var(--background);
   color: var(--text);
-  font: 15px/1.5 system-ui, sans-serif;
+  font: 15px/1.45 system-ui, sans-serif;
 }
 
-header, main, footer {
-  max-width: 1500px;
-  margin: auto;
-  padding: 0 24px;
-}
+h1, h2, h3 { margin: 0; font-family: var(--heading); font-weight: 400; line-height: 1.2; }
+h1 { font-size: 26px; }
+h2 { font-size: 24px; }
+h3 { font-size: 17px; }
+p { color: var(--quiet); }
+a { color: var(--ember); }
+svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 24px;
-  padding-top: 18px;
-  padding-bottom: 12px;
-}
-
-h1, h2 { font-family: var(--heading); font-weight: 400; line-height: 1.2; }
-h1 { font-size: 28px; margin: 0; }
-h2 { font-size: 17px; margin: 26px 0 10px; }
-header p, footer p { margin: 0; color: var(--quiet); }
 /* Loading screen: a sword in the dark. --done says how much of it can be seen. */
 
 @property --done { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
@@ -79,58 +80,30 @@ header p, footer p { margin: 0; color: var(--quiet); }
 #loading .dark { filter: brightness(0.13); }
 #loading .bright { mask-image: linear-gradient(90deg, #000 calc(var(--done) * 1.25 - 25%), transparent calc(var(--done) * 1.25)); }
 
-/* Note about missing 3D acceleration */
+/* Buttons and fields */
 
-#acceleration { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin-top: 12px; padding: 10px 14px; border-left: 3px solid var(--ember); background: var(--card); }
-#acceleration p { margin: 0; }
-#acceleration summary { color: var(--ember); cursor: pointer; }
-#acceleration details[open] { order: 1; flex-basis: 100%; }
-#acceleration ul { margin: 8px 0 4px; padding-left: 20px; color: var(--quiet); }
-#acceleration button { margin-left: auto; padding: 3px 10px; font-size: 13.5px; }
-
-#links { display: flex; align-items: center; gap: 18px; margin-left: auto; }
-#links a, #message a { color: var(--ember); }
-#links button { padding: 3px 10px; font-size: 13.5px; }
-
-footer { padding-top: 48px; padding-bottom: 40px; font-size: 13.5px; }
-
-/* The sword */
-
-#stage {
-  position: sticky;
-  top: 0;
-  z-index: 1;
-  height: clamp(190px, 38vh, 400px);
-  border-radius: 6px;
-  overflow: hidden;
-  background: radial-gradient(75% 95% at 50% 118%, #a8480f59, transparent), #181513;
-  box-shadow: 0 10px 18px -8px #000b;
-}
-
-#picture { display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
-#picture:active { cursor: grabbing; }
-#facts { position: absolute; left: 16px; bottom: 10px; margin: 0; color: var(--quiet); pointer-events: none; }
-#views { position: absolute; right: 12px; bottom: 10px; display: flex; gap: 8px; }
-
-/* Controls */
-
-button, select, input {
+button, summary, input {
   font: inherit;
   color: var(--text);
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 4px;
-  padding: 8px 14px;
+  padding: 10px 18px;
 }
 
-button { cursor: pointer; transition: border-color 0.15s, background 0.15s; }
-button:hover { border-color: #7a6a56; }
-button[aria-pressed="true"] { border-color: var(--ember); background: #3a2a1a; color: #ffc98a; }
+button, summary { cursor: pointer; transition: border-color 0.15s, background 0.15s, color 0.15s; }
+button:hover, summary:hover { border-color: #7a6a56; }
+button[aria-pressed="true"] { border-color: var(--ember); background: var(--chosen); color: #ffd9a8; }
 button.main { background: var(--ember); border-color: var(--ember); color: #1b1008; font-weight: 600; }
 button.main:hover { background: #f0ae5f; }
+button.quiet { padding: 10px 12px; border-color: transparent; background: none; color: #c5bbac; }
+button.quiet:hover { color: var(--text); background: #ffffff0a; }
 button:disabled { opacity: 0.6; cursor: default; }
+input[type="range"] { padding: 0; }
+input:is([type="range"], [type="radio"], [type="checkbox"]) { accent-color: var(--ember); }
 :focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
-#views button { padding: 4px 10px; font-size: 13.5px; }
+h2:focus { outline: none; } /* only a place to continue from, after the view has changed */
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
 
 /* A button that is at work: a ring turns in front of its text. */
 button[aria-busy="true"]::before {
@@ -147,109 +120,241 @@ button[aria-busy="true"]::before {
 }
 @keyframes turn { to { transform: rotate(1turn); } }
 
-#actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0 22px; }
-#actions label { color: var(--quiet); }
-#actions select { margin-left: 8px; }
-#message { flex-basis: 100%; margin: 0; color: #ffc98a; }
-#message:empty { display: none; }
+/* The bar at the top */
 
-#tabs { display: flex; flex-wrap: wrap; gap: 4px 26px; border-bottom: 1px solid var(--line); }
-#tabs button {
-  padding: 8px 0;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  border-radius: 0;
-  background: none;
-  color: var(--quiet);
-  font: 17px/1.4 var(--heading);
-}
-#tabs button:hover { color: var(--text); }
-#tabs button[aria-selected="true"] { color: var(--text); border-color: var(--ember); }
-
-.setting { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 20px; color: var(--quiet); }
-.setting input[type="range"] { width: min(420px, 55vw); padding: 0; accent-color: var(--ember); }
-.setting output { min-width: 52px; color: var(--text); font-variant-numeric: tabular-nums; }
-.choices { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
-
-#filter { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 16px; }
-#filter .choices { gap: 6px; margin: 0; }
-#filter button { padding: 4px 12px; font-size: 13.5px; }
-.nothing { color: var(--quiet); }
-
-/* Shapes and surfaces to choose from */
-
-.shapes, .surfaces { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); }
-.shapes.long { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
-.surfaces.wide { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
-.shapes button, .surfaces button {
+#top {
+  position: sticky;
+  top: 0;
+  z-index: 3;
   display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 8px;
-  font-size: 13.5px;
-  line-height: 1.3;
-  text-align: left;
+  align-items: center;
+  gap: 8px 20px;
+  min-height: var(--top);
+  padding: 8px var(--side);
+  background: var(--background);
 }
-.surfaces h3 { grid-column: 1 / -1; margin: 10px 0 0; color: var(--quiet); font-size: 14px; font-weight: 400; }
-.shapes button, .surfaces button { position: relative; }
-.shapes small, .surfaces small {
+#home { color: var(--text); text-decoration: none; }
+#current { display: flex; flex: 1; align-items: center; gap: 8px; min-width: 0; }
+#current h2 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#to-gallery { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+#tools { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+#tools > button { white-space: nowrap; }
+#open-download svg { display: none; width: 20px; height: 20px; }
+
+/* Menus */
+
+.menu { position: relative; }
+.menu summary { display: flex; align-items: center; gap: 8px; list-style: none; border-color: transparent; background: none; color: #c5bbac; white-space: nowrap; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary svg { width: 20px; height: 20px; stroke-width: 3.4; }
+.menu summary:hover, .menu[open] summary { color: var(--text); background: #ffffff0a; }
+.menu > div {
   position: absolute;
-  right: 6px;
-  top: 6px;
-  padding: 0 6px;
-  border-radius: 3px;
-  background: #14110fd9;
-  color: #ffc98a;
-  font-size: 12px;
+  right: 0;
+  top: calc(100% + 4px);
+  z-index: 4;
+  display: grid;
+  width: 270px;
+  padding: 8px;
+  border: 1px solid #453d35;
+  border-radius: 6px;
+  background: var(--raised);
+  box-shadow: 0 18px 40px #000a;
 }
-.shapes img { width: 100%; height: 88px; object-fit: contain; }
-.shapes.long img { height: 46px; }
-.surfaces i { display: block; width: 100%; height: 58px; border-radius: 3px; background-repeat: no-repeat; }
+.menu > div > button { text-align: left; }
+#high-res[aria-pressed]::after { content: ""; float: right; width: 6px; height: 11px; margin: 2px 6px 0 0; border: solid var(--ember); border-width: 0 2px 2px 0; rotate: 45deg; opacity: 0; }
+#high-res[aria-pressed="true"] { border-color: transparent; background: none; color: var(--text); }
+#high-res[aria-pressed="true"]::after { opacity: 1; }
+.filter summary::after { content: ""; width: 7px; height: 7px; margin: -4px 0 0 2px; border: solid; border-width: 0 2px 2px 0; rotate: 45deg; }
+.filter summary.is-used { color: #ffc98a; }
+.filter > div { gap: 16px; width: min(340px, 90vw); padding: 16px; }
+.filter .choices button { padding: 7px 12px; }
 
-/* Collection */
+/* The gallery */
 
-.swords { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin-bottom: 14px; }
+#gallery { max-width: 1500px; margin: auto; padding: 24px var(--side) 0; }
+.head { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 12px; }
+.head > :first-child { flex: 1 1 260px; }
+#gallery .head { align-items: end; margin-bottom: 24px; }
+#gallery h2 { font-size: clamp(27px, 3vw, 38px); }
+#gallery .head p { margin: 8px 0 0; font-size: 17px; }
+#gallery .nothing { padding: 40px 0; }
+#size { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-right: 8px; color: #c5bbac; }
+#size input { width: 120px; }
+#finished { grid-template-columns: repeat(var(--columns, 3), minmax(0, 1fr)); }
+#download-all { display: block; margin: 20px auto 0; }
+
+.swords { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); }
 .swords > div { position: relative; }
 .swords > div > button:first-child {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+  display: grid;
+  gap: 1px;
   width: 100%;
-  padding: 10px 10px 12px;
-  font-size: 13.5px;
+  height: 100%;
+  padding: 14px 16px;
+  border-color: #2b2622;
+  color: var(--quiet);
   text-align: left;
 }
-.swords img { width: 100%; height: 62px; object-fit: contain; }
-.swords .collected > button:first-child { border-color: var(--ember); }
-.swords .toggle { position: absolute; right: 8px; bottom: 7px; padding: 2px 10px; font-size: 13px; }
-#collection p { color: var(--quiet); }
+.swords > div > button:first-child:hover { border-color: #7a6a56; }
+.swords img { width: 100%; aspect-ratio: 4; height: auto; margin-bottom: 8px; object-fit: contain; }
+.swords b { padding-right: 44px; color: var(--text); font: 18px/1.3 var(--heading); }
+.swords .toggle { position: absolute; right: 8px; bottom: 10px; width: 44px; height: 44px; padding: 0; }
+.swords .toggle::before, .swords .toggle::after { content: ""; position: absolute; left: 14px; top: 20px; width: 14px; height: 2px; background: currentColor; }
+.swords .toggle::after { rotate: 90deg; }
+.swords .collected .toggle { color: var(--ember); }
+.swords .collected .toggle::before { display: none; }
+.swords .collected .toggle::after { left: 17px; top: 13px; width: 7px; height: 13px; border: solid; border-width: 0 2px 2px 0; background: none; rotate: 45deg; }
 
-/* Stats */
+/* The workbench: the sword on the left, everything to choose on the right */
 
-#details table { margin-top: 22px; border-collapse: collapse; }
+#work { display: grid; grid-template-columns: clamp(360px, 33vw, 520px) minmax(0, 1fr); }
+#stage {
+  position: sticky;
+  top: var(--top);
+  z-index: 1;
+  height: max(500px, 100vh - var(--top));
+  height: max(500px, 100dvh - var(--top));
+  overflow: hidden;
+  background: radial-gradient(75% 95% at 50% 118%, #a8480f59, transparent), var(--stage);
+}
+#picture { position: relative; display: block; width: 100%; height: calc(100% - 68px); cursor: grab; touch-action: pan-y; }
+#picture:active { cursor: grabbing; }
+
+#parts button { border: 0; background: none; color: #d6ccbc; font: 18px/1.25 var(--heading); text-align: left; }
+#parts button:hover { color: #fff; }
+#parts button[aria-pressed="true"] { color: var(--ember); }
+#parts small { display: block; overflow: hidden; color: var(--quiet); font: 14px/1.3 system-ui, sans-serif; text-overflow: ellipsis; }
+.is-upright #parts button { position: absolute; left: 60%; right: 0; padding: 3px 10px 5px 10px; translate: 0 -14px; }
+.is-upright #parts [data-part="details"] { top: 32px; }
+#lines i { position: absolute; display: none; height: 1px; background: #6d6254; transform-origin: 0 50%; }
+.is-upright #lines i { display: block; }
+#lines .is-chosen { background: var(--ember); }
+
+#about { position: absolute; left: 16px; bottom: 16px; font-size: 14px; }
+#facts { margin: 0; }
+#acceleration { padding: 6px 0 0; }
+#change-view { position: absolute; right: 8px; bottom: 6px; }
+
+#choices { padding: 14px var(--side) 0; }
+#choices > .head { min-height: 46px; }
+#choices > .head h2 { font-size: 28px; }
+.setting { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; min-height: 46px; margin: 6px 0 4px; color: var(--quiet); }
+.setting input[type="range"] { width: min(360px, 45vw); }
+.setting output { min-width: 52px; color: var(--text); font-variant-numeric: tabular-nums; }
+
+.lists { position: sticky; top: var(--top); z-index: 2; display: flex; gap: 4px 30px; margin-bottom: 14px; padding-top: 6px; border-bottom: 1px solid var(--line); background: var(--background); }
+.lists button { padding: 8px 0 10px; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; color: var(--quiet); text-align: left; }
+.lists button:hover { color: var(--text); }
+.lists button span { display: block; color: var(--quiet); }
+.lists button[aria-pressed="true"] { border-color: var(--ember); background: none; color: var(--text); }
+.nothing { grid-column: 1 / -1; }
+
+.shapes, .surfaces { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+.shapes.long { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+.shapes button, .surfaces button { display: flex; flex-direction: column; gap: 6px; padding: 10px; border-color: #2b2622; line-height: 1.3; text-align: left; }
+.shapes button:hover, .surfaces button:hover { border-color: #7a6a56; }
+.shapes button[aria-pressed="true"], .surfaces button[aria-pressed="true"] { border-color: var(--ember); }
+.shapes img { width: 100%; height: 96px; object-fit: contain; }
+.shapes.long img { height: 60px; }
+.surfaces h3 { grid-column: 1 / -1; margin-top: 10px; color: var(--quiet); font: 15px/1.4 system-ui, sans-serif; }
+.surfaces h3:first-child { margin-top: 0; }
+.surfaces i { display: block; width: 100%; height: 58px; border-radius: 3px; background-repeat: no-repeat; }
+#lower-half { margin-top: 20px; }
+#lower-half > h3 { margin: 28px 0 12px; }
+#lower-half > .choices { margin-bottom: 14px; }
+
+#details { max-width: 720px; }
+#details .field { display: block; margin: 12px 0 6px; color: var(--quiet); }
+#details #sword-name { width: 100%; }
+#details table { width: 100%; margin: 26px 0 16px; border-collapse: collapse; }
 #details th { padding: 4px 12px 4px 0; color: var(--quiet); font-weight: 400; text-align: left; }
 #details td { padding: 4px 12px 4px 0; }
-#details td input { width: 104px; }
-#details p { color: var(--quiet); max-width: 62ch; }
+#details td input { width: 100%; padding: 10px 12px; }
+#details p { max-width: 62ch; margin: 8px 0; }
 code { color: var(--text); overflow-wrap: anywhere; }
 
-@media (max-width: 700px) {
-  header, main, footer { padding-left: 14px; padding-right: 14px; }
-  #stage { height: 210px; }
-  #facts { top: 8px; bottom: auto; } /* the buttons need the whole width */
-  #actions { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 8px; }
-  #actions button { padding: 8px 6px; font-size: 14px; }
-  #actions label { display: flex; flex-direction: column; gap: 2px; font-size: 13.5px; }
-  #actions select { width: 100%; margin: 0; padding: 7px 8px; }
-  #actions #download, #message { grid-column: 1 / -1; }
+/* Dialogs and messages */
+
+dialog { width: min(620px, 100vw - 24px); max-height: calc(100vh - 24px); padding: 28px; border: 1px solid #453d35; border-radius: 6px; background: var(--raised); color: var(--text); box-shadow: 0 18px 60px #000c; }
+dialog::backdrop { background: #000000b3; }
+dialog form { float: right; margin: -10px -12px 0 8px; }
+.close { width: 44px; height: 44px; padding: 0 !important; }
+dialog ul { padding-left: 20px; color: var(--quiet); }
+dialog li + li { margin-top: 8px; }
+dialog.side { width: min(440px, 100vw); height: 100vh; height: 100dvh; max-height: none; margin: 0 0 0 auto; border-width: 0 0 0 1px; border-radius: 0; }
+.side .swords { margin: 16px 0; grid-template-columns: 1fr; }
+.side .swords img { aspect-ratio: auto; height: 64px; margin-bottom: 4px; }
+.side .collected .toggle { color: var(--quiet); }
+.side .collected .toggle::before { display: block; rotate: 45deg; }
+.side .collected .toggle::after { left: 14px; top: 20px; width: 14px; height: 2px; border: 0; background: currentColor; rotate: -45deg; }
+.side > button { width: 100%; }
+#collection-actions { display: grid; gap: 8px; margin-bottom: 8px; }
+
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 10px; }
+.cards label { display: grid; gap: 4px; align-content: start; padding: 16px; border: 1px solid var(--line); border-radius: 4px; background: var(--card); cursor: pointer; }
+.cards label:hover { border-color: #7a6a56; }
+.cards label:has(:checked) { border-color: var(--ember); background: var(--chosen); }
+.cards label:has(:focus-visible) { outline: 2px solid var(--ember); outline-offset: 2px; }
+.cards input { position: absolute; opacity: 0; }
+.cards span { color: var(--quiet); }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; }
+.check input { flex: none; width: 20px; height: 20px; }
+#download-message { color: #ffc98a; }
+#download-message:empty { display: none; }
+.actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+.actions .quiet { margin: 0 auto 0 -12px; }
+
+#message { position: fixed; inset: auto 16px 24px; z-index: 5; display: none; width: fit-content; max-width: min(560px, 100vw - 32px); margin: 0 auto; padding: 12px 18px; border: 1px solid #7a6a56; border-radius: 4px; background: #2a231d; color: var(--text); box-shadow: 0 10px 30px #000a; }
+#message.is-shown { display: block; }
+
+footer { padding: 48px var(--side) 40px; font-size: 14px; }
+footer p { max-width: 110ch; margin: 0 auto; }
+
+@media (max-width: 1240px) {
+  #parts button { font-size: 16px; }
+}
+
+/* Phones and narrow windows: the sword lies on top, its parts are a row below it */
+
+@media (max-width: 860px) {
+  :root { --top: 60px; }
+  html { scroll-padding-top: 290px; }
+  #top { gap: 4px; }
+  #tools { gap: 2px; }
+  #tools button { padding: 10px; }
+  #tools .menu { position: static; }
+  #tools .menu > div { right: var(--side); top: calc(100% - 4px); }
+  [data-view="work"] h1, #to-gallery span { display: none; }
+  #open-download { display: grid; place-items: center; width: 48px; height: 44px; margin-left: 4px; }
+  #open-download svg { display: block; }
+  #open-download span { display: none; }
+  #current h2 { font-size: 18px; }
+  #to-gallery { width: 44px; height: 44px; justify-content: center; margin-left: -12px; }
+  #work { display: block; }
+  #stage { height: auto; }
+  #picture { height: 170px; }
+  #parts { display: flex; gap: 22px; padding: 0 var(--side); overflow-x: auto; border-bottom: 1px solid var(--line); scrollbar-width: none; }
+  #parts button { flex: none; order: 1; padding: 10px 0; border-bottom: 2px solid transparent; border-radius: 0; font-size: 16px; }
+  #parts [data-part="details"] { order: 2; }
+  #parts button[aria-pressed="true"] { border-color: var(--ember); color: var(--text); }
+  #parts small { display: none; }
+  #facts { display: none; }
+  #about { top: 4px; bottom: auto; }
+  #change-view { top: 0; bottom: auto; }
+  #choices > .head h2 { flex-basis: 0; font-size: 22px; }
+  .lists { position: static; gap: 4px 22px; }
   .shapes.long { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
   .shapes, .surfaces { grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); }
+  .shapes img { height: 76px; }
+  .shapes.long img { height: 46px; }
   #details table, #details tbody { display: block; }
   #details thead { display: none; }
   #details tr { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-bottom: 18px; }
   #details tr th { grid-column: 1 / -1; color: var(--text); }
-  #details td::before { content: attr(data-label); display: block; color: var(--quiet); font-size: 13.5px; }
-  #details td input { width: 100%; }
+  #details td::before { content: attr(data-label); display: block; color: var(--quiet); font-size: 14px; }
+  dialog { padding: 20px; }
+  .cards { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -257,7 +362,7 @@ code { color: var(--text); overflow-wrap: anywhere; }
 }
 </style>
 </head>
-<body class="is-loading">
+<body class="is-loading" data-view="gallery">
 <div id="loading" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100">
   <img class="dark" src="data:image/webp;base64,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" alt="">
   <img class="bright" src="data:image/webp;base64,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" alt="">
@@ -290,156 +395,201 @@ const loading = {
   },
 };
 </script>
-<header>
-  <h1>Rohstahl</h1>
-  <p>Sword builder for Gothic 1 and Gothic II. Build swords or take finished ones, and download them together.</p>
-  <nav id="links">
-    <a id="home" href="../index.html">All swords</a>
-    <button id="language"></button>
-  </nav>
+<header id="top">
+  <h1><a id="home" href="../index.html" title="To the homepage">Rohstahl</a></h1>
+  <div id="current" class="in-work">
+    <button id="to-gallery" class="quiet">
+      <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 4 7l5 5"/></svg>
+      <span>Other swords</span>
+    </button>
+    <h2 id="current-name" tabindex="-1"></h2>
+  </div>
+  <div id="tools">
+    <details class="menu">
+      <summary aria-label="More" title="More"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h.01M10 10h.01M16 10h.01"/></svg></summary>
+      <div>
+        <button class="quiet surprise in-work" data-closes>Surprise me</button>
+        <button id="copy-link" class="quiet in-work" data-closes>Copy link to this sword</button>
+        <button id="high-res" class="quiet" aria-pressed="false" title="All textures in more detail. Without it they look like those of the games. Downloads have their own setting.">High-res textures</button>
+        <button id="language" class="quiet"></button>
+      </div>
+    </details>
+    <button id="open-collection" class="quiet"></button>
+    <button id="save" class="in-work" hidden>Save changes</button>
+    <button id="open-download" class="main in-work" aria-label="Download"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v8M3.5 6 7 9.5 10.5 6M1.5 13h11"/></svg><span>Download</span></button>
+  </div>
 </header>
 
 <main>
-  <section id="stage" aria-label="Your sword">
-    <canvas id="picture" role="img" aria-label="3D view of your sword"></canvas>
-    <p id="facts"></p>
-    <div id="views">
-      <button id="high-res" aria-pressed="false" title="All textures in more detail. Without it they look like those of the games. Downloads have their own setting.">High-res textures</button>
-      <button id="side-view">Side view</button>
-      <button id="hilt-view">Hilt</button>
-    </div>
-  </section>
-
-  <div id="acceleration" hidden>
-    <p>This browser draws without 3D acceleration, so turning a sword can be slow.</p>
-    <details>
-      <summary>How to switch it on</summary>
-      <ul>
-        <li>Chrome and Edge: open Settings, System, switch on “Use graphics acceleration when available” and restart the browser.</li>
-        <li>Firefox: open Settings, General, Performance, tick “Use recommended performance settings” and restart the browser.</li>
-        <li>If that does not help, a newer driver for the graphics card may. The builder works without it, too.</li>
-      </ul>
-    </details>
-    <button id="hide-acceleration">Hide</button>
-  </div>
-
-  <div id="actions">
-    <label>Start from
-      <select id="starting-point"></select>
-    </label>
-    <button id="surprise">Surprise me</button>
-    <button id="copy-link">Copy link to this sword</button>
-    <button id="add" class="main">Add to collection</button>
-    <button id="download">Download this sword</button>
-    <label>Download is for
-      <select id="purpose">
-        <option value="play">playing the game</option>
-        <option value="mod">making mods</option>
-      </select>
-    </label>
-    <label>Textures in it
-      <select id="download-textures">
-        <option value="classic">like the games</option>
-        <option value="high-res">high-res</option>
-      </select>
-    </label>
-    <p id="message" role="status"></p>
-  </div>
-
-  <nav id="tabs" role="tablist" aria-label="Parts">
-    <button role="tab" id="tab-blade" aria-controls="blade">Blade</button>
-    <button role="tab" id="tab-guard" aria-controls="guard">Guard</button>
-    <button role="tab" id="tab-grip" aria-controls="grip">Grip</button>
-    <button role="tab" id="tab-pommel" aria-controls="pommel">Pommel</button>
-    <button role="tab" id="tab-details" aria-controls="details">Name and stats</button>
-    <button role="tab" id="tab-collection" aria-controls="collection">Collection</button>
-  </nav>
-
-  <div id="filter" role="group" aria-label="Show">
-    <div class="choices" id="hand-filter"></div>
-    <div class="choices" id="style-filter"></div>
-  </div>
-
-  <section role="tabpanel" id="blade" aria-labelledby="tab-blade">
-    <div class="setting">
-      <label for="blade-length">Length</label>
-      <input type="range" id="blade-length" min="35" max="130" step="1">
-      <output id="blade-length-value" for="blade-length"></output>
-      <button id="original-length">Original length</button>
-    </div>
-    <h2>Shape</h2>
-    <div class="shapes long" id="blade-shapes"></div>
-    <p class="nothing" hidden>Nothing fits both choices.</p>
-    <h2>Steel</h2>
-    <div class="surfaces" id="blade-surfaces"></div>
-  </section>
-
-  <section role="tabpanel" id="guard" aria-labelledby="tab-guard" hidden>
-    <h2>Shape</h2>
-    <div class="shapes" id="guard-shapes"></div>
-    <p class="nothing" hidden>Nothing fits both choices.</p>
-    <h2>Material</h2>
-    <div class="surfaces wide" id="guard-surfaces"></div>
-  </section>
-
-  <section role="tabpanel" id="grip" aria-labelledby="tab-grip" hidden>
-    <h2>Length</h2>
-    <div class="choices" id="grip-lengths"></div>
-    <h2>Shape</h2>
-    <div class="shapes long" id="grip-shapes"></div>
-    <p class="nothing" hidden>Nothing fits both choices.</p>
-    <h2>Wrapping</h2>
-    <div class="surfaces" id="grip-surfaces"></div>
-    <div id="halves">
-    <h2>Lower half</h2>
-    <div class="choices" id="grip-halves"></div>
-    <div id="lower-half">
-      <div class="surfaces" id="second-surfaces"></div>
-      <h2>Ring between the halves</h2>
-      <div class="choices" id="no-ring"></div>
-      <div class="surfaces wide" id="ring-surfaces"></div>
-    </div>
-    </div>
-  </section>
-
-  <section role="tabpanel" id="pommel" aria-labelledby="tab-pommel" hidden>
-    <h2>Shape</h2>
-    <div class="shapes" id="pommel-shapes"></div>
-    <p class="nothing" hidden>Nothing fits both choices.</p>
-    <h2>Material</h2>
-    <div class="surfaces wide" id="pommel-surfaces"></div>
-  </section>
-
-  <section role="tabpanel" id="details" aria-labelledby="tab-details" hidden>
-    <div class="setting">
-      <label for="sword-name">Name in the game</label>
-      <input type="text" id="sword-name" maxlength="40" autocomplete="off">
-      <span>File and script name: <code id="item-name"></code></span>
-    </div>
-    <table>
-      <thead><tr><th></th><th>Damage</th><th>Strength needed</th><th>Value</th><th>Range</th></tr></thead>
-      <tbody id="stats"></tbody>
-    </table>
-    <p>The numbers are suggestions taken from the sword you started from. Adjust them as you like.</p>
-  </section>
-
-  <section role="tabpanel" id="collection" aria-labelledby="tab-collection" hidden>
-    <h2>Your collection</h2>
-    <p id="empty">Nothing here yet. Add the sword above, or finished ones from the list below.</p>
-    <div class="choices" id="collection-actions">
-      <button id="download-collection" class="main"></button>
-      <button id="clear">Remove all</button>
-    </div>
-    <div class="swords" id="collected"></div>
-    <h2>Finished swords</h2>
-    <div class="choices">
-      <button id="download-all"></button>
-      <button id="add-all">Add all to the collection</button>
+  <section id="gallery" class="in-gallery" aria-labelledby="gallery-title">
+    <div class="head">
+      <div>
+        <h2 id="gallery-title" tabindex="-1">Which sword would you like?</h2>
+        <p>Take a finished one for Gothic 1 and Gothic II as it is, or swap its parts and build your own.</p>
+      </div>
+      <label id="size">Size <input type="range" id="gallery-size" min="1" max="4" step="1" value="1"></label>
+      <details class="menu filter">
+        <summary></summary>
+        <div>
+          <div class="choices" data-filters="hand" role="group" aria-label="Hands"></div>
+          <div class="choices" data-filters="style" role="group" aria-label="Style"></div>
+        </div>
+      </details>
+      <button class="surprise">Surprise me</button>
     </div>
     <div class="swords" id="finished"></div>
     <p class="nothing" hidden>Nothing fits both choices.</p>
+    <button id="download-all" class="quiet"></button>
   </section>
+
+  <div id="work" class="in-work">
+    <section id="stage" aria-label="Your sword">
+      <div id="lines" aria-hidden="true"></div>
+      <canvas id="picture" role="img" aria-label="3D view of your sword"></canvas>
+      <nav id="parts" aria-label="Parts"></nav>
+      <div id="about">
+        <p id="facts"></p>
+        <button id="acceleration" class="quiet" hidden>Turning is slow?</button>
+      </div>
+      <button id="change-view" class="quiet"></button>
+    </section>
+
+    <div id="choices">
+      <div class="head">
+        <h2 id="part-title"></h2>
+        <details class="menu filter" id="part-filter">
+          <summary></summary>
+          <div>
+            <div class="choices" data-filters="hand" role="group" aria-label="Hands"></div>
+            <div class="choices" data-filters="style" role="group" aria-label="Style"></div>
+          </div>
+        </details>
+      </div>
+
+      <section id="blade" aria-label="Blade">
+        <div class="setting">
+          <label for="blade-length">Length</label>
+          <input type="range" id="blade-length" min="35" max="130" step="1">
+          <output id="blade-length-value" for="blade-length"></output>
+          <button id="original-length" class="quiet">Original length</button>
+        </div>
+        <div class="lists">
+          <button data-list="blade-shape-list">Shape <span></span></button>
+          <button data-list="blade-surface-list">Steel <span></span></button>
+        </div>
+        <div id="blade-shape-list">
+          <div class="shapes long" id="blade-shapes"></div>
+          <p class="nothing" hidden>Nothing fits both choices.</p>
+        </div>
+        <div id="blade-surface-list" hidden><div class="surfaces" id="blade-surfaces"></div></div>
+      </section>
+
+      <section id="guard" aria-label="Guard" hidden>
+        <div class="lists">
+          <button data-list="guard-shape-list">Shape <span></span></button>
+          <button data-list="guard-surface-list">Material <span></span></button>
+        </div>
+        <div id="guard-shape-list">
+          <div class="shapes" id="guard-shapes"></div>
+          <p class="nothing" hidden>Nothing fits this style.</p>
+        </div>
+        <div id="guard-surface-list" hidden><div class="surfaces" id="guard-surfaces"></div></div>
+      </section>
+
+      <section id="grip" aria-label="Grip" hidden>
+        <div class="setting">
+          <span>Length</span>
+          <div class="choices" id="grip-lengths"></div>
+        </div>
+        <div class="lists">
+          <button data-list="grip-shape-list">Shape <span></span></button>
+          <button data-list="grip-surface-list">Wrapping <span></span></button>
+          <button data-list="halves" id="open-halves">Lower half <span></span></button>
+        </div>
+        <div id="grip-shape-list">
+          <div class="shapes long" id="grip-shapes"></div>
+          <p class="nothing" hidden>Nothing fits this style.</p>
+        </div>
+        <div id="grip-surface-list" hidden><div class="surfaces" id="grip-surfaces"></div></div>
+        <div id="halves" hidden>
+          <div class="choices" id="grip-halves"></div>
+          <div id="lower-half">
+            <div class="surfaces" id="second-surfaces"></div>
+            <h3>Ring between the halves</h3>
+            <div class="choices" id="no-ring"></div>
+            <div class="surfaces" id="ring-surfaces"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pommel" aria-label="Pommel" hidden>
+        <div class="lists">
+          <button data-list="pommel-shape-list">Shape <span></span></button>
+          <button data-list="pommel-surface-list">Material <span></span></button>
+        </div>
+        <div id="pommel-shape-list">
+          <div class="shapes" id="pommel-shapes"></div>
+          <p class="nothing" hidden>Nothing fits this style.</p>
+        </div>
+        <div id="pommel-surface-list" hidden><div class="surfaces" id="pommel-surfaces"></div></div>
+      </section>
+
+      <section id="details" aria-label="Name and stats" hidden>
+        <label class="field" for="sword-name">Name in the game</label>
+        <input type="text" id="sword-name" maxlength="40" autocomplete="off">
+        <p>File and script name: <code id="item-name"></code></p>
+        <table>
+          <thead><tr><th></th><th>Damage</th><th>Strength needed</th><th>Value</th><th>Range</th></tr></thead>
+          <tbody id="stats"></tbody>
+        </table>
+        <p>The numbers are suggestions taken from the sword you started from. Adjust them as you like.</p>
+      </section>
+    </div>
+  </div>
 </main>
+
+<dialog id="collection" class="side" aria-labelledby="collection-title">
+  <form method="dialog"><button class="quiet close" aria-label="Close" title="Close"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="m2 2 10 10M12 2 2 12"/></svg></button></form>
+  <h2 id="collection-title">Your collection</h2>
+  <p>Put swords aside here to download them together. Your browser remembers them.</p>
+  <button id="add" class="in-work"></button>
+  <div class="swords" id="collected"></div>
+  <p id="empty">Nothing here yet.</p>
+  <div id="collection-actions">
+    <button id="download-collection" class="main"></button>
+    <button id="clear" class="quiet">Remove all</button>
+  </div>
+  <button id="add-all" class="quiet"></button>
+</dialog>
+
+<dialog id="download-options" aria-labelledby="download-title">
+  <form method="dialog"><button class="quiet close" aria-label="Close" title="Close"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="m2 2 10 10M12 2 2 12"/></svg></button></form>
+  <h2 id="download-title"></h2>
+  <div class="cards" role="radiogroup" aria-labelledby="download-title">
+    <label><input type="radio" name="purpose" value="play"> <b>For playing</b> <span>A finished mod for Gothic 1 and Gothic II. A trader sells what is in it.</span></label>
+    <label><input type="radio" name="purpose" value="mod"> <b>For making mods</b> <span>Models, textures and item scripts as single files.</span></label>
+  </div>
+  <label class="check"><input type="checkbox" id="download-in-high-res"> High-res textures (otherwise like those of the games)</label>
+  <p id="download-message" role="status"></p>
+  <div class="actions">
+    <button id="add-instead" class="quiet in-work">Add to collection</button>
+    <button id="download" class="main">Download</button>
+  </div>
+</dialog>
+
+<dialog id="acceleration-help" aria-labelledby="acceleration-title">
+  <form method="dialog"><button class="quiet close" aria-label="Close" title="Close"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="m2 2 10 10M12 2 2 12"/></svg></button></form>
+  <h2 id="acceleration-title">Turning is slow?</h2>
+  <p>This browser draws without 3D acceleration. You can switch it on:</p>
+  <ul>
+    <li>Chrome and Edge: open Settings, System, switch on “Use graphics acceleration when available” and restart the browser.</li>
+    <li>Firefox: open Settings, General, Performance, tick “Use recommended performance settings” and restart the browser.</li>
+    <li>If that does not help, a newer driver for the graphics card may. The builder works without it, too.</li>
+  </ul>
+  <div class="actions"><button id="hide-acceleration" class="quiet">Do not show this again</button></div>
+</dialog>
+
+<p id="message" role="status" popover="manual"></p>
 
 <footer>
   <p>All shapes are our own. The materials under “As on the 25 swords” are based on textures of the games, which belong to THQ Nordic; all others are our own. This is a fan project and is not connected to Piranha Bytes or THQ Nordic.</p>
@@ -541,38 +691,36 @@ const GERMAN = {
   // the page
   "Rohstahl sword builder": "Rohstahl-Schwertbauer",
   "Loading": "Wird geladen",
-  "This browser draws without 3D acceleration, so turning a sword can be slow.":
-    "Dieser Browser zeichnet ohne 3D-Beschleunigung, deshalb kann das Drehen langsam sein.",
-  "How to switch it on": "So schaltest du sie ein",
+  "Turning is slow?": "Ruckelt es beim Drehen?",
+  "This browser draws without 3D acceleration. You can switch it on:":
+    "Dieser Browser zeichnet ohne 3D-Beschleunigung. So schaltest du sie ein:",
+  "Do not show this again": "Nicht mehr anzeigen",
+  "To the homepage": "Zur Homepage",
+  "Other swords": "Andere Schwerter",
+  "More": "Mehr",
+  "Close": "Schließen",
+  "Size": "Größe",
+  "Which sword would you like?": "Welches Schwert soll es sein?",
+  "Take a finished one for Gothic 1 and Gothic II as it is, or swap its parts and build your own.":
+    "Nimm ein fertiges für Gothic 1 und Gothic II, wie es ist, oder tausche Teile aus und baue dein eigenes.",
   "Chrome and Edge: open Settings, System, switch on “Use graphics acceleration when available” and restart the browser.":
     "Chrome und Edge: Öffne Einstellungen, System, schalte „Grafikbeschleunigung verwenden, falls verfügbar“ ein und starte den Browser neu.",
   "Firefox: open Settings, General, Performance, tick “Use recommended performance settings” and restart the browser.":
     "Firefox: Öffne Einstellungen, Allgemein, Leistung, setze den Haken bei „Empfohlene Leistungseinstellungen verwenden“ und starte den Browser neu.",
   "If that does not help, a newer driver for the graphics card may. The builder works without it, too.":
     "Hilft das nicht, dann vielleicht ein neuerer Treiber für die Grafikkarte. Der Schwertbauer funktioniert auch ohne.",
-  "Hide": "Ausblenden",
-  "Sword builder for Gothic 1 and Gothic II. Build swords or take finished ones, and download them together.":
-    "Schwertbauer für Gothic 1 und Gothic II. Baue Schwerter oder nimm fertige und lade alles zusammen herunter.",
-  "All swords": "Alle Schwerter",
   "Your sword": "Dein Schwert",
   "3D view of your sword": "3D-Ansicht deines Schwerts",
-  "High-res textures": "Hochauflösend",
+  "Enlarge the hilt": "Griff vergrößern",
+  "Whole sword": "Ganzes Schwert",
+  "High-res textures": "Hochauflösende Texturen",
   "All textures in more detail. Without it they look like those of the games. Downloads have their own setting.":
     "Alle Texturen mit mehr Details. Sonst sehen sie aus wie die der Spiele. Downloads haben eine eigene Einstellung.",
   "The textures could not be loaded: {problem}": "Die Texturen ließen sich nicht laden: {problem}",
-  "Side view": "Seitenansicht",
-  "Hilt": "Griff",
-  "Start from": "Beginnen mit",
-  "Choose a sword": "Schwert auswählen",
   "Surprise me": "Überrasch mich",
   "Copy link to this sword": "Link zum Schwert kopieren",
-  "Download this sword": "Dieses Schwert herunterladen",
-  "Download is for": "Download zum",
-  "playing the game": "Spielen",
-  "making mods": "Modden",
-  "Textures in it": "Texturen darin",
-  "like the games": "wie im Spiel",
-  "high-res": "hochauflösend",
+  "Save changes": "Änderungen speichern",
+  "Download": "Herunterladen",
   "Parts": "Teile",
   "Blade": "Klinge",
   "Guard": "Parierstange",
@@ -586,23 +734,32 @@ const GERMAN = {
   "Steel": "Stahl",
   "Material": "Material",
   "Wrapping": "Wicklung",
+  "As above": "Wie oben",
   "Lower half": "Untere Hälfte",
   "Ring between the halves": "Ring zwischen den Hälften",
   "Name in the game": "Name im Spiel",
   "File and script name:": "Name von Datei und Skript:",
+  "Damage {gothic1} / {gothic2}": "Schaden {gothic1} / {gothic2}",
   "The numbers are suggestions taken from the sword you started from. Adjust them as you like.":
     "Die Werte sind Vorschläge und stammen von dem Schwert, mit dem du begonnen hast. Ändere sie, wie du magst.",
   "Your collection": "Deine Sammlung",
-  "Nothing here yet. Add the sword above, or finished ones from the list below.":
-    "Noch nichts hier. Füge das Schwert oben hinzu oder fertige aus der Liste unten.",
+  "Put swords aside here to download them together. Your browser remembers them.":
+    "Lege hier Schwerter ab, um sie zusammen herunterzuladen. Dein Browser merkt sie sich.",
+  "Nothing here yet.": "Noch nichts hier.",
   "Remove all": "Alle entfernen",
-  "Finished swords": "Fertige Schwerter",
-  "Add all to the collection": "Alle zur Sammlung hinzufügen",
+  "For playing": "Zum Spielen",
+  "A finished mod for Gothic 1 and Gothic II. A trader sells what is in it.":
+    "Eine fertige Mod für Gothic 1 und Gothic II. Ein Händler verkauft, was darin ist.",
+  "For making mods": "Zum Modden",
+  "Models, textures and item scripts as single files.": "Modelle, Texturen und Item-Skripte als einzelne Dateien.",
+  "High-res textures (otherwise like those of the games)": "Hochauflösende Texturen (sonst wie in den Spielen)",
   "All shapes are our own. The materials under “As on the 25 swords” are based on textures of the games, which belong to THQ Nordic; all others are our own. This is a fan project and is not connected to Piranha Bytes or THQ Nordic.":
     "Alle Formen sind von uns. Die Materialien unter „Wie bei den 25 Schwertern“ beruhen auf Texturen der Spiele, die THQ Nordic gehören; alle anderen sind von uns. Das ist ein Fanprojekt ohne Verbindung zu Piranha Bytes oder THQ Nordic.",
 
   // filter
-  "Show": "Zeigen",
+  "Filter": "Filter",
+  "Hands": "Hände",
+  "Style": "Stil",
   "All": "Alle",
   "All styles": "Jeder Stil",
   "One-handed": "Einhänder",
@@ -614,6 +771,7 @@ const GERMAN = {
   "Jharkendar": "Jharkendar",
   "Horn and marsh": "Horn und Moor",
   "Nothing fits both choices.": "Nichts passt zu beidem.",
+  "Nothing fits this style.": "Nichts passt zu diesem Stil.",
 
   // choices
   "One hand": "Einhändig",
@@ -631,12 +789,6 @@ const GERMAN = {
   "Grip in one piece": "Heft aus einem Stück",
   "Two halves with a ring": "Zwei Hälften mit Ring",
   "No ring": "Kein Ring",
-  "New": "Neu",
-  "New designs": "Neue Entwürfe",
-  "Scrap": "Schrott",
-  "Common": "Gewöhnlich",
-  "Fine": "Edel",
-  "Master": "Meisterwerk",
   "Damage": "Schaden",
   "Strength needed": "Benötigte Stärke",
   "Value": "Wert",
@@ -646,8 +798,11 @@ const GERMAN = {
 
   // collection
   "Add to collection": "Zur Sammlung hinzufügen",
-  "Save changes in collection": "Änderungen in der Sammlung speichern",
-  "{name} is already in the collection.": "{name} ist schon in der Sammlung.",
+  "Remove from the collection": "Aus der Sammlung nehmen",
+  "Add {name}": "{name} hinzufügen",
+  "Add all {count} finished swords": "Alle {count} fertigen Schwerter hinzufügen",
+  "Download {name}": "{name} herunterladen",
+  "Download collection": "Sammlung herunterladen",
   "{name} is in the collection.": "{name} ist in der Sammlung.",
   "{name} is in the collection as {newName}, because the name was taken.":
     "{name} ist als {newName} in der Sammlung, weil der Name schon vergeben war.",
@@ -659,10 +814,6 @@ const GERMAN = {
   "Download collection ({count})": "Sammlung herunterladen ({count})",
   "Collection ({count})": "Sammlung ({count})",
   "Download all {count}": "Alle {count} herunterladen",
-  "Open and change it": "Öffnen und ändern",
-  "Look at it and use it as a start": "Ansehen und als Vorlage nehmen",
-  "Add": "Hinzufügen",
-  "Remove": "Entfernen",
 
   // messages
   "Link copied.": "Link kopiert.",
@@ -2345,6 +2496,53 @@ function writeTraderScript(itemNames, game) {
   return lines.join("\r\n");
 }
 
+// The small things that open on top of the page: menus, dialogs and short messages.
+
+const MESSAGE_TIME = 7000; // milliseconds
+
+let messageEnd; // the timer that takes the message away
+
+/** A menu closes with a click elsewhere, with Escape and with every button marked data-closes. */
+function connectMenus() {
+  const menus = [...document.querySelectorAll("details.menu")];
+  document.addEventListener("click", (event) => {
+    for (const menu of menus) if (!menu.contains(event.target) || event.target.closest("[data-closes]")) menu.open = false;
+  });
+  for (const menu of menus) {
+    menu.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !menu.open) return;
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    });
+  }
+}
+
+/** A dialog closes with Escape, with its own button and with a click beside it. */
+function connectDialogs() {
+  for (const dialog of document.querySelectorAll("dialog")) {
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+  }
+}
+
+/** Shows a message at the lower edge for a while, or until the next one. It is above dialogs, too. */
+function say(text, { stays = false } = {}) {
+  const message = document.getElementById("message");
+  hideMessage(message);
+  message.textContent = "";
+  message.showPopover?.();
+  message.classList.add("is-shown"); // for browsers without popovers
+  message.textContent = text;
+  if (!stays) messageEnd = setTimeout(() => hideMessage(message), MESSAGE_TIME);
+}
+
+function hideMessage(message) {
+  clearTimeout(messageEnd);
+  if (message.classList.contains("is-shown")) message.hidePopover?.();
+  message.classList.remove("is-shown");
+}
+
 // Loads the textures. There are two versions: classic ones, as coarse as those of the games, and high-res ones.
 /* global SHEET_IMAGES, HIGH_RES_SHEET_IMAGES */
 
@@ -2395,7 +2593,7 @@ class Viewer {
     this.canvas = canvas;
     this.painter = painter;
     this.box = null;
-    this.view = { turn: 0, tilt: 0, zoom: 1, shift: [0, 0], margin: 0.92 };
+    this.view = { turn: 0, tilt: 0, zoom: 1, along: 0, aside: 0, margin: 0.92 };
     this.useImages(images);
   }
 
@@ -2423,18 +2621,41 @@ class Viewer {
     this.draw();
   }
 
+  /** In a picture that is higher than wide, the sword stands with its tip up. */
+  get isUpright() {
+    return this.canvas.height > this.canvas.width;
+  }
+
+  /**
+   * `view.along` moves the sword towards its tip, so that the grip comes into the middle. `view.aside` moves an upright
+   * sword to the side. Both count from the middle of the picture (0) to its edge (1).
+   */
   draw() {
-    const { canvas, view, box } = this;
+    const { canvas, view, box, isUpright } = this;
     if (!box) return;
     // Big enough to fill the picture, but always in full sight.
-    const [width, height] = box.size;
-    const perPixel = view.margin * view.zoom * Math.min(canvas.width / width, canvas.height / height);
-    this.painter.paint({
+    const [length, width] = box.size;
+    const [pixelsAlong, pixelsAcross] = isUpright
+      ? [canvas.height, canvas.width * (1 - Math.abs(view.aside))]
+      : [canvas.width, canvas.height];
+    const perPixel = view.margin * view.zoom * Math.min(pixelsAlong / length, pixelsAcross / width);
+    const rotation = rotationBy(view.turn, view.tilt);
+    this.shown = {
       centre: box.centre,
-      rotation: rotationBy(view.turn, view.tilt),
+      rotation: isUpright ? standUp(rotation) : rotation,
       scale: [(2 * perPixel) / canvas.width, (2 * perPixel) / canvas.height],
-      shift: view.shift,
-    });
+      shift: isUpright ? [view.aside, view.along] : [view.along, 0],
+    };
+    this.painter.paint(this.shown);
+  }
+
+  /** Where a point of the sword is in the picture. Both numbers go from 0 to 1, from the left and from the top. */
+  locate(point) {
+    const { centre, rotation, scale, shift } = this.shown;
+    const [x, y, z] = toViewDirection(point).map((value, axis) => value - centre[axis]);
+    const across = rotation[0] * x + rotation[3] * y + rotation[6] * z;
+    const up = rotation[1] * x + rotation[4] * y + rotation[7] * z;
+    return [(across * scale[0] + shift[0] + 1) / 2, (1 - up * scale[1] - shift[1]) / 2];
   }
 }
 
@@ -2451,6 +2672,12 @@ function rotationBy(turn, tilt) {
     sinTurn * sinTilt, cosTilt, cosTurn * sinTilt,
     sinTurn * cosTilt, -sinTilt, cosTurn * cosTilt,
   ];
+}
+
+/** Adds a quarter turn to the left, so that the tip points up. */
+function standUp(rotation) {
+  const columns = [0, 3, 6].map((start) => rotation.slice(start, start + 3));
+  return columns.flatMap(([x, y, z]) => [-y, x, z]);
 }
 
 function boxAround(points) {
@@ -2788,6 +3015,7 @@ function createPainter(canvas, acceleration) {
 
 
 const GRIP_LENGTH_LABELS = { "one-hand": "One hand", "hand-and-a-half": "Hand and a half", "two-hand": "Two hands" };
+const PART_LABELS = { details: "Name and stats", blade: "Blade", guard: "Guard", grip: "Grip", pommel: "Pommel" };
 const STAT_LABELS = { damage: "Damage", strength: "Strength needed", value: "Value", range: "Range" };
 const GRIP_SHAPE_LABELS = { straight: "Straight", bottle: "Bottle", waisted: "Waisted", stick: "Stick" };
 const STYLE_LABELS = {
@@ -2798,6 +3026,10 @@ const HANDS = {
   long: { label: "Long and two-handed", fitsBlade: ({ length }) => length >= 80, gripLengths: ["hand-and-a-half", "two-hand"] },
 };
 const FIRST_SWORD = "Viper's Bite";
+const SMALLEST_CARD = 330; // pixels; the gallery starts with as many swords in a row as fit
+const CARD_GAP = 12; // as in style.css
+const GALLERY_PICTURE_SIZES = [480, 960, 1600]; // pixels
+const GALLERY_ADDRESS = "#tab=swords"; // anything without a sword in it opens the gallery
 const NINJA_ADDRESS = "https://github.com/szapp/Ninja/releases/latest";
 const OWN_LABEL = "Its own texture";
 const SURFACE_GROUPS = [
@@ -2821,10 +3053,17 @@ let isHighRes = false; // the classic textures arrive first
 let textureChange = Promise.resolve(); // the last change between them
 let isTurning = false; // while somebody turns the sword
 let camera; // takes the pictures of single parts
-const shapePictures = []; // { image, take }: the pictures on the shape buttons and how to take them
+// Pictures of shapes and finished swords: { image, take, sizes, drawnWith, size }. The last two say with which textures
+// and how wide a picture was taken. Those with `sizes` are taken again when they are shown larger.
+const pictures = [];
 let collection;
-let opened = null; // the sword of the collection that is being changed
-let swordPictures = new Map(); // by link, so that every sword has its picture taken only once
+let opened = null; // the sword of the collection that is being changed, as it is there
+let swordPictures = new Map(); // by link, so that every sword of the collection has its picture taken only once
+let view = "gallery"; // or "work"
+let galleryScroll = 0; // how far down the visitor was in the gallery
+let openPart = "blade"; // a key of PART_LABELS
+let partTriangles = {}; // the triangles of the sword by part
+let offered = null; // { swords, title }: what the dialog for downloads is open for
 
 const MOST_PIXELS = 9e6; // of the 3D view, so that large screens stay quick
 
@@ -2837,11 +3076,12 @@ async function start() {
   useLanguage(preferredLanguage(location.hash.slice(1), storage, navigator.language));
   document.title = translate(document.title);
   translatePage(document.documentElement);
-  connectLanguage(); // first, so that it works whatever happens later
+  connectMenus(); // first, so that the language can be changed whatever happens later
+  connectLanguage();
   try {
     await prepareBuilder();
   } catch (problem) {
-    $("message").textContent = translate("The builder could not start: {problem}", { problem: problem.message });
+    say(translate("The builder could not start: {problem}", { problem: problem.message }), { stays: true });
   }
   loading.finish();
 }
@@ -2850,31 +3090,70 @@ async function prepareBuilder() {
   images = await loadClassicImages((share) => loading.show(0.6 + 0.12 * share));
   acceleration = checkAcceleration(document.createElement("canvas"));
   viewer = createViewer($("picture"));
-  showAccelerationNotice();
+  camera = createViewer(document.createElement("canvas"));
   await loading.reach(0.75);
-  fillStartingPoints();
-  const link = new URLSearchParams(location.hash.slice(1)); // read first, because update writes a new link
-  sword = readAddress() ?? startFrom(FIRST_SWORD, DATA, currentLanguage());
+  const link = new URLSearchParams(location.hash.slice(1)); // read first, because later a new link is written
+  sword = startFrom(FIRST_SWORD, DATA, currentLanguage());
   collection = openCollection();
-  await drawChoices();
+  drawChoices();
+  drawParts();
+  drawFinished();
   drawFilter();
-  connectControls(link.get("tab") ?? "blade");
+  connectControls();
+  choosePart(link.get("tab") in PART_LABELS ? link.get("tab") : "blade");
+  followAddress();
+  await drawPictures({ isQuick: true, showProgress: (share) => loading.show(0.75 + 0.25 * share) });
   const wantsHighRes = (link.get("textures") ?? readSetting(storage, "textures")) !== "classic";
   if (wantsHighRes) useHighRes(true); // goes on in the background
-  update();
+  else drawPictures();
 }
 
 function createViewer(canvas) {
   return new Viewer(canvas, images, createPainter(canvas, acceleration));
 }
 
-/** Tells people who draw without a graphics card how to change that. They can hide it for good. */
-function showAccelerationNotice() {
-  $("acceleration").hidden = acceleration === "full" || readSetting(storage, "acceleration-notice") === "hidden";
-  $("hide-acceleration").addEventListener("click", () => {
-    $("acceleration").hidden = true;
-    saveSetting(storage, "acceleration-notice", "hidden");
-  });
+// --- gallery and workbench ---------------------------------------------------------------------
+
+/** The gallery with the finished swords is the start. The workbench is where a sword is changed. */
+function showView(wanted) {
+  if (view === "gallery" && wanted === "work") galleryScroll = window.scrollY;
+  const isNew = view !== wanted;
+  view = wanted;
+  document.body.dataset.view = view;
+  if (view === "work") {
+    fitPicture();
+    update();
+  }
+  if (isNew) {
+    window.scrollTo(0, view === "gallery" ? galleryScroll : 0);
+    $(view === "gallery" ? "gallery-title" : "current-name").focus({ preventScroll: true });
+    if (images) drawPictures();
+  }
+}
+
+/** Every change between the two is a step for the back button of the browser, so nothing built gets lost. */
+function goToGallery() {
+  history.pushState(null, "", GALLERY_ADDRESS);
+  showView("gallery");
+}
+
+/** `collected` is the sword as it is in the collection, if it comes from there. */
+function openSword(chosen, collected = null) {
+  sword = structuredClone(chosen);
+  opened = collected;
+  if (view === "gallery") history.pushState(null, "", addressOfSword());
+  showView("work");
+}
+
+/** Shows what the address says: a sword or the gallery. */
+function followAddress() {
+  const found = readAddress();
+  if (found) {
+    sword = found;
+    const link = history.state?.opened; // see writeAddress
+    opened = collection.links.includes(link) ? readLink(link, DATA, FIRST_SWORD) : null;
+  }
+  showView(found ? "work" : "gallery");
 }
 
 // --- textures ----------------------------------------------------------------------------------
@@ -2891,34 +3170,59 @@ async function changeTextures(wantsHighRes) {
   button.setAttribute("aria-pressed", wantsHighRes);
   button.setAttribute("aria-busy", "true");
   button.disabled = true;
-  writeAddress();
+  if (view === "work") writeAddress();
   await rest();
   try {
     images = await (wantsHighRes ? loadHighResImages() : loadClassicImages());
-    viewer.useImages(images);
-    viewer.draw();
-    await redrawPictures();
+    for (const each of [viewer, camera]) each.useImages(images);
+    redraw();
+    drawFixedSurfaces();
+    shownParts = {}; // so that update draws all other materials again
+    swordPictures = new Map();
+    update();
+    showCollection();
+    await drawPictures();
   } catch (problem) {
     isHighRes = !wantsHighRes;
     button.setAttribute("aria-pressed", isHighRes);
-    $("message").textContent = translate("The textures could not be loaded: {problem}", { problem: problem.message });
+    say(translate("The textures could not be loaded: {problem}", { problem: problem.message }));
   }
   button.disabled = false;
   button.removeAttribute("aria-busy");
 }
 
-/** All small pictures of parts, materials and swords, with breaks so that the page can still be used. */
-async function redrawPictures() {
-  camera.useImages(images);
-  for (const [i, { image, take }] of shapePictures.entries()) {
-    if (i % 10 === 0) await rest();
-    image.src = take();
+/**
+ * Takes the pictures of parts and finished swords that are missing, too coarse or show other textures. Those that can be
+ * seen come first. With `isQuick`, only pictures of the open view are taken, and in their smallest size.
+ * There are breaks, so that the page can still be used, and a newer call takes over from an older one.
+ */
+async function drawPictures({ isQuick = false, showProgress = () => {} } = {}) {
+  const run = {};
+  drawPictures.latest = run;
+  const sizeFor = ({ image, sizes }) => {
+    if (!sizes) return null;
+    const pixels = isQuick ? 0 : image.clientWidth * (window.devicePixelRatio || 1);
+    return sizes.find((size) => size >= pixels) ?? sizes.at(-1);
+  };
+  const isOpen = ({ image }) => image.offsetParent !== null;
+  const isInSight = ({ image }) => {
+    const { top, bottom } = image.getBoundingClientRect();
+    return bottom > 0 && top < window.innerHeight;
+  };
+  const urgency = (picture) => (!isOpen(picture) ? 2 : isInSight(picture) ? 0 : 1);
+  const waiting = pictures
+    .map((picture) => ({ picture, size: sizeFor(picture), urgency: urgency(picture) }))
+    .filter(({ picture, size, urgency }) => (picture.drawnWith !== images || picture.size < size) && !(isQuick && urgency === 2))
+    .sort((a, b) => a.urgency - b.urgency);
+  for (const [i, { picture, size }] of waiting.entries()) {
+    if (i % 6 === 0) {
+      showProgress(i / waiting.length);
+      await rest();
+      if (drawPictures.latest !== run) return;
+    }
+    picture.image.src = picture.take(size);
+    Object.assign(picture, { drawnWith: images, size });
   }
-  drawFixedSurfaces();
-  shownParts = {}; // so that update draws all other materials again
-  swordPictures = new Map();
-  update();
-  showCollection();
 }
 
 // --- the current sword -------------------------------------------------------------------------
@@ -2947,7 +3251,7 @@ function suggestRange() {
   sword.stats[2].range = Math.round((length * 0.8) / 5) * 5;
 }
 
-/** A new sword by chance, but in one style. It keeps to the filter. */
+/** A new sword by chance, but in one style. It keeps to the filter, which counts for the gallery and the parts. */
 function surprise() {
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
   const style = filter.style ?? pick(DATA.styles);
@@ -2969,8 +3273,9 @@ function surprise() {
   const wrapping = hasOwnTexture ? OWN : pick(inStyle(surfacesOfKind("wrapping"))).name;
   const isTwoHanded = hand === "long" && bladeLength >= 100;
 
-  sword = structuredClone(sword);
-  sword.design = {
+  const chosen = structuredClone(sword);
+  chosen.name = translate("New sword"); // it has nothing to do with the sword before
+  chosen.design = {
     blade: blade.name,
     bladeLength: Math.round(bladeLength),
     steel: surfaceOf(blade),
@@ -2984,16 +3289,20 @@ function surprise() {
     pommel: pommel.name,
     pommelSurface: surfaceOf(pommel),
   };
+  openSword(chosen);
   suggestRange();
-  sword.name = translate("New sword"); // it has nothing to do with the sword before
-  opened = null;
   update();
 }
 
 // --- link to a sword ---------------------------------------------------------------------------
 
+/** The address always has the current sword. The browser also keeps which sword of the collection it was. */
 function writeAddress() {
-  history.replaceState(null, "", `#${toLink(sword)}${isHighRes ? "" : "&textures=classic"}`);
+  history.replaceState({ opened: opened && toLink(opened) }, "", addressOfSword());
+}
+
+function addressOfSword() {
+  return `#${toLink(sword)}${isHighRes ? "" : "&textures=classic"}`;
 }
 
 function readAddress() {
@@ -3001,17 +3310,6 @@ function readAddress() {
 }
 
 // --- choices -----------------------------------------------------------------------------------
-
-function fillStartingPoints() {
-  const select = $("starting-point");
-  select.append(new Option(translate("Choose a sword"), ""));
-  for (const tier of new Set(DATA.swords.map((entry) => entry.tier))) {
-    const group = document.createElement("optgroup");
-    group.label = translate(capitalised(tier));
-    for (const entry of DATA.swords.filter((other) => other.tier === tier)) group.append(new Option(nameInLanguage(entry), entry.name));
-    select.append(group);
-  }
-}
 
 function nameInLanguage(entry) {
   return currentLanguage() === "de" ? entry.german : entry.name;
@@ -3021,43 +3319,38 @@ function capitalised(text) {
   return text[0].toUpperCase() + text.slice(1);
 }
 
-/** Draws a small picture of every shape. The loading screen shows how far it is. */
-async function drawChoices() {
-  camera = createViewer(document.createElement("canvas"));
+/** One button for every shape. Their pictures come later, see drawPictures. */
+function drawChoices() {
   const example = startFrom(FIRST_SWORD, DATA).design;
 
   for (const blade of DATA.blades) {
     const design = { ...example, blade: blade.name, bladeLength: blade.length, steel: blade.surface };
     addShape("blade-shapes", "blade", blade.name, () => takePicture(buildBlade(design, DATA), 380, 92), () =>
       change({ blade: blade.name, bladeLength: Math.round(blade.length), steel: blade.surface }),
-      translateName(blade.name), blade.new,
+      translateName(blade.name),
     );
   }
-  await loading.reach(0.82);
   for (const guard of DATA.guards) {
     const design = { ...example, guard: guard.name, guardSurface: guard.surface, gripLength: "one-hand" };
     addShape("guard-shapes", "guard", guard.name, () => takePicture(buildGuard(design, DATA), 220, 176), () =>
       change({ guard: guard.name, guardSurface: guard.surface }),
-      translateName(guard.name), guard.new,
+      translateName(guard.name),
     );
   }
-  await loading.reach(0.88);
-  for (const [shape, grip] of Object.entries(DATA.grips)) {
+  for (const shape of Object.keys(DATA.grips)) {
     const design = { ...example, gripShape: shape, gripLength: "one-hand", wrapping: firstWrapping(shape, DATA), secondWrapping: null };
     addShape("grip-shapes", "gripShape", shape, () => takePicture(buildGrip(design, DATA), 380, 92), () =>
-      changeGripShape(shape), gripLabel(shape), grip.new,
+      changeGripShape(shape), gripLabel(shape),
     );
   }
-  await loading.reach(0.92);
   for (const pommel of DATA.pommels) {
     const design = { ...example, pommel: pommel.name, pommelSurface: pommel.surface };
     addShape("pommel-shapes", "pommel", pommel.name, () => takePicture(buildPommel(design, DATA), 220, 176, 0.72), () =>
       change({ pommel: pommel.name, pommelSurface: pommel.surface }),
-      translateName(pommel.name), pommel.new,
+      translateName(pommel.name),
     );
   }
 
-  await loading.reach(0.96);
   drawFixedSurfaces();
   for (const [length, label] of Object.entries(GRIP_LENGTH_LABELS)) {
     addChoice("grip-lengths", "gripLength", length, translate(label), () => change({ gripLength: length }));
@@ -3100,20 +3393,11 @@ function addChoice(place, setting, value, label, onClick) {
   return button;
 }
 
-function addShape(place, setting, value, take, onClick, label = value, isNew = false) {
+function addShape(place, setting, value, take, onClick, label = value) {
   const image = new Image();
-  image.src = take();
   image.alt = "";
-  shapePictures.push({ image, take });
-  const button = addChoice(place, setting, value, label, onClick);
-  button.prepend(image);
-  if (isNew) markAsNew(button);
-}
-
-function markAsNew(button) {
-  const mark = document.createElement("small");
-  mark.textContent = translate("New");
-  button.append(mark);
+  pictures.push({ image, take });
+  addChoice(place, setting, value, label, onClick).prepend(image);
 }
 
 /** Shows the surfaces in groups, each one in the first group that it belongs to. */
@@ -3132,10 +3416,13 @@ function addSurfaces(place, setting, surfaces) {
 }
 
 function addSurface(place, setting, surface) {
-  const label = surface.name === OWN ? translate(OWN_LABEL) : translateName(surface.label ?? surface.name);
   const swatch = document.createElement("i");
   showSurface(swatch, surface);
-  addChoice(place, setting, surface.name, capitalised(label), () => change({ [setting]: surface.name })).prepend(swatch);
+  addChoice(place, setting, surface.name, surfaceLabel(surface), () => change({ [setting]: surface.name })).prepend(swatch);
+}
+
+function surfaceLabel(surface) {
+  return capitalised(surface.name === OWN ? translate(OWN_LABEL) : translateName(surface.label ?? surface.name));
 }
 
 /** Shows a piece of a texture sheet as large as it is on the sheet, or a little smaller. */
@@ -3176,6 +3463,8 @@ function drawStats() {
       input.addEventListener("input", () => {
         sword.stats[game][key] = Math.round(clamp(input.value, 0, 99999, 0));
         writeAddress();
+        showPartValues();
+        showCollectionButtons();
       });
       const cell = document.createElement("td");
       cell.dataset.label = label;
@@ -3189,21 +3478,20 @@ function drawStats() {
 // --- filter ------------------------------------------------------------------------------------
 
 function drawFilter() {
-  const choices = {
-    "hand-filter": { key: "hand", labels: { ...labelsOf(HANDS) }, all: "All" },
-    "style-filter": { key: "style", labels: STYLE_LABELS, all: "All styles" },
-  };
-  for (const [place, { key, labels, all }] of Object.entries(choices)) {
-    for (const [value, label] of [["", all], ...Object.entries(labels)]) {
-      const button = document.createElement("button");
-      button.textContent = translate(label);
-      button.dataset.filter = key;
-      button.dataset.value = value;
-      button.addEventListener("click", () => {
-        filter[key] = value || null;
-        applyFilter();
-      });
-      $(place).append(button);
+  const choices = { hand: { labels: labelsOf(HANDS), all: "All" }, style: { labels: STYLE_LABELS, all: "All styles" } };
+  for (const [key, { labels, all }] of Object.entries(choices)) {
+    for (const place of document.querySelectorAll(`[data-filters=${key}]`)) {
+      for (const [value, label] of [["", all], ...Object.entries(labels)]) {
+        const button = document.createElement("button");
+        button.textContent = translate(label);
+        button.dataset.filter = key;
+        button.dataset.value = value;
+        button.addEventListener("click", () => {
+          filter[key] = value || null;
+          applyFilter();
+        });
+        place.append(button);
+      }
     }
   }
   applyFilter();
@@ -3217,6 +3505,11 @@ function labelsOf(hands) {
 function applyFilter() {
   for (const button of document.querySelectorAll("[data-filter]")) {
     button.setAttribute("aria-pressed", (filter[button.dataset.filter] ?? "") === button.dataset.value);
+  }
+  const inUse = [filter.hand && HANDS[filter.hand].label, filter.style && STYLE_LABELS[filter.style]].filter(Boolean);
+  for (const summary of document.querySelectorAll(".filter summary")) {
+    summary.textContent = inUse.length ? inUse.map((label) => translate(label)).join(", ") : translate("Filter");
+    summary.classList.toggle("is-used", inUse.length > 0);
   }
   const isInStyle = ({ styles }) => !filter.style || styles.includes(filter.style);
   const isInHand = (blade) => !filter.hand || HANDS[filter.hand].fitsBlade(blade);
@@ -3247,8 +3540,12 @@ let shownParts = {};
 
 function update() {
   const { design } = sword;
-  const triangles = buildSword(design, DATA);
+  partTriangles = {
+    blade: buildBlade(design, DATA), guard: buildGuard(design, DATA), grip: buildGrip(design, DATA), pommel: buildPommel(design, DATA),
+  };
+  const triangles = Object.values(partTriangles).flat();
   viewer.show(triangles);
+  placeLabels();
   const facts = { length: Math.round(lengthOf(triangles)), count: triangles.length };
   $("facts").textContent = translate("{length} cm, {count} triangles", facts);
 
@@ -3258,7 +3555,9 @@ function update() {
   }
   if (shownParts.gripShape !== design.gripShape) {
     addSurfaces("grip-surfaces", "wrapping", surfacesFor(gripPart(design.gripShape, DATA), DATA));
-    $("halves").hidden = Boolean(DATA.grips[design.gripShape].own);
+    const isInOnePiece = Boolean(DATA.grips[design.gripShape].own);
+    $("open-halves").hidden = isInOnePiece;
+    if (isInOnePiece && !$("halves").hidden) openList($("grip").querySelector("[data-list]"));
   }
   if (shownParts.guard !== design.guard) {
     addSurfaces("guard-surfaces", "guardSurface", surfacesFor(findByName(DATA.guards, design.guard), DATA));
@@ -3277,11 +3576,39 @@ function update() {
   $("blade-length-value").textContent = `${Math.round(design.bladeLength)} cm`;
   if (document.activeElement !== $("sword-name")) $("sword-name").value = sword.name;
   $("item-name").textContent = toItemName(sword.name);
-  $("add").textContent = translate(opened ? "Save changes in collection" : "Add to collection");
+  const originalLength = Math.round(findByName(DATA.blades, design.blade).length);
+  $("original-length").hidden = Math.round(design.bladeLength) === originalLength;
+  $("current-name").textContent = sword.name || toItemName(sword.name);
   for (const game of [1, 2]) {
     for (const key of Object.keys(STAT_LABELS)) $(`stat-${game}-${key}`).value = sword.stats[game][key];
   }
-  writeAddress();
+  showPartValues();
+  showCollectionButtons();
+  if (view === "work") writeAddress();
+}
+
+/** What is chosen now stands beside the parts and on the buttons above the lists. */
+function showPartValues() {
+  const { design, stats } = sword;
+  const nameOf = (surfaces, name) => {
+    const surface = surfaces.find((entry) => entry.name === name);
+    return surface ? surfaceLabel(surface) : "";
+  };
+  const shapes = {
+    blade: translateName(design.blade), guard: translateName(design.guard), grip: gripLabel(design.gripShape), pommel: translateName(design.pommel),
+  };
+  const values = { ...shapes, details: translate("Damage {gothic1} / {gothic2}", { gothic1: stats[1].damage, gothic2: stats[2].damage }) };
+  for (const [part, value] of Object.entries(values)) $("parts").querySelector(`[data-part=${part}] small`).textContent = value;
+
+  const listValues = {
+    "blade-surface-list": nameOf(surfacesFor(findByName(DATA.blades, design.blade), DATA), design.steel),
+    "guard-surface-list": nameOf(surfacesFor(findByName(DATA.guards, design.guard), DATA), design.guardSurface),
+    "grip-surface-list": nameOf(surfacesFor(gripPart(design.gripShape, DATA), DATA), design.wrapping),
+    "pommel-surface-list": nameOf(surfacesFor(findByName(DATA.pommels, design.pommel), DATA), design.pommelSurface),
+    halves: design.secondWrapping ? nameOf(surfacesOfKind("wrapping"), design.secondWrapping) : translate("As above"),
+  };
+  for (const [part, value] of Object.entries(shapes)) listValues[`${part}-shape-list`] = value;
+  for (const [list, value] of Object.entries(listValues)) document.querySelector(`[data-list=${list}] span`).textContent = value;
 }
 
 /**
@@ -3291,37 +3618,154 @@ function update() {
 function fitPicture() {
   const canvas = $("picture");
   const { clientWidth, clientHeight } = canvas;
+  if (!clientWidth) return; // the gallery is open
   const screenPixels = window.devicePixelRatio || 1;
   const isQuick = acceleration === "full" || !isTurning;
   const mostPixels = Math.sqrt(MOST_PIXELS / (clientWidth * clientHeight));
   const sharpness = isQuick ? Math.min(screenPixels * 2, mostPixels) : Math.min(screenPixels, 1);
   canvas.width = Math.round(clientWidth * sharpness);
   canvas.height = Math.round(clientHeight * sharpness);
-  viewer.draw();
+  redraw();
 }
 
-function look(view) {
-  Object.assign(viewer.view, view);
+function redraw() {
   viewer.draw();
+  if (view === "work") placeLabels();
 }
 
-const SIDE_VIEW = { turn: 0, tilt: 0.3, zoom: 1, shift: [0, 0] };
-const HILT_VIEW = { turn: 0.35, tilt: 0.35, zoom: 3.2, shift: [2.05, 0] };
+function look(changes) {
+  Object.assign(viewer.view, changes);
+  $("change-view").textContent = translate(isWholeSwordShown() ? "Enlarge the hilt" : "Whole sword");
+  redraw();
+}
+
+const SIDE_VIEW = { turn: 0, tilt: 0.3, zoom: 1, along: 0, aside: -0.3 };
+
+function hiltView() {
+  const zoom = viewer.isUpright ? 2 : 3.2;
+  return { turn: 0.35, tilt: 0.35, zoom, along: 0.64 * zoom };
+}
+
+function isWholeSwordShown() {
+  return Object.entries(SIDE_VIEW).every(([key, value]) => viewer.view[key] === value);
+}
+
+// --- parts -------------------------------------------------------------------------------------
+
+const SPACE_FOR_LABEL = 52; // pixels
+const END_OF_LINES = 0.6; // of the width of the picture; the labels start there, see style.css
+
+/** The parts beside the sword are the navigation. Each one also says what is chosen. */
+function drawParts() {
+  for (const [part, label] of Object.entries(PART_LABELS)) {
+    const button = document.createElement("button");
+    const value = document.createElement("small");
+    button.dataset.part = part;
+    button.append(translate(label), value);
+    button.addEventListener("click", () => choosePart(part));
+    $("parts").append(button);
+    if (part === "details") continue; // no place on the sword
+    const line = document.createElement("i");
+    line.dataset.line = part;
+    $("lines").append(line);
+  }
+}
+
+function choosePart(part) {
+  openPart = part;
+  for (const element of document.querySelectorAll("[data-part]")) element.setAttribute("aria-pressed", element.dataset.part === part);
+  for (const line of $("lines").children) line.classList.toggle("is-chosen", line.dataset.line === part);
+  for (const name of Object.keys(PART_LABELS)) $(name).hidden = name !== part;
+  $("part-title").textContent = translate(PART_LABELS[part]);
+  // Name and stats has nothing to filter. The number of hands matters for blades and whole swords.
+  $("part-filter").hidden = part === "details";
+  $("part-filter").querySelector("[data-filters=hand]").hidden = part !== "blade";
+  if (view !== "work") return;
+  window.scrollTo(0, 0);
+  if (!viewer.isUpright) $("parts").querySelector(`[data-part=${part}]`).scrollIntoView({ block: "nearest", inline: "center" });
+  drawPictures();
+}
+
+/** Puts every label at the height of its part, but never one on top of another, and draws the lines to the sword. */
+function placeLabels() {
+  const canvas = $("picture");
+  $("stage").classList.toggle("is-upright", viewer.isUpright);
+  if (!viewer.isUpright) return;
+  const { clientWidth: width, clientHeight: height } = canvas;
+  const labels = Object.entries(partTriangles).map(([part, triangles]) => {
+    const [x, y] = viewer.locate(middleOf(triangles));
+    return { part, x: x * width, y: y * height };
+  });
+  labels.sort((a, b) => a.y - b.y);
+  let lowest = SPACE_FOR_LABEL * 1.8; // below name and stats
+  for (const label of labels) {
+    label.top = Math.max(label.y, lowest);
+    lowest = label.top + SPACE_FOR_LABEL;
+  }
+  let highest = height - SPACE_FOR_LABEL / 2;
+  for (const label of [...labels].reverse()) {
+    label.top = Math.min(label.top, highest);
+    highest = label.top - SPACE_FOR_LABEL;
+  }
+  for (const { part, x, y, top } of labels) {
+    $("parts").querySelector(`[data-part=${part}]`).style.top = `${top}px`;
+    const [across, down] = [width * END_OF_LINES - x, top - y];
+    const line = $("lines").querySelector(`[data-line=${part}]`);
+    line.hidden = y < 0 || y > height; // the hilt view does not show everything
+    Object.assign(line.style, { left: `${x}px`, top: `${y}px`, width: `${Math.hypot(across, down)}px`, rotate: `${Math.atan2(down, across)}rad` });
+  }
+}
+
+function middleOf(triangles) {
+  const points = triangles.flatMap((triangle) => triangle.points);
+  return [0, 1, 2].map((axis) => {
+    const values = points.map((point) => point[axis]);
+    return (Math.min(...values) + Math.max(...values)) / 2;
+  });
+}
+
+/** The part of the sword at a place in the picture. */
+function findPartAt(x, y) {
+  const isInside = (triangle) => {
+    const corners = triangle.points.map((point) => viewer.locate(point));
+    const sides = corners.map(([left, top], i) => {
+      const [nextLeft, nextTop] = corners[(i + 1) % 3];
+      return (nextLeft - left) * (y - top) - (nextTop - top) * (x - left);
+    });
+    return sides.every((side) => side >= 0) || sides.every((side) => side <= 0);
+  };
+  const order = ["guard", "pommel", "grip", "blade"]; // guards reach over the other parts
+  return order.find((part) => partTriangles[part].some(isInside)) ?? null;
+}
+
+/** Every part has several lists, but only one of them is open. */
+function openList(button) {
+  for (const other of button.parentNode.children) {
+    other.setAttribute("aria-pressed", other === button);
+    $(other.dataset.list).hidden = other !== button;
+  }
+  if (view === "work") drawPictures();
+}
 
 // --- controls ----------------------------------------------------------------------------------
 
-function connectControls(firstTab) {
+function connectControls() {
   look(SIDE_VIEW);
   new ResizeObserver(fitPicture).observe($("picture"));
-  $("side-view").addEventListener("click", () => look(SIDE_VIEW));
-  $("hilt-view").addEventListener("click", () => look(HILT_VIEW));
+  $("change-view").addEventListener("click", () => look(isWholeSwordShown() ? hiltView() : SIDE_VIEW));
   $("high-res").addEventListener("click", () => {
     saveSetting(storage, "textures", isHighRes ? "classic" : "high-res");
     useHighRes(!isHighRes);
   });
   connectMouse($("picture"));
-  connectTabs(firstTab);
-  connectPurpose();
+  connectDialogs();
+  connectAccelerationHelp();
+  connectDownload();
+  connectGallerySize();
+  for (const lists of document.querySelectorAll(".lists")) {
+    for (const button of lists.children) button.addEventListener("click", () => openList(button));
+    openList(lists.children[0]);
+  }
 
   $("blade-length").addEventListener("input", (event) => change({ bladeLength: Number(event.target.value) }));
   $("original-length").addEventListener("click", () =>
@@ -3331,45 +3775,66 @@ function connectControls(firstTab) {
     sword.name = event.target.value;
     update();
   });
-  $("starting-point").addEventListener("change", (event) => {
-    const name = event.target.value;
-    event.target.value = ""; // so that the same sword can be chosen again
-    openSword(startFrom(name, DATA, currentLanguage()));
-  });
-  $("surprise").addEventListener("click", surprise);
+  $("to-gallery").addEventListener("click", goToGallery);
+  for (const button of document.querySelectorAll(".surprise")) button.addEventListener("click", surprise);
   $("copy-link").addEventListener("click", copyLink);
-  $("add").addEventListener("click", addToCollection);
-  $("download").addEventListener("click", () => download([sword], toItemName(sword.name)));
-  $("download-collection").addEventListener("click", () => download(collection.swords, "MySwords"));
-  $("download-all").addEventListener("click", () => download(finishedSwords(), "AllSwords"));
+  $("open-collection").addEventListener("click", () => {
+    $("collection").showModal();
+    showCollection();
+  });
+  $("save").addEventListener("click", () => addToCollection(opened));
+  $("add").addEventListener("click", () => addToCollection());
   $("add-all").addEventListener("click", addAll);
   $("clear").addEventListener("click", clearCollection);
+  // The buttons of the browser for back and forward, or another link in the address bar.
   window.addEventListener("hashchange", () => {
     const textures = new URLSearchParams(location.hash.slice(1)).get("textures");
-    sword = readAddress() ?? sword;
-    opened = null;
     if (textures && (textures !== "classic") !== isHighRes) useHighRes(!isHighRes);
-    update();
+    for (const dialog of document.querySelectorAll("dialog[open]")) dialog.close();
+    followAddress();
   });
 }
 
+/** People who draw without a graphics card can read how to change that, and hide the hint for good. */
+function connectAccelerationHelp() {
+  $("acceleration").hidden = acceleration === "full" || readSetting(storage, "acceleration-notice") === "hidden";
+  $("acceleration").addEventListener("click", () => $("acceleration-help").showModal());
+  $("hide-acceleration").addEventListener("click", () => {
+    $("acceleration").hidden = true;
+    saveSetting(storage, "acceleration-notice", "hidden");
+    $("acceleration-help").close();
+  });
+}
+
+/** Dragging turns the sword. A click without that chooses the part. */
 function connectMouse(canvas) {
   let last = null;
+  let wasMoved = false;
   canvas.addEventListener("pointerdown", (event) => {
     last = [event.clientX, event.clientY];
+    wasMoved = false;
     canvas.setPointerCapture(event.pointerId);
-    setTurning(true);
   });
   canvas.addEventListener("pointermove", (event) => {
     if (!last) return;
+    const [right, down] = [event.clientX - last[0], event.clientY - last[1]];
+    if (!wasMoved && Math.hypot(right, down) < 4) return;
+    if (!wasMoved) setTurning(true);
+    wasMoved = true;
     const { turn, tilt } = viewer.view;
-    look({ turn: turn + (event.clientX - last[0]) * 0.008, tilt: tilt + (event.clientY - last[1]) * 0.01 });
+    if (viewer.isUpright) look({ turn: turn - down * 0.008, tilt: tilt + right * 0.01 });
+    else look({ turn: turn + right * 0.008, tilt: tilt + down * 0.01 });
     last = [event.clientX, event.clientY];
+  });
+  canvas.addEventListener("pointerup", (event) => {
+    if (!last || wasMoved) return;
+    const part = findPartAt(event.offsetX / canvas.clientWidth, event.offsetY / canvas.clientHeight);
+    if (part) choosePart(part);
   });
   for (const ending of ["pointerup", "pointercancel"]) {
     canvas.addEventListener(ending, () => {
       last = null;
-      setTurning(false);
+      if (wasMoved) setTurning(false);
     });
   }
 }
@@ -3388,45 +3853,12 @@ function connectLanguage() {
   $("home").href += `#lang=${currentLanguage()}`;
 }
 
-function connectPurpose() {
-  $("purpose").value = readSetting(storage, "purpose") === "mod" ? "mod" : "play";
-  $("purpose").addEventListener("change", () => saveSetting(storage, "purpose", $("purpose").value));
-  $("download-textures").value = readSetting(storage, "download-textures") === "high-res" ? "high-res" : "classic";
-  $("download-textures").addEventListener("change", () => saveSetting(storage, "download-textures", $("download-textures").value));
-}
-
-function connectTabs(firstTab) {
-  const tabs = [...document.querySelectorAll("[role=tab]")];
-  const open = (chosen) => {
-    for (const tab of tabs) {
-      tab.setAttribute("aria-selected", tab === chosen);
-      tab.tabIndex = tab === chosen ? 0 : -1;
-      $(tab.getAttribute("aria-controls")).hidden = tab !== chosen;
-    }
-    // Name and stats has nothing to filter. The number of hands matters for blades and whole swords.
-    $("filter").hidden = chosen.id === "tab-details";
-    $("hand-filter").hidden = !["tab-blade", "tab-collection"].includes(chosen.id);
-    showCollection();
-  };
-  tabs.forEach((tab, i) => {
-    tab.addEventListener("click", () => open(tab));
-    tab.addEventListener("keydown", (event) => {
-      const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-      if (!step) return;
-      const next = tabs[(i + step + tabs.length) % tabs.length];
-      open(next);
-      next.focus();
-    });
-  });
-  open(tabs.find((tab) => tab.id === `tab-${firstTab}`) ?? tabs[0]);
-}
-
 async function copyLink() {
   try {
     await navigator.clipboard.writeText(location.href);
-    $("message").textContent = translate("Link copied.");
+    say(translate("Link copied."));
   } catch {
-    $("message").textContent = translate("The browser did not allow copying. The link is in the address bar.");
+    say(translate("The browser did not allow copying. The link is in the address bar."));
   }
 }
 
@@ -3448,29 +3880,18 @@ function findCollected(name) {
   return versions.find((version) => collection.has(version)) ?? null;
 }
 
-function openSword(chosen, isFromCollection = false) {
-  sword = structuredClone(chosen);
-  opened = isFromCollection ? chosen : null;
-  update();
-}
-
-function addToCollection() {
-  if (!opened && collection.has(sword)) {
-    $("message").textContent = translate("{name} is already in the collection.", { name: sword.name });
-    return;
-  }
-  const added = collection.add(sword, opened);
+/** With `replaced`, the sword takes the place of that one. Otherwise it is a new one. */
+function addToCollection(replaced = null) {
+  const added = collection.add(sword, replaced);
   const names = { name: sword.name || toItemName(sword.name), newName: added.name };
   const hasNewName = added.name !== sword.name;
-  if (opened) {
-    const text = hasNewName ? "Changes saved as {newName}, because the name was taken." : "Changes saved.";
-    $("message").textContent = translate(text, names);
+  if (replaced) {
+    say(translate(hasNewName ? "Changes saved as {newName}, because the name was taken." : "Changes saved.", names));
   } else {
-    const text = hasNewName ? "{name} is in the collection as {newName}, because the name was taken." : "{name} is in the collection.";
-    $("message").textContent = translate(text, names);
+    say(translate(hasNewName ? "{name} is in the collection as {newName}, because the name was taken." : "{name} is in the collection.", names));
   }
   sword.name = added.name;
-  opened = null;
+  opened = structuredClone(added); // from now on, changes can be saved
   update();
   showCollection();
 }
@@ -3484,60 +3905,120 @@ function clearCollection() {
   if (!confirm(translate("Remove all swords from the collection? Swords you built yourself will be gone."))) return;
   collection.clear();
   opened = null;
-  update();
   showCollection();
 }
 
-/** Draws the lists of swords, but only while they can be seen. */
-function showCollection() {
-  const { swords } = collection;
-  const count = swords.length;
-  $("tab-collection").textContent = count ? translate("Collection ({count})", { count }) : translate("Collection");
-  if ($("collection").hidden) return;
-
-  $("collected").replaceChildren(...swords.map((entry) => swordCard(entry, entry, true)));
-  $("empty").hidden = count > 0;
-  $("collection-actions").hidden = count === 0;
-  $("download-collection").textContent = translate("Download collection ({count})", { count });
-  $("finished").replaceChildren(
-    ...DATA.swords.map(({ name }) => {
-      const card = swordCard(startFrom(name, DATA, currentLanguage()), findCollected(name), false);
-      card.dataset.value = name;
-      return card;
-    }),
-  );
-  $("download-all").textContent = translate("Download all {count}", { count: DATA.swords.length });
-  applyFilter();
+/** The buttons for the collection say what they would do with the current sword. */
+function showCollectionButtons() {
+  const count = collection.links.length;
+  const isThere = collection.has(sword);
+  $("open-collection").textContent = count ? translate("Collection ({count})", { count }) : translate("Collection");
+  $("save").hidden = !opened || isThere;
+  $("add").hidden = isThere;
+  $("add").textContent = translate("Add {name}", { name: sword.name || toItemName(sword.name) });
+  $("add-instead").hidden = isThere || offered?.swords[0] !== sword;
 }
 
-/**
- * A picture that opens the sword, and a button that adds or removes it.
- * `collected` is the sword as it is in the collection, or null.
- */
-function swordCard(entry, collected, opensForChanges) {
-  const card = document.createElement("div");
-  const open = document.createElement("button");
+/** Shows what is in the collection: in its own panel and on the finished swords. */
+function showCollection() {
+  showCollectionButtons();
+  for (const card of $("finished").children) showCollected(card, findCollected(card.dataset.value));
+
+  const { swords } = collection;
+  $("empty").hidden = swords.length > 0;
+  $("collection-actions").hidden = swords.length === 0;
+  $("download-collection").textContent = translate("Download collection");
+  $("add-all").hidden = DATA.swords.every(({ name }) => findCollected(name));
+  $("add-all").textContent = translate("Add all {count} finished swords", { count: DATA.swords.length });
+  if ($("collection").open) $("collected").replaceChildren(...swords.map(collectedCard));
+}
+
+/** All finished swords, with a button on each that puts it into the collection. */
+function drawFinished() {
+  for (const entry of DATA.swords) {
+    const finished = startFrom(entry.name, DATA, currentLanguage());
+    const image = new Image();
+    pictures.push({ image, take: (width) => takePicture(buildSword(finished.design, DATA), width, width / 4), sizes: GALLERY_PICTURE_SIZES });
+    const styles = entry.styles.map((style) => translate(STYLE_LABELS[style])).join(", ");
+    const card = swordCard(image, nameInLanguage(entry), styles, () => openSword(finished, findCollected(entry.name)));
+    card.dataset.value = entry.name;
+    card.lastChild.addEventListener("click", () => {
+      const collected = findCollected(entry.name);
+      if (collected) removeFromCollection(collected);
+      else collection.add(finished);
+      showCollection();
+    });
+    $("finished").append(card);
+  }
+  $("download-all").textContent = translate("Download all {count}", { count: DATA.swords.length });
+  showCollection();
+}
+
+/** Every step of the slider puts one sword less in a row, down to one that takes the whole width. */
+function connectGallerySize() {
+  const slider = $("gallery-size");
+  let wanted = clamp(readSetting(storage, "gallery-size"), 1, 9, 1); // may be more than this window allows
+  let sharpening; // the timer that waits until the slider rests
+  const resize = () => {
+    const width = $("finished").clientWidth;
+    if (!width) return; // the workbench is open
+    const most = Math.max(1, Math.floor((width + CARD_GAP) / (SMALLEST_CARD + CARD_GAP)));
+    slider.max = most;
+    slider.value = Math.min(wanted, most);
+    $("size").hidden = most === 1;
+    $("finished").style.setProperty("--columns", most + 1 - slider.value);
+    clearTimeout(sharpening);
+    if (!document.body.classList.contains("is-loading")) sharpening = setTimeout(drawPictures, 200);
+  };
+  slider.addEventListener("input", () => {
+    wanted = Number(slider.value);
+    saveSetting(storage, "gallery-size", wanted);
+    resize();
+  });
+  new ResizeObserver(resize).observe($("gallery"));
+  resize();
+}
+
+function collectedCard(entry) {
   const image = new Image();
   image.src = pictureOf(entry);
-  image.alt = "";
-  open.append(image, entry.name || toItemName(entry.name));
-  open.title = translate(opensForChanges ? "Open and change it" : "Look at it and use it as a start");
-  open.addEventListener("click", () => openSword(entry, opensForChanges));
-
-  const toggle = document.createElement("button");
-  toggle.className = "toggle";
-  toggle.textContent = translate(collected ? "Remove" : "Add");
-  toggle.setAttribute("aria-label", `${entry.name}: ${toggle.textContent}`);
-  toggle.addEventListener("click", () => {
-    if (collected) collection.remove(collected);
-    else collection.add(entry);
-    if (collected && opened && toLink(opened) === toLink(collected)) {
-      opened = null;
-      update();
-    }
+  const card = swordCard(image, entry.name || toItemName(entry.name), "", () => {
+    $("collection").close();
+    openSword(entry, entry);
+  });
+  showCollected(card, entry);
+  card.lastChild.addEventListener("click", () => {
+    removeFromCollection(entry);
     showCollection();
   });
-  card.classList.toggle("collected", Boolean(collected));
+  return card;
+}
+
+function removeFromCollection(entry) {
+  if (opened && toLink(opened) === toLink(entry)) opened = null;
+  collection.remove(entry);
+}
+
+/** The small button of a sword adds it to the collection or takes it out. */
+function showCollected(card, collected) {
+  const isCollected = Boolean(collected);
+  const label = translate(isCollected ? "Remove from the collection" : "Add to collection");
+  card.classList.toggle("collected", isCollected);
+  card.lastChild.title = label;
+  card.lastChild.setAttribute("aria-label", `${card.querySelector("b").textContent}: ${label}`);
+}
+
+/** A picture that opens the sword, and after it the small button for the collection. */
+function swordCard(image, name, text, onOpen) {
+  const card = document.createElement("div");
+  const open = document.createElement("button");
+  const title = document.createElement("b");
+  const toggle = document.createElement("button");
+  image.alt = "";
+  title.textContent = name;
+  open.append(image, title, text);
+  open.addEventListener("click", onOpen);
+  toggle.className = "toggle quiet";
   card.append(open, toggle);
   return card;
 }
@@ -3550,16 +4031,55 @@ function pictureOf(entry) {
 
 // --- download ----------------------------------------------------------------------------------
 
+function connectDownload() {
+  const purposes = [...document.getElementsByName("purpose")];
+  const saved = readSetting(storage, "purpose") === "mod" ? "mod" : "play";
+  for (const choice of purposes) {
+    choice.checked = choice.value === saved;
+    choice.addEventListener("change", () => saveSetting(storage, "purpose", choice.value));
+  }
+  $("download-in-high-res").checked = readSetting(storage, "download-textures") === "high-res";
+  $("download-in-high-res").addEventListener("change", (event) =>
+    saveSetting(storage, "download-textures", event.target.checked ? "high-res" : "classic"),
+  );
+
+  $("open-download").addEventListener("click", () => {
+    const name = sword.name || toItemName(sword.name);
+    offerDownload([sword], toItemName(sword.name), translate("Download {name}", { name }));
+  });
+  $("download-collection").addEventListener("click", () => {
+    const { swords } = collection;
+    $("collection").close();
+    offerDownload(swords, "MySwords", translate("Download collection ({count})", { count: swords.length }));
+  });
+  $("download-all").addEventListener("click", () =>
+    offerDownload(finishedSwords(), "AllSwords", translate("Download all {count}", { count: DATA.swords.length })),
+  );
+  $("add-instead").addEventListener("click", () => {
+    $("download-options").close();
+    addToCollection();
+  });
+  $("download").addEventListener("click", () => download(offered));
+}
+
 /** `title` names the zip and the scripts for modders. The mod for players always has the same name. */
-async function download(swords, title) {
-  const isForPlaying = $("purpose").value === "play";
+function offerDownload(swords, title, heading) {
+  offered = { swords, title };
+  $("download-title").textContent = heading;
+  $("download-message").textContent = "";
+  showCollectionButtons();
+  $("download-options").showModal();
+}
+
+async function download({ swords, title }) {
+  const isForPlaying = document.querySelector("[name=purpose]:checked").value === "play";
   const file = `${isForPlaying ? MOD_NAME : title}.zip`;
-  const buttons = ["download", "download-collection", "download-all"].map($);
-  for (const button of buttons) button.disabled = true;
-  $("message").textContent = translate("Packing the files ...");
+  const message = $("download-message");
+  $("download").disabled = true;
+  message.textContent = translate("Packing the files ...");
   await rest(); // so that the message can be seen
   try {
-    const inHighRes = $("download-textures").value === "high-res";
+    const inHighRes = $("download-in-high-res").checked;
     const sheets = await (inHighRes ? loadHighResImages() : loadClassicImages());
     const files = isForPlaying ? await playerFilesFor(swords, sheets) : filesFor(swords, title, sheets, inHighRes);
     const link = document.createElement("a");
@@ -3571,14 +4091,14 @@ async function download(swords, title) {
       const text = "{file} is ready. To play with it you also need the free mod loader Ninja. README.txt inside explains everything.";
       const ninja = Object.assign(document.createElement("a"), { href: NINJA_ADDRESS, target: "_blank", rel: "noopener" });
       ninja.textContent = translate("Get Ninja");
-      $("message").replaceChildren(translate(text, { file }), " ", ninja);
+      message.replaceChildren(translate(text, { file }), " ", ninja);
     } else {
-      $("message").textContent = translate("{file} is ready. README.txt inside explains how to use it.", { file });
+      message.textContent = translate("{file} is ready. README.txt inside explains how to use it.", { file });
     }
   } catch (problem) {
-    $("message").textContent = translate("The download did not work: {problem}", { problem: problem.message });
+    message.textContent = translate("The download did not work: {problem}", { problem: problem.message });
   } finally {
-    for (const button of buttons) button.disabled = false;
+    $("download").disabled = false;
   }
 }
 

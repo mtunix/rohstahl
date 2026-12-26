@@ -9,7 +9,7 @@ export class Viewer {
     this.canvas = canvas;
     this.painter = painter;
     this.box = null;
-    this.view = { turn: 0, tilt: 0, zoom: 1, shift: [0, 0], margin: 0.92 };
+    this.view = { turn: 0, tilt: 0, zoom: 1, along: 0, aside: 0, margin: 0.92 };
     this.useImages(images);
   }
 
@@ -37,18 +37,41 @@ export class Viewer {
     this.draw();
   }
 
+  /** In a picture that is higher than wide, the sword stands with its tip up. */
+  get isUpright() {
+    return this.canvas.height > this.canvas.width;
+  }
+
+  /**
+   * `view.along` moves the sword towards its tip, so that the grip comes into the middle. `view.aside` moves an upright
+   * sword to the side. Both count from the middle of the picture (0) to its edge (1).
+   */
   draw() {
-    const { canvas, view, box } = this;
+    const { canvas, view, box, isUpright } = this;
     if (!box) return;
     // Big enough to fill the picture, but always in full sight.
-    const [width, height] = box.size;
-    const perPixel = view.margin * view.zoom * Math.min(canvas.width / width, canvas.height / height);
-    this.painter.paint({
+    const [length, width] = box.size;
+    const [pixelsAlong, pixelsAcross] = isUpright
+      ? [canvas.height, canvas.width * (1 - Math.abs(view.aside))]
+      : [canvas.width, canvas.height];
+    const perPixel = view.margin * view.zoom * Math.min(pixelsAlong / length, pixelsAcross / width);
+    const rotation = rotationBy(view.turn, view.tilt);
+    this.shown = {
       centre: box.centre,
-      rotation: rotationBy(view.turn, view.tilt),
+      rotation: isUpright ? standUp(rotation) : rotation,
       scale: [(2 * perPixel) / canvas.width, (2 * perPixel) / canvas.height],
-      shift: view.shift,
-    });
+      shift: isUpright ? [view.aside, view.along] : [view.along, 0],
+    };
+    this.painter.paint(this.shown);
+  }
+
+  /** Where a point of the sword is in the picture. Both numbers go from 0 to 1, from the left and from the top. */
+  locate(point) {
+    const { centre, rotation, scale, shift } = this.shown;
+    const [x, y, z] = toViewDirection(point).map((value, axis) => value - centre[axis]);
+    const across = rotation[0] * x + rotation[3] * y + rotation[6] * z;
+    const up = rotation[1] * x + rotation[4] * y + rotation[7] * z;
+    return [(across * scale[0] + shift[0] + 1) / 2, (1 - up * scale[1] - shift[1]) / 2];
   }
 }
 
@@ -65,6 +88,12 @@ function rotationBy(turn, tilt) {
     sinTurn * sinTilt, cosTilt, cosTurn * sinTilt,
     sinTurn * cosTilt, -sinTilt, cosTurn * cosTilt,
   ];
+}
+
+/** Adds a quarter turn to the left, so that the tip points up. */
+function standUp(rotation) {
+  const columns = [0, 3, 6].map((start) => rotation.slice(start, start + 3));
+  return columns.flatMap(([x, y, z]) => [-y, x, z]);
 }
 
 function boxAround(points) {

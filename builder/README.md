@@ -1,6 +1,6 @@
 # The sword builder
 
-`index.html` is a web page for building swords in the browser. It works without a server: open the file, choose the parts and download the sword as a zip. Several swords, your own or finished ones, can be collected and downloaded together. There are two kinds of download:
+`index.html` is a web page for building swords in the browser. It works without a server: open the file, choose the parts and download the sword as a zip. It starts with a gallery of all finished swords. A click on one opens it on the workbench, where its parts, their materials, the name and the stats can be changed. Several swords, your own or finished ones, can be collected and downloaded together. There are two kinds of download:
 
 - **For playing:** a `.vdf` file for the `Data` folder of each game. It is a patch for the mod loader [Ninja](https://github.com/szapp/Ninja): Fisk (Gothic 1) or Hakon (Gothic II) gets every sword once and sells it. The file has finished models and textures, so the game converts nothing. It is made for the original games; mods that lack these traders cannot use it.
 - **For making mods:** models, textures and item scripts for both games.
@@ -12,6 +12,7 @@ Do not edit `index.html` by hand. It is put together from these files:
 | `source/page.html`, `source/style.css` | The page and its look |
 | `source/main.js` | Choices, controls and the download |
 | `source/sword.js` | Puts a sword together from the parts |
+| `source/panels.js` | Menus, dialogs and short messages |
 | `source/viewer.js` | The 3D view |
 | `source/webgl_painter.js`, `source/software_painter.js` | Paint it with or without the graphics card |
 | `source/acceleration.js` | Finds out which of the two works |
@@ -38,7 +39,7 @@ Do not edit `index.html` by hand. It is put together from these files:
 | `textures/upscaled` | The blade texture of the pack with twice the resolution, sharp strokes and rough steel, for the high-res mode |
 | `forged/parts.json` | The new swords that have a texture painted just for them, already as finished shapes |
 
-The first 25 swords of the pack and their parts come straight from the [kit](../kit), so a new part or sword appears in the builder by itself. Most parts marked "New" come from `forged/parts.json` and are not in the kit or the pack. Only the hilts with a hook are.
+The first 25 swords of the pack and their parts come straight from the [kit](../kit), so a new part or sword appears in the builder by itself. Most of the newer parts come from `forged/parts.json` and are not in the kit or the pack. Only the hilts with a hook are.
 
 ## Changing something
 
@@ -72,7 +73,7 @@ Keep the page and the texture to yourself: they contain work that belongs to THQ
 
 ## The textures
 
-There are two versions of every texture. The high-res one is what the page shows. The classic one is about as coarse as the textures of the games, so that a sword does not stand out among their weapons; the button "High-res textures" switches to it. Downloads have the classic textures unless you choose the others next to the button for the download. The file names are the same.
+There are two versions of every texture. The high-res one is what the page shows. The classic one is about as coarse as the textures of the games, so that a sword does not stand out among their weapons; "High-res textures" in the menu at the top (three dots) switches to it. Downloads have the classic textures unless you choose the others in the dialog for the download. The file names are the same.
 
 The blade texture of the pack, `pack/Textures/ROHSTAHL_BLADES.TGA`, is based on one from the games. Everything else in the page is our own: `ROHSTAHL_FITTINGS.webp` and `ROHSTAHL_STEELS.webp` are painted by the code in `kit/rohstahl/painting`. `ROHSTAHL_HILTS.webp` has the hilts with a hooked end, one picture for each; their shape is in `kit/rohstahl/shapes/hooked_hilt.py`, and the pack uses them, too. The other sheets belong to `forged/parts.json`. To add a surface to the first two:
 

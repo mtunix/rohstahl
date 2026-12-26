@@ -23,7 +23,6 @@ test("every text of the page has a German one", () => {
   for (const [, labels] of code.matchAll(/^const \w+_LABELS = \{([^}]+)\}/gm)) {
     texts.push(...[...labels.matchAll(/: "([^"]+)"/g)].map((match) => match[1]));
   }
-  texts.push(...data.swords.map(({ tier }) => tier[0].toUpperCase() + tier.slice(1)));
   assert.ok(texts.length > 80);
   assert.deepEqual([...new Set(texts)].filter((text) => text !== "Rohstahl" && !(text in GERMAN)), []);
 
@@ -75,4 +74,15 @@ test("the list of styles has no misspelt names", () => {
   ]);
   const styles = readFileSync(new URL("../builder/styles.toml", import.meta.url), "utf-8").replace(/^#.*$/gm, "");
   assert.deepEqual([...styles.matchAll(/"([^"]+)"/g)].map((match) => match[1]).filter((name) => !known.has(name)), []);
+});
+
+test("the script only uses elements that are in the page", () => {
+  const html = source("page.html");
+  const ids = [...html.matchAll(/ id="([^"]+)"/g)].map((match) => match[1]);
+  assert.equal(new Set(ids).size, ids.length, "every id is there only once");
+  const used = [...source("main.js").matchAll(/\$\("([^"]+)"\)/g)].map((match) => match[1]);
+  assert.ok(used.length > 50);
+  assert.deepEqual([...new Set(used)].filter((id) => !ids.includes(id)), []);
+  const lists = [...html.matchAll(/data-list="([^"]+)"/g)].map((match) => match[1]);
+  assert.deepEqual(lists.filter((id) => !ids.includes(id)), []);
 });

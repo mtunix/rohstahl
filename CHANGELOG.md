@@ -4,6 +4,11 @@
 
 - **The pack has all 41 swords.** The 16 newer ones come with a texture each, item scripts, converted files and a place in `Swords.blend`. The files of the first 25 models have not changed.
 - **New damage, strength and value for the swords,** in the pack, the builder and on the homepage. They now fit in with the original weapons of each game: no sword asks for much less strength than an original one that hits as hard.
+- **The sword builder is much tidier.**
+  - It starts with all finished swords. Take one as it is, or click it to change it. A slider makes the pictures larger.
+  - The sword stands on the left while you choose. Click one of its parts, on the sword or its label, to change that part.
+  - Everything about downloading is in one dialog, the collection has its own panel, and rarely used things are in a menu.
+  - The back button of the browser goes back to the swords and to the one you were building.
 - The German README of the pack had an old name in its title.
 
 ## 1.0
